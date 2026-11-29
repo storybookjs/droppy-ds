@@ -24,9 +24,9 @@ import { Button } from '@droppy/design-system'
   the accessibility tree.
 - Chrome (fill, radius, focus ring, typeface, disabled state) comes from the theme layer; Droppy
   layers the `clear`, `round`, `large` variants and the icon slot on top.
-- `icon` renders an `Icon` before the label, spaced with `gap` rather than a spacer element, and
-  the icon takes the button's own text colour via `currentcolor` so it stays legible in both
-  variants.
+- `icon` renders an `Icon` before the label inside a round chip tinted from `currentcolor`, spaced
+  with `gap` rather than a spacer element, so it stays legible in both variants. Icon-only buttons
+  drop the chip tint and keep a bare glyph.
 - Responds to `data-ds-theme` on the root element — fill and focus ring flip between light and dark
   automatically.
 - Merges any incoming `className` instead of replacing its own, so wrapping it in `styled()` or
@@ -85,10 +85,11 @@ The variants side by side — one obvious primary per screen, `clear` for the se
 
 <span className="sb-sr-only">
 
-| Part | `data-part` | Renders    | Purpose                                                      |
-| :--- | :---------- | :--------- | :----------------------------------------------------------- |
-| Root | `root`      | `<button>` | Fill, radius, focus ring, and the disabled state             |
-| Icon | `icon`      | `<svg>`    | The optional leading glyph, rendered only when `icon` is set |
+| Part  | `data-part` | Renders    | Purpose                                                                      |
+| :---- | :---------- | :--------- | :--------------------------------------------------------------------------- |
+| Root  | `root`      | `<button>` | Fill, radius, focus ring, and the disabled state                             |
+| Icon  | `icon`      | `<span>`   | Round tinted chip holding the leading `<svg>`, rendered only when `icon` set |
+| Label | `label`     | `<span>`   | Wraps `children`, rendered only when a label is passed                       |
 
 </span>
 
@@ -168,8 +169,9 @@ The [brand guidelines](?path=/docs/brand-guidelines--docs) shape buttons in thre
 
 ## Styling
 
-- `--ds-space-xs` — gap between the icon and the label.
+- `--ds-space-xs` — gap between the icon and the label, and the icon chip's padding.
 - `--ds-radius-pill` — border radius when `round` is set.
+- `--ds-radius-round` — the icon chip's shape. Its tint is `currentcolor` at 16%, not a token.
 - `--ds-color-text-primary` — text colour for the `clear` variant.
 - `--ds-color-action-subtle-hover` — hover fill for the `clear` variant.
 - `className` merges with the component's own classes rather than replacing them.
@@ -242,6 +244,7 @@ Merged onto the root alongside the component's own `droppy-Button` class.
 - **2025-03**: the `icon` prop was retyped from plain `string` to the `IconName` string-literal union, making invalid icon names a compile-time error; Droppy inherits this closed, typed icon set ([IconName union](https://github.com/yannbf/mealdrop/commit/14cf17a324a99c4744eec1495810f96d4e17bc5d), [mealdrop #42](https://github.com/yannbf/mealdrop/pull/42)).
 - **2026-07**: Button swapped its internals to Base UI's Button while preserving Mealdrop's boolean-modifier API (`clear`, `round`, `large`, `icon`, `iconSize`) rather than a variant enum, so every call site — including icon-only close buttons like `<Button clear round icon="cross" />` — swapped without prop changes; styles moved onto tokens with a single :focus-visible ring and data-disabled styling ([buttons migration commit](https://github.com/yannbf/mealdrop/commit/c3c8adeb8e81c6e2c545b65728ed43a1aaf5d21e), [migration commit](https://github.com/yannbf/mealdrop/commit/dea29009cb06ec78eb7e2c52f216da78d913e747)).
 - **2026-07**: buttons follow the [brand guidelines](?path=/docs/brand-guidelines--docs) type roles — Hind is the "text and UI face for body copy, labels, and buttons", set at the small step and regular weight, never the display face or ALL CAPS — so a CTA earns attention through its fill rather than its typography; dark mode re-decides the primary action's role rather than inverting it (neutral in light, soft green becoming "the primary button" in dark).
+- **2026-11**: the label moved into its own `label` part and the leading icon into a round chip tinted from `currentcolor`, giving icon-augmented actions a distinct glyph target and both parts stable `data-part` hooks for styling; icon-only buttons drop the tint so close buttons stay a bare glyph.
 - **2026-07**: icon-to-label spacing moved to CSS `gap` instead of Mealdrop's dedicated spacer element — one fewer DOM node for the same 1rem — with the icon slot as a typed `icon?: IconName` prop rendering before the label ([Mealdrop parity doc](https://github.com/yannbf/droppy-ds/blob/main/docs/MEALDROP-PARITY.md), [initial component set](https://github.com/yannbf/droppy-ds/commit/8790c8460335870f6ca26be9850710ff6023cc61)).
 - **2026-07**: the theme ships `line-height: 1` and `gap: 0.5rem` as brand defaults; Mealdrop had to restore `line-height: normal` and zero gap in overrides to keep its original 54px height, documenting Button's height and built-in icon gap as theme opinions that diverge from the pre-migration design ([button height commit](https://github.com/yannbf/mealdrop/commit/8de6ca1aecc1febd479ed80245430c1d810dcf66)).
 - **Built on Base UI [`Button`](https://base-ui.com/react/components/button).** Droppy supplies the props, the theme classes, and the copy around it.

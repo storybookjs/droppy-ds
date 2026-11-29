@@ -53,7 +53,15 @@ export const Button = ({
     )}
     {...rest}
   >
-    {icon && <Icon data-part="icon" name={icon} size={iconSize} />}
-    {children}
+    {icon && (
+      <span data-part="icon" className="droppy-Button-iconChip">
+        <Icon name={icon} size={iconSize} />
+      </span>
+    )}
+    {children != null && children !== false && (
+      <span data-part="label" className="droppy-Button-label">
+        {children}
+      </span>
+    )}
   </BaseButton>
 )

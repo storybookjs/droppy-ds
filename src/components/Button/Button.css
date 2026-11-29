@@ -25,6 +25,27 @@
   stroke: currentcolor;
 }
 
+/* Tinted from currentcolor so the chip reads on both the filled and clear
+   variants without a dedicated token. */
+.droppy-Button-iconChip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--ds-space-xs);
+  border-radius: var(--ds-radius-round);
+  background-color: color-mix(in srgb, currentcolor 16%, transparent);
+}
+
+/* Icon-only buttons (e.g. a round close button) keep a bare glyph. */
+.droppy-Button-iconChip:only-child {
+  padding: 0;
+  background-color: transparent;
+}
+
+.droppy-Button-label {
+  display: inline-block;
+}
+
 .droppy-Button--clear {
   color: var(--ds-color-text-primary);
   background-color: transparent;
