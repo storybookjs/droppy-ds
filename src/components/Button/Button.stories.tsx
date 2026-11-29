@@ -208,7 +208,13 @@ export const Anatomy: Story = {
         {
           id: 'icon',
           name: 'Icon',
-          description: 'The optional leading glyph, spaced from the label with `gap`.',
+          description:
+            'The optional leading glyph in a round tinted chip, spaced from the label with `gap`; bare when the button is icon-only.',
+        },
+        {
+          id: 'label',
+          name: 'Label',
+          description: 'The `<span>` wrapping `children`, rendered only when a label is passed.',
         },
       ],
     } satisfies AnatomyParameters,
