@@ -1,0 +1,40 @@
+.droppy-Skeleton {
+  display: inline-block;
+  vertical-align: middle;
+  width: 100%;
+  height: 1em;
+  border-radius: var(--ds-radius-control);
+  background-color: var(--ds-color-skeleton-base);
+  background-image: linear-gradient(
+    90deg,
+    var(--ds-color-skeleton-base) 25%,
+    var(--ds-color-skeleton-highlight) 50%,
+    var(--ds-color-skeleton-base) 75%
+  );
+  background-repeat: repeat;
+  background-size: 200% 100%;
+  /* The brand's 150-300ms interaction motion is tuned for state changes, not
+     a large-surface sweep — a shimmer at that speed reads as flickering. */
+  animation: droppy-skeleton-shimmer 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .droppy-Skeleton {
+    background-image: none;
+    background-color: var(--ds-color-skeleton-base);
+    animation: none;
+  }
+}
+
+/* With a 200%-wide gradient tile, 100% → -100% travels exactly one tile
+   period — one evenly-eased sweep per cycle. A 200% → -200% span is two
+   periods, which reads as an uneven double pulse. */
+@keyframes droppy-skeleton-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+
+  100% {
+    background-position: -100% 0;
+  }
+}

@@ -1,0 +1,5 @@
+packages:
+  - '.'
+
+patchedDependencies:
+  '@terrazzo/plugin-css': patches/@terrazzo__plugin-css.patch
