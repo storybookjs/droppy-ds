@@ -1,7 +1,7 @@
 # Mealdrop parity
 
 These components started as Mealdrop's, migrated to Base UI in
-[mealdrop#63](https://github.com/yannbf/mealdrop/pull/63). Props are unchanged, so swapping
+[mealdrop#63](https://github.com/storybookjs/mealdrop/pull/63). Props are unchanged, so swapping
 Mealdrop's local components for these is an import change. Rendering differs in the ways below.
 
 Each entry is deliberate. A design system that reproduces an app's workarounds isn't a design
