@@ -5,7 +5,7 @@ description: Standards for droppy-ds component documentation — MDX facet struc
 
 # Component documentation standard
 
-This repository is [yannbf/droppy-ds](https://github.com/yannbf/droppy-ds) — Droppy, the design system of Mealdrop Corp. Its consumer application is [yannbf/mealdrop](https://github.com/yannbf/mealdrop); the arm that consumes this package is the [`agentic-reference/droppy`](https://github.com/yannbf/mealdrop/tree/agentic-reference/droppy) branch. DropBoard is Mealdrop Corp's restaurant-partner back office, and has no repository of its own — it exists in these docs as the second brand the system has to serve.
+This repository is [storybookjs/droppy-ds](https://github.com/storybookjs/droppy-ds) — Droppy, the design system of Mealdrop Corp. Its consumer application is [storybookjs/mealdrop](https://github.com/storybookjs/mealdrop); the arm that consumes this package is the [`agentic-reference/droppy`](https://github.com/storybookjs/mealdrop/tree/agentic-reference/droppy) branch. DropBoard is Mealdrop Corp's restaurant-partner back office, and has no repository of its own — it exists in these docs as the second brand the system has to serve.
 
 Every component lives in `src/components/<Name>/` as five files: `<Name>.tsx`, `<Name>.css`, `<Name>.stories.tsx`, `<Name>.mdx`, `index.ts`. The MDX page is not an afterthought — it is part of the component's contract, and a code change that makes the page stale is an incomplete change.
 
@@ -38,7 +38,7 @@ Every component ships at least one story tagged `tags: ['examples']`, and its MD
 What separates an example from the rest of the page:
 
 - **It is a screen, not a prop demo.** The `api-ref` stories already show one prop each. An example shows the component doing its job inside a composition it actually appears in — the surrounding `Heading`, `Body`, `Card` and siblings included.
-- **Mine the real app for content.** Mealdrop is [yannbf/mealdrop](https://github.com/yannbf/mealdrop), branch [`agentic-reference/droppy`](https://github.com/yannbf/mealdrop/tree/agentic-reference/droppy) — the arm that consumes this design system. Its [`src/stub/restaurants.ts`](https://github.com/yannbf/mealdrop/blob/agentic-reference/droppy/src/stub/restaurants.ts) and [`src/stub/categories.ts`](https://github.com/yannbf/mealdrop/blob/agentic-reference/droppy/src/stub/categories.ts) hold the real names, prices, photos and copy. "Burger Kingdom", the €8.50 Cheeseburger and "Nicest place for burgers" beat any invented placeholder, and they make the same tile recognisable across the components that build it.
+- **Mine the real app for content.** Mealdrop is [storybookjs/mealdrop](https://github.com/storybookjs/mealdrop), branch [`agentic-reference/droppy`](https://github.com/storybookjs/mealdrop/tree/agentic-reference/droppy) — the arm that consumes this design system. Its [`src/stub/restaurants.ts`](https://github.com/storybookjs/mealdrop/blob/agentic-reference/droppy/src/stub/restaurants.ts) and [`src/stub/categories.ts`](https://github.com/storybookjs/mealdrop/blob/agentic-reference/droppy/src/stub/categories.ts) hold the real names, prices, photos and copy. "Burger Kingdom", the €8.50 Cheeseburger and "Nicest place for burgers" beat any invented placeholder, and they make the same tile recognisable across the components that build it.
 - **Make it stateful when the interaction is the point.** A cart total that follows the stepper, a line total that follows the servings select — a static screenshot of an interactive composition argues nothing.
 - **Say what the composition argues for.** Both the story's JSDoc and the MDX prose explain why it is shaped this way: which prop earns its keep here, what the app did before, what would go wrong otherwise. `Select`'s example exists to show per-option coercion against Mealdrop's blanket `Number()`; `Progress` sits beside `ProgressBar` because only one of them can express "unknown".
 - **Absence is a story.** When Mealdrop never imports the component, do not invent an import for it. Either build the DropBoard (back-office) case, or show what the component replaces — the hand-rolled composition it collapses. Say plainly which it is.
@@ -90,22 +90,22 @@ The writing conventions follow the practice the major systems share
 
 - Dated bullets, `- **YYYY-MM**: …`, oldest first. The final bullet is the **Built on …** line stating what the component is built on.
 - Record **Droppy's decisions only** — never the upstream primitive's own history (no "Base UI decided…"), and no inventories of what a primitive supplies. If the decision was made by Base UI, it does not belong here.
-- Usable citations: pre-Droppy Mealdrop commits (`yannbf/mealdrop`), droppy-ds commits and PRs, the [parity doc](https://github.com/yannbf/droppy-ds/blob/main/docs/MEALDROP-PARITY.md). Never cite transient agentic work: wave commits, Mealdrop's Droppy-adoption PRs, coverage percentages.
+- Usable citations: pre-Droppy Mealdrop commits (`storybookjs/mealdrop`), droppy-ds commits and PRs, the [parity doc](https://github.com/storybookjs/droppy-ds/blob/main/docs/MEALDROP-PARITY.md). Never cite transient agentic work: wave commits, Mealdrop's Droppy-adoption PRs, coverage percentages.
 - Brand claims must be anchored in Droppy's own docs — the Brand guidelines page (`?path=/docs/brand-guidelines--docs`) or the Design tokens pages — quoting their actual wording. If a rule is not codified there, state the decision plainly without a quote.
 - Keep resolution narratives concise: state the outcome ("removed in [droppy-ds #16], closing [#10]"), not the intermediate attempts — unless a rejection _is_ the current state.
 
 ## Known issues rules
 
 - Every bullet references a real GitHub issue:
-  `- [#N](https://github.com/yannbf/droppy-ds/issues/N): one-sentence defect. **Workaround:** how to cope.`
+  `- [#N](https://github.com/storybookjs/droppy-ds/issues/N): one-sentence defect. **Workaround:** how to cope.`
 - Qualified workarounds use `**Workaround** (partial):` / `(fragile):` / `(hacky):`. No workaround → plain prose: `No workaround — <why>.`
 - No status tags — never "(open)", "systemic", or similar.
 - A new finding gets an issue **filed first** (format below), then referenced. Never leave a finding in the docs without an issue.
 - Include the repo's systemic issues where they genuinely apply — verify in source, don't copy blindly:
-  - [#125](https://github.com/yannbf/droppy-ds/issues/125) closed prop surface (no `...rest` spread / no `HTMLAttributes` extension)
-  - [#122](https://github.com/yannbf/droppy-ds/issues/122) no `forwardRef` — only when the props type actually accepts `ref`
-  - [#129](https://github.com/yannbf/droppy-ds/issues/129) box-shadow-only focus ring — only when the component has focusable parts
-  - [#138](https://github.com/yannbf/droppy-ds/issues/138) unnamespaced theme classes — only when it uses the theme layer's bare class names
+  - [#125](https://github.com/storybookjs/droppy-ds/issues/125) closed prop surface (no `...rest` spread / no `HTMLAttributes` extension)
+  - [#122](https://github.com/storybookjs/droppy-ds/issues/122) no `forwardRef` — only when the props type actually accepts `ref`
+  - [#129](https://github.com/storybookjs/droppy-ds/issues/129) box-shadow-only focus ring — only when the component has focusable parts
+  - [#138](https://github.com/storybookjs/droppy-ds/issues/138) unnamespaced theme classes — only when it uses the theme layer's bare class names
 
 ## GitHub issue format
 
@@ -132,7 +132,7 @@ The writing conventions follow the practice the major systems share
 
 This file states point-in-time facts, and stale instructions are worse than none — **whenever your change invalidates a fact written here, update this file (and AGENTS.md) in the same PR**. Do not wait to be asked. Concretely:
 
-- **Systemic issues**: the #122/#125/#129/#138 list above is only valid while those issues are open. Before citing one, verify it (`gh issue view <n> --repo yannbf/droppy-ds`). If you fix a systemic issue: remove it from the list above, sweep every component MDX for known-issues bullets referencing it (`grep -rn "issues/<n>" src/components --include="*.mdx"`) and delete them, and record the fix where it's decision-log-worthy. The same sweep applies to any tracked issue you close.
+- **Systemic issues**: the #122/#125/#129/#138 list above is only valid while those issues are open. Before citing one, verify it (`gh issue view <n> --repo storybookjs/droppy-ds`). If you fix a systemic issue: remove it from the list above, sweep every component MDX for known-issues bullets referencing it (`grep -rn "issues/<n>" src/components --include="*.mdx"`) and delete them, and record the fix where it's decision-log-worthy. The same sweep applies to any tracked issue you close.
 - **Facet structure**: if facets are added, removed, or reordered, update the facet table above and confirm the exemplar pages still match.
 - **Example exemplars**: `Accordion.mdx` (two DropBoard compositions) and `Select.mdx` (the coercion argument) are the reference examples facets. If they stop being representative, point at better ones.
 - **Exemplars**: if `Tabs.mdx` or `Card.mdx` stop being representative (restructured, deprecated), point to better ones.

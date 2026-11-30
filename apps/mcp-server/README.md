@@ -19,10 +19,10 @@ Install URLs (long form; the package is not on npm):
 
 ```bash
 # By commit sha (immutable — use this for pinned experiment runs)
-npm i https://pkg.pr.new/yannbf/droppy-ds/@droppy/mcp@<sha>
+npm i https://pkg.pr.new/storybookjs/droppy-ds/@droppy/mcp@<sha>
 
 # By branch name (mutable — resolves to the branch's latest published commit)
-npm i https://pkg.pr.new/yannbf/droppy-ds/@droppy/mcp@experiment/empty
+npm i https://pkg.pr.new/storybookjs/droppy-ds/@droppy/mcp@experiment/empty
 ```
 
 The tarball is self-contained: extracting it and running `node package/dist/cli.js` works

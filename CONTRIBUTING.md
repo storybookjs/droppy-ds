@@ -66,5 +66,5 @@ step.
 a SHA:
 
 ```bash
-npm install "@droppy-ui/design-system@https://pkg.pr.new/yannbf/droppy-ds/@droppy-ui/design-system@<sha>"
+npm install "@droppy-ui/design-system@https://pkg.pr.new/storybookjs/droppy-ds/@droppy-ui/design-system@<sha>"
 ```

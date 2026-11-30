@@ -4,11 +4,11 @@
   "description": "Droppy design system — React components built on Base UI and the Droppy theme.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yannbf/droppy-ds.git"
+    "url": "git+https://github.com/storybookjs/droppy-ds.git"
   },
   "license": "MIT",
-  "homepage": "https://github.com/yannbf/droppy-ds#readme",
-  "bugs": "https://github.com/yannbf/droppy-ds/issues",
+  "homepage": "https://github.com/storybookjs/droppy-ds#readme",
+  "bugs": "https://github.com/storybookjs/droppy-ds/issues",
   "storybook": {
     "url": "https://main--6a6b3f5765e7f685e7f73656.chromatic.com",
     "title": "Droppy Design System"

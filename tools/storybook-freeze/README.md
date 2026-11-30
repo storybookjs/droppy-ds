@@ -17,7 +17,7 @@ Each pushed branch triggers the Storybook MCP preview workflow, which publishes 
 Storybook manifests as an installable `@droppy/mcp` server on pkg.pr.new:
 
 ```
-https://pkg.pr.new/yannbf/droppy-ds/@droppy/mcp@experiment/<name>
+https://pkg.pr.new/storybookjs/droppy-ds/@droppy/mcp@experiment/<name>
 ```
 
 Serving that package is what makes a branch's facet selection observable: the library build is

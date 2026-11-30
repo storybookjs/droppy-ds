@@ -7,7 +7,7 @@ name: Storybook MCP preview
 # documentation that branch keeps.
 #
 # Install URLs:
-#   https://pkg.pr.new/yannbf/droppy-ds/@droppy/mcp@<sha|branch>
+#   https://pkg.pr.new/storybookjs/droppy-ds/@droppy/mcp@<sha|branch>
 
 on:
   push:
