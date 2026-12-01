@@ -47,11 +47,11 @@ const meta = {
   argTypes: {
     value: { control: 'number', description: 'Current quantity.' },
     onChange: { description: 'Receives the new quantity on each click.' },
-    min: { control: 'number', description: 'Lower bound. Minus disables here. Defaults to 1.' },
-    max: { control: 'number', description: 'Upper bound. Plus disables here. Defaults to 10.' },
+    min: { control: 'number', description: 'Lower bound after which the Minus button disables.' },
+    max: { control: 'number', description: 'Upper bound after which the Plus button disables.' },
     'aria-label': {
       control: 'text',
-      description: 'Accessible name for the control group. Defaults to “quantity”.',
+      description: 'Accessible name for the control group.',
     },
     className: {
       control: 'text',
