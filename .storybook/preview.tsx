@@ -1,37 +1,22 @@
 import { definePreview } from '@storybook/react-vite'
 import addonA11y from '@storybook/addon-a11y';
 import addonDocs from '@storybook/addon-docs';
+import addonThemes, { withThemeByDataAttribute } from '@storybook/addon-themes';
 
-// The same single stylesheet consumers import as `@droppy-ui/design-system/styles.css`:
-// tokens, theme layer and every component's CSS.
-import '../src/styles/index.css';
+// The stylesheet consumers import once in their app entry: design tokens, theme
+// chrome and every component's styles. Components never import CSS themselves.
+import '../src/styles/index.css'
 
 export default definePreview({
-  addons: [addonA11y(), addonDocs()],
-  globalTypes: {
-    theme: {
-      description: 'Droppy colour theme',
-      toolbar: {
-        title: 'Theme',
-        icon: 'mirror',
-        items: [
-          { value: 'light', title: 'Light', icon: 'sun' },
-          { value: 'dark', title: 'Dark', icon: 'moon' },
-        ],
-        dynamicTitle: true,
-      },
-    },
-  },
-  // Pinned rather than left to the OS preference, so stories and their
-  // computed-style assertions render the same on every machine.
-  initialGlobals: { theme: 'light' },
+  addons: [addonA11y(), addonDocs(), addonThemes()],
   decorators: [
-    (Story, { globals }) => {
-      // The theming contract from the README: tokens switch on `data-ds-theme`
-      // on the root element.
-      document.documentElement.dataset.dsTheme = globals.theme === 'dark' ? 'dark' : 'light';
-      return <Story />;
-    },
+    // The tokens switch on `data-ds-theme` on the root element. Left unset they
+    // follow the OS preference, so the attribute is always set explicitly here.
+    withThemeByDataAttribute({
+      themes: { light: 'light', dark: 'dark' },
+      defaultTheme: 'light',
+      attributeName: 'data-ds-theme',
+    }),
   ],
   parameters: {
     controls: {
@@ -40,5 +25,15 @@ export default definePreview({
        date: /Date$/i,
       },
     },
+    // Surface tokens rather than fixed colors, so the canvas follows the
+    // selected theme.
+    backgrounds: {
+      options: {
+        page: { name: 'ds-color-surface-page', value: 'var(--ds-color-surface-page)' },
+        card: { name: 'ds-color-surface-card', value: 'var(--ds-color-surface-card)' },
+        sunken: { name: 'ds-color-surface-sunken', value: 'var(--ds-color-surface-sunken)' },
+      },
+    },
   },
+  initialGlobals: { backgrounds: { value: 'page' } },
 });
