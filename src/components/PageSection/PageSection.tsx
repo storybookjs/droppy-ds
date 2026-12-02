@@ -12,6 +12,10 @@ export type PageSectionProps = {
   children: ReactNode
 }
 
+/**
+ * A titled content section, made of a heading and an optional "view all" action above whatever
+ * the caller composes below it, like a home page's Categories or Restaurants row.
+*/
 export const PageSection = ({
   title,
   topButtonLabel,
