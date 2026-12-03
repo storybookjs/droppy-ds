@@ -43,7 +43,7 @@ export const CurrentPageLinked = meta.story({
   },
 })
 
-export const SingleLevel = meta.story({
+export const SingleAncestor = meta.story({
   args: { items: [{ label: 'Home', href: '/' }, { label: 'Categories' }] },
 })
 
