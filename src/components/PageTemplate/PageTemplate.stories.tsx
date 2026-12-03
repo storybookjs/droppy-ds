@@ -30,7 +30,7 @@ const meta = preview.meta({
   args: { children: pageContent },
 })
 
-export const Default = meta.story({
+export const FullPageTemplate = meta.story({
   args: {
     header: <TopBanner title="Burger Palace" />,
     footer: (
