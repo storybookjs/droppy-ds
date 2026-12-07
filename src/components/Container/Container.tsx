@@ -13,6 +13,9 @@ type DefaultProps = {
 
 export type ContainerProps = DefaultProps & Omit<ComponentProps<'div'>, keyof DefaultProps>
 
+/**
+ * A max-width page wrapper with responsive side padding, for whole page content.
+ */
 export const Container = ({
   children,
   desktopOnly = false,

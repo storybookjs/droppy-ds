@@ -13,6 +13,9 @@ export type IconProps = {
   size?: number | string
 } & Omit<ComponentProps<'svg'>, 'color'>
 
+/**
+ * Icons from the Droppy brand rendered as inlined SVG, with customizable size and color.
+ */
 export const Icon = ({ name, color, size = '1.5rem', className, style, ...rest }: IconProps) => {
   const icon = icons[name]
 

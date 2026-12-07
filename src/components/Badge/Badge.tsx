@@ -13,6 +13,10 @@ type DefaultProps = {
 export type BadgeProps = DefaultProps &
   Omit<ComponentProps<'span'>, keyof DefaultProps | 'children'>
 
+/**
+ * A short, static label attached to an element, that highlights metadata 
+ * about the element so users can identify it without parsing the entire content.
+ */
 export const Badge = ({ text, variant = 'neutral', className, ...rest }: BadgeProps) => (
   <span
     data-part="root"

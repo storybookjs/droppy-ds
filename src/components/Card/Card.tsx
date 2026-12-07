@@ -13,6 +13,9 @@ type DefaultProps = {
 
 export type CardProps = DefaultProps & Omit<ComponentProps<'div'>, keyof DefaultProps>
 
+/**
+ * A rounded, clipped surface for grouping content: a restaurant tile, a food item, an order summary.
+ */
 export const Card = ({
   children,
   interactive = false,

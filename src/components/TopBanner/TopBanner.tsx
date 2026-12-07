@@ -16,6 +16,9 @@ export type TopBannerProps = {
   className?: string
 }
 
+/**
+ * A full-width band at the top of a page, with a title and either a theme color or hero image.
+ */
 export const TopBanner = ({ title, level = 1, photoUrl, className }: TopBannerProps) => (
   <div
     data-part="root"
