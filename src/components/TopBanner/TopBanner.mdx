@@ -1,0 +1,51 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as TopBannerStories from './TopBanner.stories'
+
+<Meta of={TopBannerStories} />
+
+# TopBanner
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- The header band of a page that wants a large title over either a flat brand color or a hero
+  photo — a category list, a restaurant detail page, a confirmation screen.
+
+## When not to use
+
+- A section title inline with the rest of the page's content — use
+  [PageSection](?path=/docs/layout-structure-pagesection--docs) instead; `TopBanner` is a full-width
+  band meant to sit above the page's content column, not inside it.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={TopBannerStories.Anatomy} />
+
+<Anatomy of={TopBannerStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part  | `data-part` | Renders                   | Purpose                                                        |
+| :---- | :---------- | :------------------------ | :------------------------------------------------------------- |
+| Root  | `root`      | `<div>`                   | The band, carrying the background image when `photoUrl` is set |
+| Title | `title`     | `<h1>`–`<h5>` per `level` | Switched to its on-photo treatment when there is a photo       |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [PageSection](?path=/docs/layout-structure-pagesection--docs) — a titled content section for inside
+  the page, instead of a full-width header band.
+- [Heading](?path=/docs/typography-heading--docs) — the title's underlying component.
+
+{/* END: when-to-use */}

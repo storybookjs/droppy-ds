@@ -47,3 +47,26 @@ export const WithDisabledTab = meta.story({
     tabs: restaurantTabs.map((tab) => (tab.value === 'reviews' ? { ...tab, disabled: true } : tab)),
   },
 })
+
+export const Anatomy = meta.story({
+  parameters: {
+    anatomy: {
+      parts: [
+        {
+          id: 'root',
+          name: 'Root',
+          description: 'Owns the active value and links tabs to panels.',
+        },
+        { id: 'list', name: 'List', description: 'The `role="tablist"` row.' },
+        { id: 'tab', name: 'Tab', description: 'One button per entry, carrying `aria-selected`.' },
+        {
+          id: 'indicator',
+          name: 'Indicator',
+          description: 'The sliding underline; writes the active tab’s position as CSS variables.',
+        },
+        { id: 'viewport', name: 'Viewport', description: 'Wraps the panels.' },
+        { id: 'panel', name: 'Panel', description: 'One per tab; only the active one is shown.' },
+      ],
+    },
+  },
+})

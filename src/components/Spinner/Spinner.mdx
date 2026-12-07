@@ -1,0 +1,52 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as SpinnerStories from './Spinner.stories'
+
+<Meta of={SpinnerStories} />
+
+# Spinner
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- An indeterminate wait with no content shape to preview yet — a full page or section load before
+  anything is known about what will render.
+
+## When not to use
+
+- A wait where the eventual content's shape is already known — a card, a list row, a form. Use
+  [Skeleton](?path=/docs/feedback-status-skeleton--docs) instead, so the layout doesn't jump once the
+  real content arrives.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={SpinnerStories.Anatomy} />
+
+<Anatomy of={SpinnerStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part    | `data-part` | Renders        | Purpose                                                  |
+| :------ | :---------- | :------------- | :------------------------------------------------------- |
+| Root    | `root`      | `<div>`        | The `role="status"` wrapper carrying the accessible name |
+| Graphic | `graphic`   | `<svg>`        | The `aria-hidden` drawing surface                        |
+| Dot     | `dot`       | `<circle>` × 3 | Same keyframes, staggered by negative `animation-delay`  |
+| Arc     | `arc`       | `<path>` × 3   | The sweeping wedges behind the dots                      |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [Skeleton](?path=/docs/feedback-status-skeleton--docs) — a shape-matching placeholder to use instead,
+  when the loading content's layout is already known.
+
+{/* END: when-to-use */}

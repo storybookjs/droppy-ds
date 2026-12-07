@@ -1,0 +1,52 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as CarouselStories from './Carousel.stories'
+
+<Meta of={CarouselStories} />
+
+# Carousel
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- A horizontally browsable row of same-shaped items where showing a fixed count per breakpoint
+  matters more than showing everything at once — a restaurant list, a category rail.
+
+## When not to use
+
+- A small, fixed set of items that all fit comfortably in the available width — a plain flex or
+  grid row needs no carousel machinery.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={CarouselStories.Anatomy} />
+
+<Anatomy of={CarouselStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part      | `data-part` | Renders    | Purpose                                                    |
+| :-------- | :---------- | :--------- | :--------------------------------------------------------- |
+| Root      | `root`      | `<div>`    | Carries the item counts as CSS custom properties           |
+| Viewport  | `viewport`  | `<div>`    | The clipped window Embla drives                            |
+| Container | `container` | `<div>`    | The track that slides horizontally                         |
+| Slide     | `slide`     | `<div>`    | One wrapper per child; dims when not almost fully in view  |
+| Nav       | `nav`       | `<button>` | Previous/next; mounted only when that direction can scroll |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [IconButton](?path=/docs/actions-iconbutton--docs) — the arrow control `Carousel` builds on.
+- [Card](?path=/docs/media-content-card--docs) — a common shape for carousel items.
+
+{/* END: when-to-use */}

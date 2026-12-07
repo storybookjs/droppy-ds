@@ -1,0 +1,50 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ProgressBarStories from './ProgressBar.stories'
+
+<Meta of={ProgressBarStories} />
+
+# ProgressBar
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- Progress through a known, finite sequence — a wizard's steps, an upload's byte count, a form's
+  page count — where the caller can compute a `value`/`max` ratio at any moment.
+
+## When not to use
+
+- For a wait with no known duration or step count — an indeterminate spinner reads honestly where
+  a determinate bar would imply progress that isn't real. Use
+  [Skeleton](?path=/docs/feedback-status-skeleton--docs) for a loading placeholder instead.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={ProgressBarStories.Anatomy} />
+
+<Anatomy of={ProgressBarStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part | `data-part` | Renders | Purpose                                                              |
+| :--- | :---------- | :------ | :------------------------------------------------------------------- |
+| Root | `root`      | `<div>` | `role="progressbar"` with `aria-valuenow`/`-min`/`-max` and the name |
+| Fill | `fill`      | `<div>` | The width-driven bar; purely visual                                  |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [Skeleton](?path=/docs/feedback-status-skeleton--docs) — for an indeterminate loading placeholder
+  instead of a value-driven bar.
+
+{/* END: when-to-use */}

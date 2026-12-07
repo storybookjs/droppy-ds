@@ -1,0 +1,49 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as BodyStories from './Body.stories'
+
+<Meta of={BodyStories} />
+
+# Body
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- Paragraph copy, helper text, and captions that carry no heading semantics of their own.
+- A form label or figure caption, chosen via `type`, that should still share the body type scale.
+
+## When not to use
+
+- A page or section title that belongs in the document outline — use
+  [Heading](?path=/docs/typography-heading--docs) instead, so it's announced as a heading and
+  reachable via a screen reader's heading-navigation tools.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={BodyStories.Anatomy} />
+
+<Anatomy of={BodyStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part | `data-part` | Renders                                       | Purpose                                                |
+| :--- | :---------- | :-------------------------------------------- | :----------------------------------------------------- |
+| Root | `root`      | `<p>` / `<span>` / `<label>` / `<figcaption>` | The text element, carrying the size and weight classes |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- For a page or section title that belongs in the document outline, use
+  [Heading](?path=/docs/typography-heading--docs).
+
+{/* END: when-to-use */}

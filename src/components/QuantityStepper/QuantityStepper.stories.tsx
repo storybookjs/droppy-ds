@@ -38,3 +38,25 @@ export const AtMaximum = meta.story({
 export const CustomRange = meta.story({
   args: { value: 0, min: 0, max: 3, 'aria-label': 'extra toppings' },
 })
+
+export const Anatomy = meta.story({
+  args: { value: 2 },
+  parameters: {
+    anatomy: {
+      parts: [
+        {
+          id: 'root',
+          name: 'Root',
+          description: 'The `role="group"` wrapper carrying the accessible name.',
+        },
+        { id: 'decrement', name: 'Decrement', description: 'The minus button; disabled at `min`.' },
+        {
+          id: 'value',
+          name: 'Value',
+          description: 'The current quantity, `aria-live="polite"` so changes are announced.',
+        },
+        { id: 'increment', name: 'Increment', description: 'The plus button; disabled at `max`.' },
+      ],
+    },
+  },
+})

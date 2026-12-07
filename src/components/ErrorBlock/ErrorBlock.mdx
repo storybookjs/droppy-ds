@@ -1,0 +1,54 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ErrorBlockStories from './ErrorBlock.stories'
+
+<Meta of={ErrorBlockStories} />
+
+# ErrorBlock
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- An empty result set that still needs a way forward — no restaurants in a category, an empty
+  search.
+- A 404 or 500 branch of a page, paired with a way back — home, retry, or the previous list.
+
+## When not to use
+
+- A shape-matching placeholder while content is still on its way — use
+  [Skeleton](?path=/docs/feedback-status-skeleton--docs) instead. `ErrorBlock` is for a state that has
+  already resolved to "nothing here," not one still loading.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={ErrorBlockStories.Anatomy} />
+
+<Anatomy of={ErrorBlockStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part         | `data-part`    | Renders    | Purpose                                                 |
+| :----------- | :------------- | :--------- | :------------------------------------------------------ |
+| Root         | `root`         | `<div>`    | The centred column holding the whole message            |
+| Title        | `title`        | `<h2>`     | What happened                                           |
+| Illustration | `illustration` | `<div>`    | The optional slot; absent, nothing renders in its place |
+| Body         | `body`         | `<p>`      | The explanation                                         |
+| Action       | `action`       | `<button>` | The single recovery action                              |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [Skeleton](?path=/docs/feedback-status-skeleton--docs) — a shape-matching placeholder for content
+  that's still loading, rather than a state that has already resolved to empty or failed.
+
+{/* END: when-to-use */}

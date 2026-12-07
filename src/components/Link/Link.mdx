@@ -1,0 +1,49 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as LinkStories from './Link.stories'
+
+<Meta of={LinkStories} />
+
+# Link
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- A link inside a sentence, a paragraph, or a short inline list of related links.
+
+## When not to use
+
+- A primary or secondary action a visitor is meant to notice and act on — use
+  [Button](?path=/docs/actions-button--docs) instead.
+- A trail of ancestor pages — use [Breadcrumb](?path=/docs/navigation-breadcrumb--docs).
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={LinkStories.Anatomy} />
+
+<Anatomy of={LinkStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part | `data-part` | Renders                         | Purpose                                     |
+| :--- | :---------- | :------------------------------ | :------------------------------------------ |
+| Root | `root`      | `<a>` (or the `render` element) | The link: colour, underline, and focus ring |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [Breadcrumb](?path=/docs/navigation-breadcrumb--docs) — for a trail of ancestor pages, which uses
+  the same `render` pattern.
+- [Button](?path=/docs/actions-button--docs) — for a primary or secondary action.
+
+{/* END: when-to-use */}

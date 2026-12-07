@@ -1,0 +1,49 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as SeparatorStories from './Separator.stories'
+
+<Meta of={SeparatorStories} />
+
+# Separator
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- A plain visual and semantic break between two blocks or groups of content — a form's sections,
+  a toolbar's clusters of controls, a row of inline links.
+
+## When not to use
+
+- Between distinct pages or major layout regions — use a heading, a `Card` boundary, or layout
+  spacing instead; a separator is for dividing content within one region, not for structuring the
+  page itself.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={SeparatorStories.Anatomy} />
+
+<Anatomy of={SeparatorStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part | `data-part` | Renders | Purpose                                                                              |
+| :--- | :---------- | :------ | :----------------------------------------------------------------------------------- |
+| Root | `root`      | `<div>` | The divider, carrying `role="separator"`, `aria-orientation`, and `data-orientation` |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [Card](?path=/docs/media-content-card--docs) — for dividing distinct regions of a page rather
+  than content within one region.
+
+{/* END: when-to-use */}

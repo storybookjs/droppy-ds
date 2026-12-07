@@ -46,3 +46,37 @@ export const CurrentPageLinked = meta.story({
 export const SingleLevel = meta.story({
   args: { items: [{ label: 'Home', href: '/' }, { label: 'Categories' }] },
 })
+
+export const Anatomy = meta.story({
+  args: {
+    items: [
+      { label: 'Home', href: '/' },
+      { label: 'Categories', href: '/categories' },
+      { label: 'Burgers' },
+    ],
+  },
+  parameters: {
+    anatomy: {
+      parts: [
+        { id: 'root', name: 'Root', description: 'The `<nav aria-label="breadcrumb">` landmark.' },
+        { id: 'list', name: 'List', description: 'The `<ol>` — crumb order is document order.' },
+        {
+          id: 'item',
+          name: 'Item',
+          description: 'One `<li>` per crumb, holding it and its separator.',
+        },
+        { id: 'link', name: 'Link', description: 'A crumb with a destination, rendered as `<a>`.' },
+        {
+          id: 'text',
+          name: 'Text',
+          description: 'A crumb with no destination, rendered as `<span>` — usually the last one.',
+        },
+        {
+          id: 'separator',
+          name: 'Separator',
+          description: 'The `aria-hidden` slash between crumbs; never announced.',
+        },
+      ],
+    },
+  },
+})

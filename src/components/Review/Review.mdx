@@ -1,0 +1,47 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ReviewStories from './Review.stories'
+
+<Meta of={ReviewStories} />
+
+# Review
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- Alongside a restaurant or item's name, to show its aggregate rating at a glance.
+
+## When not to use
+
+- A star-input control for a visitor to leave their own rating — `Review` is a read-only display,
+  not a form control.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={ReviewStories.Anatomy} />
+
+<Anatomy of={ReviewStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part | `data-part` | Renders  | Purpose                                        |
+| :--- | :---------- | :------- | :--------------------------------------------- |
+| Root | `root`      | `<div>`  | The wrapper the caller positions               |
+| Text | `text`      | `<span>` | The score line, in the quiet review text token |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [Body](?path=/docs/typography-body--docs) — the typography primitive `Review` builds on.
+
+{/* END: when-to-use */}

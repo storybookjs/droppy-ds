@@ -1,0 +1,51 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ScrollAreaStories from './ScrollArea.stories'
+
+<Meta of={ScrollAreaStories} />
+
+# ScrollArea
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- A fixed-size panel — a card, a comment list, a table of options — whose content can run longer than the space available, without wanting to grow the layout around it.
+
+## When not to use
+
+- For the page itself, rely on native document scrolling — `ScrollArea` is for a panel embedded within the page, not the page's own scroll.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={ScrollAreaStories.Anatomy} />
+
+<Anatomy of={ScrollAreaStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part      | `data-part` | Renders | Purpose                                               |
+| :-------- | :---------- | :------ | :---------------------------------------------------- |
+| Root      | `root`      | `<div>` | The clipped box                                       |
+| Viewport  | `viewport`  | `<div>` | The scrolling window                                  |
+| Content   | `content`   | `<div>` | The wrapper the viewport scrolls                      |
+| Scrollbar | `scrollbar` | `<div>` | One per axis; mounted only once the content overflows |
+| Thumb     | `thumb`     | `<div>` | The draggable handle                                  |
+| Corner    | `corner`    | `<div>` | Only with `orientation="both"`                        |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- For a panel of content the reader reviews alongside the page, in a full-width layout, see [Container](?path=/docs/layout-structure-container--docs).
+- For a panel that slides in from the trailing edge instead of sitting in the page flow, see [Sidebar](?path=/docs/overlays-sidebar--docs).
+
+{/* END: when-to-use */}

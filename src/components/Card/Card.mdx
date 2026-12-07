@@ -1,0 +1,50 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as CardStories from './Card.stories'
+
+<Meta of={CardStories} />
+
+# Card
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- A tile or panel that groups related content and should read as a single surface — a grid
+  item, a summary block, a preview card.
+
+## When not to use
+
+- An overlay that blocks or floats above the page — use [Modal](?path=/docs/overlays-modal--docs)
+  for a blocking decision or [Sidebar](?path=/docs/overlays-sidebar--docs) for a panel reviewed
+  alongside the page. `Card` has no portal, backdrop, or dismissal behavior.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={CardStories.Anatomy} />
+
+<Anatomy of={CardStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part | `data-part` | Renders | Purpose                                                                                |
+| :--- | :---------- | :------ | :------------------------------------------------------------------------------------- |
+| Root | `root`      | `<div>` | The surface: background, radius, resting shadow, and the clipping that keeps images in |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [Modal](?path=/docs/overlays-modal--docs) — for a blocking overlay instead of an inline
+  surface.
+- [Sidebar](?path=/docs/overlays-sidebar--docs) — for a panel reviewed alongside the page.
+
+{/* END: when-to-use */}

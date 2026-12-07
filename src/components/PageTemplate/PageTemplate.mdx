@@ -1,0 +1,49 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as PageTemplateStories from './PageTemplate.stories'
+
+<Meta of={PageTemplateStories} />
+
+# PageTemplate
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- As the outermost layout of a routed page, wrapping the app's own header and footer components
+  around whatever page content renders for that route.
+
+## When not to use
+
+- For a section within a page — use [Container](?path=/docs/layout-structure-container--docs) or
+  [PageSection](?path=/docs/layout-structure-pagesection--docs) instead.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={PageTemplateStories.Anatomy} />
+
+<Anatomy of={PageTemplateStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part    | `data-part` | Renders  | Purpose                                                         |
+| :------ | :---------- | :------- | :-------------------------------------------------------------- |
+| Root    | `root`      | `<div>`  | The column: header, content, footer in order                    |
+| Content | `content`   | `<main>` | The landmark, carrying the min-height that pins the footer down |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [Container](?path=/docs/layout-structure-container--docs) — for constraining width within a page.
+- [PageSection](?path=/docs/layout-structure-pagesection--docs) — for a titled section within a page.
+
+{/* END: when-to-use */}

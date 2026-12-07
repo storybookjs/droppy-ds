@@ -1,0 +1,59 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as TabsStories from './Tabs.stories'
+
+<Meta of={TabsStories} />
+
+# Tabs
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- Content split into a small number of named sections where only one is relevant at a time — a
+  settings page, an item's details vs. reviews, a dashboard's stat groupings.
+
+## When not to use
+
+- For a sequence the user is meant to complete in order, like a checkout or a wizard, use explicit
+  "next"/"back" navigation instead — tabs imply free jumping between sections, not a required
+  order.
+- For content that benefits from being scanned all at once rather than switched between, don't
+  hide it behind tabs — an [Accordion](?path=/docs/layout-structure-accordion--docs) at least keeps
+  every section's title visible, and plain layout keeps everything visible outright.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={TabsStories.Anatomy} />
+
+<Anatomy of={TabsStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part      | `data-part` | Renders    | Purpose                                                                  |
+| :-------- | :---------- | :--------- | :----------------------------------------------------------------------- |
+| Root      | `root`      | `<div>`    | Owns the active value and links tabs to panels                           |
+| List      | `list`      | `<div>`    | The `role="tablist"` row                                                 |
+| Tab       | `tab`       | `<button>` | One per entry, carrying `aria-selected`                                  |
+| Indicator | `indicator` | `<span>`   | The sliding underline; writes the active tab's position as CSS variables |
+| Viewport  | `viewport`  | `<div>`    | Wraps the panels                                                         |
+| Panel     | `panel`     | `<div>`    | One per tab; only the active one shows                                   |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- For several independent sections whose titles should all stay visible at once, see
+  [Accordion](?path=/docs/layout-structure-accordion--docs) instead of hiding content behind tabs.
+- To group a tab panel's content into a raised surface, see
+  [Card](?path=/docs/media-content-card--docs).
+
+{/* END: when-to-use */}

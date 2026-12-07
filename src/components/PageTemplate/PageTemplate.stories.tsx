@@ -23,6 +23,21 @@ const pageContent = (
   </Container>
 )
 
+const pageHeader = <TopBanner title="Burger Palace" />
+
+const pageFooter = (
+  <Container>
+    <FooterCard
+      title="Droppy"
+      links={[
+        { name: 'About us', href: '/about' },
+        { name: 'Careers', href: '/careers' },
+        { name: 'Help centre', href: '/help' },
+      ]}
+    />
+  </Container>
+)
+
 const meta = preview.meta({
   component: PageTemplate,
   tags: ['ai-generated'],
@@ -31,30 +46,30 @@ const meta = preview.meta({
 })
 
 export const Default = meta.story({
-  args: {
-    header: <TopBanner title="Burger Palace" />,
-    footer: (
-      <Container>
-        <FooterCard
-          title="Droppy"
-          links={[
-            { name: 'About us', href: '/about' },
-            { name: 'Careers', href: '/careers' },
-            { name: 'Help centre', href: '/help' },
-          ]}
-        />
-      </Container>
-    ),
-  },
+  args: { header: pageHeader, footer: pageFooter },
   play: async ({ canvas }) => {
     // Only the children sit inside the <main> landmark; header and footer frame it.
     const main = canvas.getByRole('main')
     await expect(main).toContainElement(canvas.getByRole('heading', { name: 'Menu' }))
-    await expect(main).not.toContainElement(
-      canvas.getByRole('heading', { name: 'Burger Palace' })
-    )
+    await expect(main).not.toContainElement(canvas.getByRole('heading', { name: 'Burger Palace' }))
     await expect(main).not.toContainElement(canvas.getByRole('heading', { name: 'Droppy' }))
   },
 })
 
 export const ContentOnly = meta.story({})
+
+export const Anatomy = meta.story({
+  args: { header: pageHeader, footer: pageFooter },
+  parameters: {
+    anatomy: {
+      parts: [
+        { id: 'root', name: 'Root', description: 'The column: header, content, footer in order.' },
+        {
+          id: 'content',
+          name: 'Content',
+          description: 'The `<main>` landmark, carrying the min-height that pins the footer down.',
+        },
+      ],
+    },
+  },
+})

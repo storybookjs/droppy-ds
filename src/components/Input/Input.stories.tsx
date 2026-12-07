@@ -35,3 +35,25 @@ export const WithError = meta.story({
 export const Disabled = meta.story({
   args: { label: 'Delivery address', defaultValue: '12 Market Street', disabled: true },
 })
+
+export const Anatomy = meta.story({
+  args: { label: 'Full name', defaultValue: 'Jane', error: 'Enter your full name' },
+  parameters: {
+    anatomy: {
+      parts: [
+        {
+          id: 'root',
+          name: 'Root',
+          description: 'Base UI’s `Field.Root`, which wires label, control, and error together.',
+        },
+        { id: 'label', name: 'Label', description: 'The `<label>`; absent when `label` is empty.' },
+        { id: 'control', name: 'Control', description: 'The `<input>` itself.' },
+        {
+          id: 'error',
+          name: 'Error',
+          description: 'Always mounted — it holds a non-breaking space when there is no message.',
+        },
+      ],
+    },
+  },
+})

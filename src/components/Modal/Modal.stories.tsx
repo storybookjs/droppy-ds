@@ -66,3 +66,20 @@ export const OpenedFromButton = meta.story({
     await expect(args.onClose).toHaveBeenCalledOnce()
   },
 })
+
+export const Anatomy = meta.story({
+  parameters: {
+    anatomy: {
+      parts: [
+        { id: 'backdrop', name: 'Backdrop', description: 'The dimmed layer behind the dialog.' },
+        {
+          id: 'root',
+          name: 'Popup',
+          description: 'The dialog card: `aria-modal`, the focus trap, and the shape.',
+        },
+        { id: 'topbar', name: 'Top bar', description: 'Holds the close affordance.' },
+        { id: 'close', name: 'Close', description: 'The round icon button that dismisses.' },
+      ],
+    },
+  },
+})

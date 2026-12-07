@@ -52,3 +52,23 @@ export const CssCheck = meta.story({
     await expect(getComputedStyle(button).backgroundColor).toBe('rgb(32, 32, 32)')
   },
 })
+
+export const Anatomy = meta.story({
+  args: { children: 'Order now', icon: 'cart' },
+  parameters: {
+    anatomy: {
+      parts: [
+        {
+          id: 'root',
+          name: 'Root',
+          description: 'The `<button>`: fill, radius, focus ring, and the disabled state.',
+        },
+        {
+          id: 'icon',
+          name: 'Icon',
+          description: 'The optional leading glyph, spaced from the label with `gap`.',
+        },
+      ],
+    },
+  },
+})
