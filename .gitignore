@@ -7,3 +7,6 @@ build/
 .env
 .env.*
 !.env.example
+
+*storybook.log
+storybook-static
