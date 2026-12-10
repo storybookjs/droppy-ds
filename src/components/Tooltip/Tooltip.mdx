@@ -1,0 +1,51 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as TooltipStories from './Tooltip.stories'
+
+<Meta of={TooltipStories} />
+
+# Tooltip
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- A hint for a control whose face doesn't explain itself — typically an icon-only button.
+- Content that's a bonus clarification for sighted users, never essential — the trigger needs its own accessible name regardless of whether the tip is seen.
+
+## When not to use
+
+- To give the trigger its accessible name, don't rely on the tooltip alone — set `aria-label` directly on the trigger, as the stories on this page do. A tooltip never opens on touch and carries no ARIA link to the trigger, so it's invisible to touch users and to assistive technology either way.
+- For content a touch-only user must be able to reach, or information critical to understanding the control, a tooltip is the wrong place regardless of styling — put it in visible text instead, or, if it truly must block the page until acknowledged, use [Modal](?path=/docs/overlays-modal--docs).
+- For a transient confirmation message like "Copied," reach for a dedicated status notification, not a `Tooltip` — a tooltip's content isn't announced to screen readers, which a confirmation message needs to be.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={TooltipStories.Anatomy} />
+
+<Anatomy of={TooltipStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part    | `data-part` | Renders           | Purpose                                     |
+| :------ | :---------- | :---------------- | :------------------------------------------ |
+| Trigger | `trigger`   | the child element | Rendered as the trigger itself, not wrapped |
+| Popup   | `popup`     | `<div>`           | The tip; portalled outside the canvas       |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- For a circular icon-only trigger — the shape most tooltips end up labelling — see [IconButton](?path=/docs/actions-iconbutton--docs). The stories on this page use a plain [Button](?path=/docs/actions-button--docs) instead.
+- To label a form field rather than a floating hint, use [Input](?path=/docs/forms-input-input--docs).
+- For a richer hint that touch and screen reader users also need to reach, use Base UI's `Popover` with `openOnHover` instead of `Tooltip`.
+
+{/* END: when-to-use */}

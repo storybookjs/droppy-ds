@@ -1,0 +1,55 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as PageSectionStories from './PageSection.stories'
+
+<Meta of={PageSectionStories} />
+
+# PageSection
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- A titled row of content on a page that also wants a "view all" or "see more" link next to the
+  title — a category carousel, a restaurant list, any horizontally-scrolling section.
+
+## When not to use
+
+- A page's own outer width bound with no heading — use
+  [Container](?path=/docs/layout-structure-container--docs) directly.
+- A raised, self-contained surface — use [Card](?path=/docs/media-content-card--docs) for a tile or
+  panel instead of a full-width section.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={PageSectionStories.Anatomy} />
+
+<Anatomy of={PageSectionStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part   | `data-part` | Renders    | Purpose                                                     |
+| :----- | :---------- | :--------- | :---------------------------------------------------------- |
+| Root   | `root`      | `<div>`    | The section: title row above, content below                 |
+| Top    | `top`       | `<div>`    | The title row — heading one side, optional action the other |
+| Title  | `title`     | `<h2>`     | The section heading                                         |
+| Action | `action`    | `<button>` | Rendered only when `topButtonLabel` is set                  |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [Container](?path=/docs/layout-structure-container--docs) — the same desktop-width bound, without a
+  heading or action slot.
+- [Heading](?path=/docs/typography-heading--docs) — the title's underlying component.
+- [Button](?path=/docs/actions-button--docs) — the action slot's underlying component.
+
+{/* END: when-to-use */}

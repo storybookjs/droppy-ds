@@ -1,0 +1,52 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as BreadcrumbStories from './Breadcrumb.stories'
+
+<Meta of={BreadcrumbStories} />
+
+# Breadcrumb
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- Above a page reached by drilling into a category, a restaurant, or any other browsable
+  hierarchy, so the visitor can jump back to an ancestor in one click.
+
+## When not to use
+
+- On a page with no hierarchy above it — a plain link back to the parent page reads more
+  honestly than a one-crumb trail implying a hierarchy that isn't there.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={BreadcrumbStories.Anatomy} />
+
+<Anatomy of={BreadcrumbStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part      | `data-part` | Renders  | Purpose                                    |
+| :-------- | :---------- | :------- | :----------------------------------------- |
+| Root      | `root`      | `<nav>`  | The `aria-label="breadcrumb"` landmark     |
+| List      | `list`      | `<ol>`   | Crumb order is document order              |
+| Item      | `item`      | `<li>`   | Holds one crumb and its trailing separator |
+| Link      | `link`      | `<a>`    | A crumb with a destination                 |
+| Text      | `text`      | `<span>` | A crumb without one                        |
+| Separator | `separator` | `<span>` | The `aria-hidden` slash; never announced   |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- Plain page links, for a page with no hierarchy above it.
+
+{/* END: when-to-use */}

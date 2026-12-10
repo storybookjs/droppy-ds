@@ -1,0 +1,64 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ProgressStories from './Progress.stories'
+
+<Meta of={ProgressStories} />
+
+# Progress
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- Progress through a task the caller can express as a `value`/`max` ratio — a file upload, an
+  export, a wizard's steps.
+- A wait with no known duration or step count — pass `value={null}` for the indeterminate variant
+  instead of reaching for a separate component.
+
+## When not to use
+
+- Droppy's own hand-rolled [ProgressBar](?path=/docs/feedback-status-progressbar--docs) is the
+  simpler, determinate-only sibling of this component — reach for it when a plain track-and-fill
+  with a title/copy the caller renders separately is enough, and the `Label`/`Value` parts or
+  indeterminate mode aren't needed.
+- For a content placeholder shown while data is loading, rather than a task's own progress, use
+  [Skeleton](?path=/docs/feedback-status-skeleton--docs).
+- For a small, unlabelled spinner next to a button or inline action, use
+  [Spinner](?path=/docs/feedback-status-spinner--docs) instead — it carries no value or percentage.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={ProgressStories.Anatomy} />
+
+<Anatomy of={ProgressStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part      | `data-part` | Renders  | Purpose                                                                |
+| :-------- | :---------- | :------- | :--------------------------------------------------------------------- |
+| Root      | `root`      | `<div>`  | Owns the range and the `[data-indeterminate]`/`[data-complete]` states |
+| Label     | `label`     | `<span>` | The caption; also the accessible name                                  |
+| Value     | `value`     | `<span>` | The formatted value, when `showValue` is set                           |
+| Track     | `track`     | `<div>`  | The groove the indicator moves inside                                  |
+| Indicator | `indicator` | `<div>`  | The fill, sized from the value                                         |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [ProgressBar](?path=/docs/feedback-status-progressbar--docs) — Droppy's hand-rolled, determinate-only
+  bar for when the `Label`/`Value` parts and indeterminate mode aren't needed.
+- [Spinner](?path=/docs/feedback-status-spinner--docs) — a small, valueless indicator for inline
+  loading rather than a labelled task.
+- [Skeleton](?path=/docs/feedback-status-skeleton--docs) — a content placeholder, not a task-progress
+  indicator.
+
+{/* END: when-to-use */}

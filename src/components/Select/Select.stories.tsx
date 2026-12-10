@@ -34,3 +34,21 @@ export const TextOptions = meta.story({
 export const Disabled = meta.story({
   args: { label: 'Servings', options: [1, 2, 3, 4, 5, 6], value: 2, disabled: true },
 })
+
+export const Anatomy = meta.story({
+  args: { label: 'Servings', options: [1, 2, 3, 4, 5, 6], value: 2 },
+  parameters: {
+    anatomy: {
+      parts: [
+        { id: 'root', name: 'Root', description: 'The field: label above, control below.' },
+        { id: 'label', name: 'Label', description: 'Tied to the control by `for`/`id`.' },
+        {
+          id: 'wrapper',
+          name: 'Wrapper',
+          description: 'Positions the chevron over the control, which draws its own.',
+        },
+        { id: 'control', name: 'Control', description: 'The native `<select>`.' },
+      ],
+    },
+  },
+})

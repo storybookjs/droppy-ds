@@ -6,9 +6,10 @@ import addonThemes, { withThemeByDataAttribute } from '@storybook/addon-themes';
 // The stylesheet consumers import once in their app entry: design tokens, theme
 // chrome and every component's styles. Components never import CSS themselves.
 import '../src/styles/index.css'
+import * as componentAnatomyStorybook from '@component-anatomy/storybook/preview';
 
 export default definePreview({
-  addons: [addonA11y(), addonDocs(), addonThemes()],
+  addons: [addonA11y(), addonDocs(), addonThemes(), componentAnatomyStorybook],
   decorators: [
     // The tokens switch on `data-ds-theme` on the root element. Left unset they
     // follow the OS preference, so the attribute is always set explicitly here.

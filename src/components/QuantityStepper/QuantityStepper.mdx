@@ -1,0 +1,53 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as QuantityStepperStories from './QuantityStepper.stories'
+
+<Meta of={QuantityStepperStories} />
+
+# QuantityStepper
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- Adjusting the count of a single, already-identified item by small increments — a cart line, a
+  food order quantity, a form field counting units of something.
+
+## When not to use
+
+- Choosing among zero-or-more named quantities where zero means "remove" as a distinct action, or
+  the range is large enough that clicking one at a time is impractical — use
+  [Select](?path=/docs/forms-input-select--docs) for a bounded list of quantities instead.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={QuantityStepperStories.Anatomy} />
+
+<Anatomy of={QuantityStepperStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part      | `data-part` | Renders    | Purpose                                                 |
+| :-------- | :---------- | :--------- | :------------------------------------------------------ |
+| Root      | `root`      | `<div>`    | The `role="group"` wrapper carrying the accessible name |
+| Decrement | `decrement` | `<button>` | The minus; disabled at `min`                            |
+| Value     | `value`     | `<span>`   | The quantity, `aria-live="polite"`                      |
+| Increment | `increment` | `<button>` | The plus; disabled at `max`                             |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [Select](?path=/docs/forms-input-select--docs) — for a bounded list of named quantities instead
+  of small increments.
+- [Button](?path=/docs/actions-button--docs) — the icon-only round buttons this composes.
+
+{/* END: when-to-use */}

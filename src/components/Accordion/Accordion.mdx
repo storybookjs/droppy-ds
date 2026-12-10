@@ -1,0 +1,60 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as AccordionStories from './Accordion.stories'
+
+<Meta of={AccordionStories} />
+
+# Accordion
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- A list of independent sections where showing everything at once would be overwhelming — an FAQ,
+  a filter panel with several groups, a settings page split into topics.
+
+## When not to use
+
+- For content that should always be visible together, don't collapse it — an accordion trades
+  scannability for compactness, and hiding content the user needs constantly just adds clicks.
+- For a single show/hide toggle rather than a list of sections, use Base UI's `Collapsible`
+  directly instead — `Accordion` is built for managing several sections' open state together.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={AccordionStories.Anatomy} />
+
+<Anatomy of={AccordionStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part    | `data-part` | Renders    | Purpose                                                                    |
+| :------ | :---------- | :--------- | :------------------------------------------------------------------------- |
+| Root    | `root`      | `<div>`    | Owns the shared open state, the border, and the column layout              |
+| Item    | `item`      | `<div>`    | One collapsible section; carries `[data-panel-open]` while open            |
+| Header  | `header`    | `<h3>`     | Puts each trigger in the page outline                                      |
+| Trigger | `trigger`   | `<button>` | Toggles its panel; carries `aria-expanded`                                 |
+| Icon    | `icon`      | `<svg>`    | The plus glyph, rotated 45° into a cross while open                        |
+| Panel   | `panel`     | `<div>`    | The animated region; mounted only while open, sized by the height variable |
+| Content | `content`   | `<div>`    | The padded inner wrapper the panel clips as it animates                    |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- For a single independent show/hide section rather than a managed list, reach for Base UI's
+  `Collapsible` directly.
+- To group related content into a raised surface without collapse behavior, see
+  [Card](?path=/docs/media-content-card--docs).
+- For switching between panels where only one is ever relevant at a time, see
+  [Tabs](?path=/docs/navigation-tabs--docs) instead of collapsing all of them into one column.
+
+{/* END: when-to-use */}

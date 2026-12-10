@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { expect, waitFor, within } from 'storybook/test'
 
 import preview from '../../../.storybook/preview'
@@ -10,13 +11,23 @@ const PlaceOrderButton = () => {
 
   return (
     <Button
-      onClick={() =>
-        toast.add({ title: 'Order placed', description: 'Your food is on its way.' })
-      }
+      onClick={() => toast.add({ title: 'Order placed', description: 'Your food is on its way.' })}
     >
       Place order
     </Button>
   )
+}
+
+// Raises one toast as soon as it mounts, for a canvas that shows the toast itself.
+const RaiseOnMount = () => {
+  const toast = useToast()
+
+  useEffect(() => {
+    toast.add({ title: 'Order placed', description: 'Your food is on its way.' })
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- raise once, not on every manager update
+  }, [])
+
+  return null
 }
 
 const meta = preview.meta({
@@ -46,4 +57,32 @@ export const NoAutoDismiss = meta.story({
 
 export const LimitedToOne = meta.story({
   args: { limit: 1 },
+})
+
+export const Anatomy = meta.story({
+  args: { timeout: 0, children: <RaiseOnMount /> },
+  parameters: {
+    anatomy: {
+      parts: [
+        { id: 'root', name: 'Viewport', description: 'The stack region the toasts portal into.' },
+        {
+          id: 'toast',
+          name: 'Toast',
+          description: 'One notification; owns the enter/exit states.',
+        },
+        {
+          id: 'content',
+          name: 'Content',
+          description: 'Lays the text out against the close button.',
+        },
+        { id: 'title', name: 'Title', description: 'The headline.' },
+        { id: 'description', name: 'Description', description: 'The supporting line.' },
+        {
+          id: 'close',
+          name: 'Close',
+          description: '`aria-hidden` until the stack is hovered or focused.',
+        },
+      ],
+    },
+  },
 })

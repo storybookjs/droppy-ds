@@ -1,0 +1,57 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ButtonStories from './Button.stories'
+
+<Meta of={ButtonStories} />
+
+# Button
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- Primary and secondary in-page actions — a page's one obvious primary action, plus its
+  secondary ones as `clear`.
+- Icon-augmented actions, where the icon reinforces the label ("Order now" with a cart icon).
+- A round, icon-only dismissal on a themed surface (`round`, `clear`, `icon`, no children) — for
+  example a modal's close control.
+
+## When not to use
+
+- For navigation, use a real `<a>` styled with CSS rather than a `Button` with an `onClick`
+  that changes the URL — `Button` always renders a `<button>`, so a navigating one loses
+  native link behaviour (right-click, open-in-new-tab, visible link previews).
+- For a floating icon-only affordance that has to stay legible over arbitrary imagery (carousel
+  arrows, overlay dismissals), use [IconButton](?path=/docs/actions-iconbutton--docs) instead,
+  because it is deliberately not theme-reactive and carries its own drop shadow for contrast.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={ButtonStories.Anatomy} />
+
+<Anatomy of={ButtonStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part | `data-part` | Renders    | Purpose                                                      |
+| :--- | :---------- | :--------- | :----------------------------------------------------------- |
+| Root | `root`      | `<button>` | Fill, radius, focus ring, and the disabled state             |
+| Icon | `icon`      | `<svg>`    | The optional leading glyph, rendered only when `icon` is set |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- Icon-only, theme-independent affordance over imagery — see
+  [IconButton](?path=/docs/actions-iconbutton--docs).
+- The icon set `Button` draws its `icon` prop from — see [Icon](?path=/docs/media-content-icon--docs).
+
+{/* END: when-to-use */}

@@ -1,0 +1,51 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as SkeletonStories from './Skeleton.stories'
+
+<Meta of={SkeletonStories} />
+
+# Skeleton
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- In place of text, an image, or any block of content while it loads, sized to match the shape
+  that content will take.
+- Composed into an existing layout — a card, a list row, a form — so the page's structure doesn't
+  shift once the real content arrives.
+
+## When not to use
+
+- For a full-page loading wait with no layout to preview yet — a shape-matching placeholder needs
+  a shape to match.
+- For content whose final size isn't known. A skeleton that guesses wrong shifts the layout the
+  moment real content replaces it, which is the exact jump skeletons exist to prevent.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={SkeletonStories.Anatomy} />
+
+<Anatomy of={SkeletonStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part | `data-part` | Renders  | Purpose                                                                             |
+| :--- | :---------- | :------- | :---------------------------------------------------------------------------------- |
+| Root | `root`      | `<span>` | The placeholder: computed width and height, the shimmer gradient, and `aria-hidden` |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- The block it sits inside while text is loading — see [Heading](?path=/docs/typography-heading--docs).
+
+{/* END: when-to-use */}

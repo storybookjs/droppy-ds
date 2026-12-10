@@ -18,7 +18,9 @@ const faqItems: AccordionItem[] = [
   {
     value: 'delivery-area',
     title: 'Do you deliver to my area?',
-    content: <Body>Enter your address at checkout to see the restaurants that deliver to you.</Body>,
+    content: (
+      <Body>Enter your address at checkout to see the restaurants that deliver to you.</Body>
+    ),
   },
 ]
 
@@ -52,5 +54,51 @@ export const WithDisabledItem = meta.story({
     items: faqItems.map((item) =>
       item.value === 'change-order' ? { ...item, disabled: true } : item
     ),
+  },
+})
+
+export const Anatomy = meta.story({
+  args: { defaultValue: ['delivery-time'] },
+  parameters: {
+    anatomy: {
+      parts: [
+        {
+          id: 'root',
+          name: 'Root',
+          description: 'Owns the shared open state, the border, and the column layout.',
+        },
+        {
+          id: 'item',
+          name: 'Item',
+          description: 'One collapsible section. Carries `[data-panel-open]` while open.',
+        },
+        {
+          id: 'header',
+          name: 'Header',
+          description: 'The `<h3>` wrapper that puts each trigger in the page outline.',
+        },
+        {
+          id: 'trigger',
+          name: 'Trigger',
+          description: 'The `<button>` that toggles its panel, carrying `aria-expanded`.',
+        },
+        {
+          id: 'icon',
+          name: 'Icon',
+          description: 'The plus glyph, rotated 45° into a cross while the item is open.',
+        },
+        {
+          id: 'panel',
+          name: 'Panel',
+          description:
+            'The animated region, mounted only while open; its height comes from `--accordion-panel-height`.',
+        },
+        {
+          id: 'content',
+          name: 'Content',
+          description: 'The padded inner wrapper that the panel clips as it animates.',
+        },
+      ],
+    },
   },
 })

@@ -1,0 +1,54 @@
+import { Anatomy } from '@component-anatomy/storybook/blocks'
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ContainerStories from './Container.stories'
+
+<Meta of={ContainerStories} />
+
+# Container
+
+{/* BEGIN: when-to-use */}
+
+## When to use
+
+- Wrapping a page's main content so it caps at a readable width and doesn't touch the viewport
+  edges on desktop.
+- `desktopOnly` for a section that already owns its mobile padding (a hero, a banner) and only
+  needs the width cap once the layout goes multi-column.
+
+## When not to use
+
+- Inside a component that already manages its own width — nesting `Container` inside `Container`
+  compounds the padding instead of replacing it.
+- For a raised surface that groups content — use [Card](?path=/docs/media-content-card--docs)
+  instead; `Container` has no background, radius, or shadow.
+
+{/* END: when-to-use */}
+
+{/* BEGIN: anatomy */}
+
+## Anatomy
+
+<Canvas of={ContainerStories.Anatomy} />
+
+<Anatomy of={ContainerStories.Anatomy} />
+
+<span className="sb-sr-only">
+
+| Part | `data-part` | Renders | Purpose                                                  |
+| :--- | :---------- | :------ | :------------------------------------------------------- |
+| Root | `root`      | `<div>` | The max-width bound, the centering, and the side padding |
+
+</span>
+
+{/* END: anatomy */}
+
+{/* BEGIN: when-to-use */}
+
+## Related
+
+- [PageSection](?path=/docs/layout-structure-pagesection--docs) — a titled content section, commonly
+  placed inside a `Container`.
+- [Card](?path=/docs/media-content-card--docs) — a raised surface for grouping content, instead of a
+  page-level wrapper.
+
+{/* END: when-to-use */}
