@@ -42,7 +42,7 @@ export const Disabled = meta.story({
   },
 })
 
-export const CssCheck = meta.story({
+export const TestThemeFillApplied = meta.story({
   args: { children: 'Submit' },
   play: async ({ canvas }) => {
     const button = canvas.getByRole('button', { name: 'Submit' })

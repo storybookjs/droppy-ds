@@ -45,7 +45,7 @@ const meta = preview.meta({
   args: { children: pageContent },
 })
 
-export const Default = meta.story({
+export const FullPageTemplate = meta.story({
   args: { header: pageHeader, footer: pageFooter },
   play: async ({ canvas }) => {
     // Only the children sit inside the <main> landmark; header and footer frame it.
