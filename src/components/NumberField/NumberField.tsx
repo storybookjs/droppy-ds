@@ -7,9 +7,12 @@ import { Icon } from '../Icon'
 import { cx } from '../../utils/cx'
 
 type DefaultProps = {
-  /** Visible label. Also becomes the field's accessible name. */
+  /** Visible label and the input's accessible name. Dragging it sideways also scrubs the value.
+   *  Always pass one: `aria-label` lands on the wrapper, not the input, so it cannot stand in. */
   label?: string
+  /** Disables the input and both buttons. */
   disabled?: boolean
+  /** Extra class for the root element that wraps the label and the control group. */
   className?: string
 }
 
@@ -17,15 +20,18 @@ export type NumberFieldProps = DefaultProps &
   Omit<ComponentProps<typeof BaseNumberField.Root>, keyof DefaultProps | 'render'>
 
 /**
- * A typeable numeric input with increment/decrement buttons and pointer
- * scrub, for a quantity or amount that can also be reached by keyboard or
- * direct entry — unlike `QuantityStepper`, which only supports tap-tap
- * bounded increments.
+ * A typeable number input with minus/plus buttons, for amounts entered directly or stepped.
+ *
+ * The value can be changed by typing, with the arrow keys, with the two
+ * buttons, or by dragging the label, which sits inside a scrub area. Use it
+ * where typing is the faster route; `QuantityStepper` only supports tapping
+ * through a small bounded count.
  *
  * Built on Base UI's `NumberField`, wrapped in `Field` so the label is
- * associated with the control the same way `Input` does it. The label sits
- * inside a `ScrubArea`, so dragging it also changes the value, in addition
- * to typing, arrow keys, and the increment/decrement buttons.
+ * associated with the input the same way `Input` does it. Every other prop is
+ * forwarded to Base UI's `NumberField.Root`: `value` or `defaultValue`,
+ * `onValueChange` (receives a number, or `null` when the field is emptied),
+ * `onValueCommitted`, `min`, `max`, `step`, `format` and `name`.
  */
 export const NumberField = ({ label, disabled, className, ...rest }: NumberFieldProps) => (
   <Field.Root data-part="field" className={cx(theme.FieldRoot, 'droppy-Field')} disabled={disabled}>

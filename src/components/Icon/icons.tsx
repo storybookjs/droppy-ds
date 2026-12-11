@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 
+/** The name of an icon in Droppy's fixed set. */
 export type IconName =
   'arrow-right' | 'arrow-left' | 'cross' | 'cart' | 'minus' | 'plus' | 'moon' | 'sun' | 'star'
 
@@ -106,4 +107,5 @@ export const icons: Record<IconName, IconDefinition> = {
   },
 }
 
+/** Every valid `IconName`, in definition order: use it to list or pick icons. */
 export const iconNames = Object.keys(icons) as IconName[]

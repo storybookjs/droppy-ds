@@ -3,19 +3,24 @@ import { useRender } from '@base-ui/react/use-render'
 
 import { cx } from '../../utils/cx'
 
+/** One crumb of a `Breadcrumb` trail. */
 export type BreadcrumbItem = {
-  /** Visible label. Ignored when `render` supplies its own children. */
+  /** Visible label, displayed in lowercase. Ignored when `render` supplies its own children. */
   label: string
-  /** Destination for the default `<a>`. Ignored when `render` is set — the
-   *  passed element owns its own destination (e.g. a router `to` prop). */
+  /** Destination for the default `<a>`. Ignored when `render` is set: the
+   *  passed element owns its own destination (e.g. a router `to` prop). With
+   *  neither `href` nor `render`, the crumb is plain text in a `<span>`. */
   href?: string
-  /** Escape hatch for a router-aware link, e.g. `<Link to="/categories" />` —
+  /** Escape hatch for a router-aware link, e.g. `<Link to="/categories" />`:
    *  cloned with this crumb's link class and, on the last item, `aria-current`. */
   render?: ReactElement
 }
 
 export type BreadcrumbProps = {
+  /** The trail in order, from the top-level ancestor to the current page. The last item
+   *  is marked `aria-current="page"`. */
   items: BreadcrumbItem[]
+  /** Extra class names, merged onto the root `<nav>` after the component's own. */
   className?: string
 }
 
@@ -36,12 +41,11 @@ const Crumb = ({ item, isLast }: { item: BreadcrumbItem; isLast: boolean }) => {
 }
 
 /**
- * A trail of ancestor pages leading to the current one — categories,
- * restaurants, anything with a browsable hierarchy above it.
+ * A trail of links from the top of the site down to the current page.
  *
- * Renders plain `<a>` crumbs by default. Pass `render` on an item to swap in
- * a router-aware link instead — the design system itself has no router
- * dependency.
+ * Renders a `<nav aria-label="breadcrumb">` holding an ordered list, with plain
+ * `<a>` crumbs by default. Pass `render` on an item to swap in a router-aware
+ * link instead: the design system itself has no router dependency.
  */
 export const Breadcrumb = ({ items, className }: BreadcrumbProps) => (
   <nav data-part="root" aria-label="breadcrumb" className={cx('droppy-Breadcrumb', className)}>

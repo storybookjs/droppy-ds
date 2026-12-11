@@ -7,15 +7,16 @@ export type PageTemplateProps = {
   header?: ReactNode
   /** Rendered below the content area, outside the `<main>` landmark. */
   footer?: ReactNode
+  /** Extra class names, merged onto the root element after the component's own. */
   className?: string
 }
 
 /**
- * The page shell: header, a `<main>` content area, and footer — the top-level
- * layout every routed page sits inside.
+ * The page shell every routed page sits inside: header, `<main>` content area, footer.
  *
- * The content area carries a minimum height so a short page's footer still
- * lands at the bottom of the viewport instead of riding up under the fold.
+ * Children render inside the `<main>` landmark. The content area carries a
+ * minimum height of the viewport minus 200px, so a short page's footer still
+ * lands near the bottom of the viewport instead of riding up under the fold.
  */
 export const PageTemplate = ({
   header,

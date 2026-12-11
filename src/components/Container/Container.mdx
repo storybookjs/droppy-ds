@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ContainerStories from './Container.stories'
+
+<Meta of={ContainerStories} />
+
+# Container
+
+Centres page content and keeps it from growing wider than 1600px, with the same side padding on every page.
+
+```tsx
+import { Container } from '@droppy-ui/design-system'
+```
+
+<Canvas of={ContainerStories.BoundedPageContent} />
+
+## When to use
+
+- The main content of a page: headings, copy, lists of restaurants
+- The content of a full-width band such as a footer, so its columns line up with the page above
+- With `desktopOnly`, content that has its own edge-to-edge layout on mobile and only needs the cap on wide screens
+
+## When not to use
+
+- For the header, main and footer skeleton of a page, use [PageTemplate](?path=/docs/components-pagetemplate--docs). A Container goes inside its content area
+- For a titled block with an optional "view all" action, use [PageSection](?path=/docs/components-pagesection--docs)
+- For a surface with a background and rounded corners around grouped content, use [Card](?path=/docs/components-card--docs). A Container has no visual style
+
+## Do
+
+- Keep full-bleed pieces such as banners and coloured bands outside it, and put a Container inside the band for its content
+- Use one Container per band of the page: nested Containers add their side padding twice
+- Add vertical space with block padding or margins only: overriding `padding` as a whole removes the side gutters
+- Pass layout such as a grid through `style` or `className`; every `div` attribute is forwarded
+
+<Canvas of={ContainerStories.BelowFullBleedBanner} />
+
+## Don't
+
+- Don't set a background on it to colour a band: it stops at 1600px and the page colour shows on either side on wide screens
+- Don't use `desktopOnly` unless the content brings its own mobile gutters: below 1024px it adds no padding, so text touches the screen edges
+- Don't rely on it for semantics: it renders a plain `div`, not a landmark
+
+## Props
+
+<ArgTypes of={ContainerStories} />
+
+## Related
+
+- [PageTemplate](?path=/docs/components-pagetemplate--docs)
+- [PageSection](?path=/docs/components-pagesection--docs)
+- [TopBanner](?path=/docs/components-topbanner--docs)
+- [Card](?path=/docs/components-card--docs)

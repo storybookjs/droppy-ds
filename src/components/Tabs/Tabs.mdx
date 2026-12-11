@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as TabsStories from './Tabs.stories'
+
+<Meta of={TabsStories} />
+
+# Tabs
+
+A row of tabs that switches between panels, showing one panel at a time.
+
+```tsx
+import { Tabs } from '@droppy-ui/design-system'
+```
+
+<Canvas of={TabsStories.RestaurantMenuSections} />
+
+## When to use
+
+- Parts of one page viewed one at a time: a restaurant's starters, mains and desserts
+- Two or three alternatives where the choice changes what is shown: delivery or pickup, active or past orders
+- Short, parallel views of the same thing, such as a restaurant's menu, reviews and info
+
+## When not to use
+
+- For sections that are independent of each other, where people may open several at once or none, such as an FAQ, use [Accordion](?path=/docs/components-accordion--docs). Tabs always show exactly one panel and keep every label in a single row; Accordion sections stack, so they also fit long titles
+- To go to another page or URL, use [Link](?path=/docs/components-link--docs). Tabs switch content in place and render buttons, not links
+- To choose a value in a form when there is no panel to show, use [Select](?path=/docs/components-select--docs)
+- To show progress through ordered steps such as checkout, use [ProgressBar](?path=/docs/components-progressbar--docs); tabs can be visited in any order
+
+## Do
+
+- Keep each `label` to one or two words; tabs sit in a single row and never wrap
+- Give every tab a unique `value`; it links the tab to its panel and is what `onValueChange` reports
+- Set `defaultValue` to open on a tab other than the first, or pass `value` with `onValueChange` when the page needs to know the active tab
+- Keep panel content short; panels centre their content and the root is at most 20rem wide unless widened through `className`
+
+## Don't
+
+- Don't add more tabs than fit the width; the row neither wraps nor scrolls
+- Don't split content that people need to compare across panels; only one panel is visible at a time
+- Don't disable a tab without making the reason clear nearby; a disabled tab cannot be opened to find out
+- Don't put an action that applies to every tab inside one panel; it disappears when another tab is selected
+
+## Props
+
+<ArgTypes of={TabsStories} />
+
+## Related
+
+- [Accordion](?path=/docs/components-accordion--docs)
+- [Link](?path=/docs/components-link--docs)
+- [Select](?path=/docs/components-select--docs)
+- [ProgressBar](?path=/docs/components-progressbar--docs)

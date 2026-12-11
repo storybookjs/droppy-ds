@@ -1,0 +1,53 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as FooterCardStories from './FooterCard.stories'
+
+<Meta of={FooterCardStories} />
+
+# FooterCard
+
+A titled column of links for the page footer, such as "Discover Mealdrop" or "Our social media".
+
+```tsx
+import { FooterCard } from '@droppy-ui/design-system'
+```
+
+<Canvas of={FooterCardStories.DiscoverLinksColumn} />
+
+## When to use
+
+- A group of related footer links under one title: company pages, help pages, social profiles
+- Several groups side by side in the footer, one FooterCard per group
+- A footer column that ends with a short note under its links, passed as children
+
+## When not to use
+
+- For a single link in a sentence or in the page body, use [Link](?path=/docs/components-link--docs). FooterCard links are white, for the dark footer only
+- For a surface that holds content such as a restaurant or a dish, use [Card](?path=/docs/components-card--docs). Despite its name, a FooterCard has no background, radius or padding
+- For the trail of pages above the current one, use [Breadcrumb](?path=/docs/components-breadcrumb--docs)
+
+## Do
+
+- Place it on the inverse surface (`--ds-color-surface-inverse`): the title and links use the on-inverse text colour and disappear on a light background
+- Mark links that leave the site with `external`, which opens them in a new tab with `rel="noopener noreferrer"`
+- Pass your router's link through `render` for pages inside the app, so navigation stays client-side
+- Give each link in a card a distinct `name`: it is what tells the links apart, for people and for the list
+
+<Canvas of={FooterCardStories.ThreeColumnsInPageFooter} />
+
+## Don't
+
+- Don't set `href` on a link that has `render`: it is ignored, so the destination must be on the rendered element
+- Don't use `external` for pages inside the app: a new tab loses the person's place and their back button
+- Don't pass links as children: only the entries in `links` get the footer link styling
+- Don't put a main call to action here: the links are plain text, underlined only on hover
+
+## Props
+
+<ArgTypes of={FooterCardStories} />
+
+## Related
+
+- [Link](?path=/docs/components-link--docs)
+- [Container](?path=/docs/components-container--docs)
+- [PageTemplate](?path=/docs/components-pagetemplate--docs)
+- [Breadcrumb](?path=/docs/components-breadcrumb--docs)

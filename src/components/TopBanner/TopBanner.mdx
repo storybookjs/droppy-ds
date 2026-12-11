@@ -1,0 +1,53 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as TopBannerStories from './TopBanner.stories'
+
+<Meta of={TopBannerStories} />
+
+# TopBanner
+
+A full-width band at the top of a page that carries the page title, over a photo when there is one.
+
+```tsx
+import { TopBanner } from '@droppy-ui/design-system'
+```
+
+<Canvas of={TopBannerStories.RestaurantTitleOverPhoto} />
+
+## When to use
+
+- The top of a restaurant page: the restaurant's name over its cover photo
+- The top of a category or listing page that has no photo: the title on the highlight surface
+- A placeholder for either while the page loads: with no props it still holds its 240px, so the content below does not jump
+
+## When not to use
+
+- For a title inside the page body, use [Heading](?path=/docs/components-heading--docs). A TopBanner is a 240px band used once, at the top of the page
+- For a titled group of content further down the page, use [PageSection](?path=/docs/components-pagesection--docs)
+- To tell people a page could not be loaded, use [ErrorBlock](?path=/docs/components-errorblock--docs), which adds an explanation and a recovery action
+
+## Do
+
+- Place it outside any width-capped wrapper, so the band reaches both edges of the viewport
+- Pick a dark, low-detail photo: over a photo the title turns white, and the banner adds no scrim to protect contrast
+- Keep the title short, e.g. a restaurant or category name: the band has no side padding, so long titles run to the screen edges
+- Leave `level` at 1 when the banner holds the page title, and pass a deeper level when the page's `h1` lives elsewhere
+
+<Canvas of={TopBannerStories.FullBleedAboveContainedContent} />
+
+## Don't
+
+- Don't use more than one per page: by default each renders an `h1`
+- Don't put information people need in the photo: it is a CSS background with no text alternative
+- Don't rely on `onBackClick` for back navigation: the banner renders no back control and never calls it
+
+## Props
+
+<ArgTypes of={TopBannerStories} />
+
+## Related
+
+- [Heading](?path=/docs/components-heading--docs)
+- [Breadcrumb](?path=/docs/components-breadcrumb--docs)
+- [Container](?path=/docs/components-container--docs)
+- [PageSection](?path=/docs/components-pagesection--docs)
+- [PageTemplate](?path=/docs/components-pagetemplate--docs)

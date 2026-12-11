@@ -1,0 +1,54 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as SelectStories from './Select.stories'
+
+<Meta of={SelectStories} />
+
+# Select
+
+A dropdown for picking one option from a short, known list, built on the native `<select>`.
+
+```tsx
+import { Select } from '@droppy-ui/design-system'
+```
+
+<Canvas of={SelectStories.ControlledDeliveryTime} />
+
+## When to use
+
+- A choice between a handful of known options: a delivery time slot, a sort order for the restaurant list
+- A small set of numbers where every value is listed, such as servings. Numeric options come back from `onChange` as numbers
+- A form control that should open the platform's own picker on touch devices
+
+## When not to use
+
+- For free text, or a value that is not in a fixed list, use [Input](?path=/docs/components-input--docs)
+- For a number in a wide or open range (a tip, a party size), use [NumberField](?path=/docs/components-numberfield--docs): it can be typed, and a Select would need one option per value
+- To add or remove one of a dish in the cart, use [QuantityStepper](?path=/docs/components-quantitystepper--docs): one tap per change instead of opening a list
+- To switch between panels of content, use [Tabs](?path=/docs/components-tabs--docs). A Select picks a value; it does not show or hide content
+
+## Do
+
+- Keep `value` in state and update it from `onChange`: Select holds no state, so without that the choice snaps back
+- Pass a `label`, or an `aria-label` when there is no visible one
+- Make sure `value` is one of `options`; otherwise the first option is displayed while your state says something else
+- Keep every option unique and readable: each one is both the value you get back and the text the person sees
+
+<Canvas of={SelectStories.NumericOptionsReturnNumbers} />
+
+## Don't
+
+- Don't use an empty `value` to mean "nothing chosen yet": the first option shows as if it were selected. Add an explicit option such as "Choose a time"
+- Don't use options that look numeric but must stay text, such as a code with leading zeros: `onChange` hands back `"0123"` as `123`
+- Don't expect separate labels and values: map ids to display names before passing `options`, and back again in `onChange`
+- Don't pass `<option>` children: they are ignored, the list always comes from `options`
+
+## Props
+
+<ArgTypes of={SelectStories} />
+
+## Related
+
+- [Input](?path=/docs/components-input--docs)
+- [NumberField](?path=/docs/components-numberfield--docs)
+- [QuantityStepper](?path=/docs/components-quantitystepper--docs)
+- [Tabs](?path=/docs/components-tabs--docs)

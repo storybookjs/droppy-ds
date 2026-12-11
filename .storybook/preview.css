@@ -1,0 +1,6 @@
+/* The Droppy stylesheet does not set a page font: a consuming app does. Stories
+   render inside this body, so give it the body face, as an app would, for the
+   components that inherit their font (Link, FooterCard links). */
+body {
+  font-family: var(--ds-type-family-body);
+}

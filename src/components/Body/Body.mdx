@@ -1,0 +1,55 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as BodyStories from './Body.stories'
+
+<Meta of={BodyStories} />
+
+# Body
+
+Body copy and small supporting text: paragraphs, captions, labels and short runs.
+
+```tsx
+import { Body } from '@droppy-ui/design-system'
+```
+
+<Canvas of={BodyStories.DishDescriptionParagraph} />
+
+## When to use
+
+- Running text: a dish description, an order note, an explanation under a title
+- Small supporting text such as delivery times, fees and fine print, with `size="S"`, `"XS"` or `"XXS"`
+- Short runs laid out by a parent, such as the name and price of a cart line, with `type="span"`
+- A caption under a photo (`type="figcaption"`) or the text label of a control you build yourself (`type="label"`)
+
+## When not to use
+
+- For the title of a page, section or card, use [Heading](?path=/docs/components-heading--docs), which adds the text to the page outline
+- For a short category or status label such as "burgers" or "new", use [Badge](?path=/docs/components-badge--docs)
+- For a rating line, use [Review](?path=/docs/components-review--docs), which formats the score and verdict
+- For the label of a text field, use the `label` prop of [Input](?path=/docs/components-input--docs)
+
+## Do
+
+- Choose `type` for the meaning of the text and `size` and `fontWeight` for its look: they are independent
+- Pass `htmlFor` with `type="label"` so that clicking the text activates its control
+- Pass a colour token to `color`, e.g. `var(--ds-color-text-secondary)`, so the text still flips with the theme
+- Allow for the browser's default paragraph margins with `type="p"`; the other elements have none
+
+<Canvas of={BodyStories.SizesBaseToXXS} />
+
+## Don't
+
+- Don't expect `type="span"` to flow inside a sentence: every Body is displayed as a block and starts a new line
+- Don't use a bold Body as the title of a section: it is missing from the outline that screen reader users navigate by
+- Don't hard-code a hex value in `color`: it is applied inline and will not change in the dark theme
+- Don't nest a Body inside a Body of `type="p"`: a paragraph cannot contain another block of text
+
+## Props
+
+<ArgTypes of={BodyStories} />
+
+## Related
+
+- [Badge](?path=/docs/components-badge--docs)
+- [Heading](?path=/docs/components-heading--docs)
+- [Link](?path=/docs/components-link--docs)
+- [Review](?path=/docs/components-review--docs)

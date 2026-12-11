@@ -15,15 +15,18 @@ type ElementProps<T extends BodyElement> = T extends 'label'
       : ComponentProps<'figcaption'>
 
 type DefaultProps = {
+  /** Extra class names, merged with the component's own. */
   className?: string
-  /** Visual size step. Absent renders the base body size. */
+  /** Smaller size step: `S` (`--ds-type-size-sm`), `XS` (`--ds-type-size-xs`) or `XXS`
+   *  (`--ds-type-size-2xs`). Unset renders the base body size (`--ds-type-size-md`). */
   size?: BodySize
-  /** Font weight. */
+  /** Font weight. Defaults to `regular`. */
   fontWeight?: BodyWeight
-  /** Rendered element. */
+  /** Rendered element. Defaults to `p`. Every element is displayed as a block. */
   type?: BodyElement
-  /** Overrides the text color inline. Unset, follows the theme's primary text token. */
+  /** Overrides the text colour inline with any CSS colour. Unset, follows `--ds-color-text-primary`. */
   color?: string
+  /** The text to render. */
   children: ReactNode
 }
 
@@ -43,12 +46,12 @@ const weightClassName: Record<BodyWeight, string> = {
 }
 
 /**
- * Plain-text typography — the body-copy counterpart to `Heading`.
+ * Body copy and small supporting text: paragraphs, captions, labels and short runs.
  *
  * `type` picks the rendered element (`p` by default, or `span`, `label`,
  * `figcaption`); `size` and `fontWeight` pick the type-scale step and weight
  * independently of it, so any of the four elements can land on the same
- * scale.
+ * scale. Every other attribute of the element is forwarded, e.g. `htmlFor`.
  */
 export const Body = ({
   size,

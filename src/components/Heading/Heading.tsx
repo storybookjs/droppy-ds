@@ -3,22 +3,25 @@ import { forwardRef, type ComponentProps, type ElementType, type PropsWithChildr
 import { cx } from '../../utils/cx'
 
 type DefaultProps = {
-  /** The rendered tag (`h1`–`h5`). Also the size step when `size` is unset. */
+  /** The rendered tag, `h1` to `h5`: pick it from the page outline. Defaults to 1.
+   *  Also the size step when `size` is unset. */
   level?: 1 | 2 | 3 | 4 | 5
-  /** Visual size step. Defaults to `level`, so setting `level` alone keeps
-   *  the tag and the size together. Pass `size` to pick the visual size
-   *  independently of the semantic level — the tag still follows `level`. */
+  /** Visual size step, 1 (largest) to 5. Defaults to `level`, so setting `level`
+   *  alone keeps the tag and the size together. Pass `size` to pick the visual
+   *  size independently of the semantic level: the tag still follows `level`. */
   size?: 1 | 2 | 3 | 4 | 5
+  /** Extra class names, merged with the component's own. */
   className?: string
 }
 
 export type HeadingProps = DefaultProps & Omit<ComponentProps<'h1'>, keyof DefaultProps>
 
 /**
- * Display type.
+ * A page or section title, `h1` to `h5`, with its visual size decoupled from its level.
  *
- * Forwards its ref and the rest of its props so composition wrappers — Base
- * UI's `Drawer.Title`, `Dialog.Title` — can wire `aria-labelledby` to the real
+ * Renders the `h{level}` tag in the heading typeface with no margin. Forwards
+ * its ref and the rest of its props so composition wrappers (Base UI's
+ * `Drawer.Title`, `Dialog.Title`) can wire `aria-labelledby` to the real
  * heading element.
  */
 export const Heading = forwardRef<HTMLHeadingElement, PropsWithChildren<HeadingProps>>(

@@ -1,0 +1,49 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ScrollAreaStories from './ScrollArea.stories'
+
+<Meta of={ScrollAreaStories} />
+
+# ScrollArea
+
+A fixed-size panel that scrolls its content, with a themed scrollbar that appears on hover.
+
+```tsx
+import { ScrollArea } from '@droppy-ui/design-system'
+```
+
+<Canvas of={ScrollAreaStories.AllergenNotesScrollVertically} />
+
+## When to use
+
+- Long secondary text that should not push the page down: allergen notes, delivery terms
+- A table wider than its container, with `orientation="horizontal"`, or `"both"` when it is also tall
+- A long list inside a card that has to keep a fixed height
+
+## When not to use
+
+- For a row of separate items browsed a few at a time, such as restaurant cards or category tiles, use [Carousel](?path=/docs/components-carousel--docs). A ScrollArea scrolls continuous content freely on either axis and adds only a scrollbar; a Carousel divides its width into equal slides and moves by item with drag, wheel and arrow buttons
+- For the content of a [Sidebar](?path=/docs/components-sidebar--docs), pass it as the Sidebar's children; that panel already scrolls its own content
+- To shorten a page by letting people open only some sections, use [Accordion](?path=/docs/components-accordion--docs)
+
+## Do
+
+- Pick the `orientation` that matches how the content overflows; a scrollbar is rendered only for the chosen axes
+- Size the panel through `className`; by default it is 24rem wide and 8.5rem tall
+- Pass blocks as direct children; they are stacked in a padded column with a 1rem gap
+- Start the content with a heading or first line that says what is being scrolled
+
+## Don't
+
+- Don't put content people must not miss below the visible area; the scrollbar only appears on hover or while scrolling, so nothing else signals that there is more
+- Don't use `orientation="horizontal"` for content that also overflows vertically; no vertical scrollbar is rendered
+- Don't wrap a whole page in it; it themes the scrollbar of its own panel only
+
+## Props
+
+<ArgTypes of={ScrollAreaStories} />
+
+## Related
+
+- [Carousel](?path=/docs/components-carousel--docs)
+- [Sidebar](?path=/docs/components-sidebar--docs)
+- [Accordion](?path=/docs/components-accordion--docs)

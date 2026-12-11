@@ -1,0 +1,50 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as SeparatorStories from './Separator.stories'
+
+<Meta of={SeparatorStories} />
+
+# Separator
+
+Draws a thin line between two blocks of content and tells assistive technology that the content changes there.
+
+```tsx
+import { Separator } from '@droppy-ui/design-system'
+```
+
+<Canvas of={SeparatorStories.BetweenOrderSummaryRows} />
+
+## When to use
+
+- Setting the total apart from the line items above it in an order summary
+- Between inline details on one row, such as rating, delivery time and fee, with `orientation="vertical"`
+- Between two headed groups of a menu or a list, where the subject changes
+
+## When not to use
+
+- To set a group of content apart on its own surface, use [Card](?path=/docs/components-card--docs). A surface groups; a line only divides
+- To split a page into titled blocks, use [PageSection](?path=/docs/components-pagesection--docs). Its title already marks where a block starts
+- To divide groups that open and close, use [Accordion](?path=/docs/components-accordion--docs)
+
+## Do
+
+- Space it with the parent's `gap` or with margins on `className`: the line has no margin of its own
+- Put vertical separators in a flex row with `align-items: center`: they are a fixed 1.25rem tall
+- Use it where the content changes subject, because screen readers announce every separator
+
+<Canvas of={SeparatorStories.VerticalBetweenInlineDetails} />
+
+## Don't
+
+- Don't draw one under every row of a list: each is announced, which buries the content for screen reader users
+- Don't change its colour or thickness through `className`: it uses the subtle border token, which follows the theme
+- Don't use a vertical separator in a row that wraps: it is left dangling at the end of a line
+
+## Props
+
+<ArgTypes of={SeparatorStories} />
+
+## Related
+
+- [Card](?path=/docs/components-card--docs)
+- [PageSection](?path=/docs/components-pagesection--docs)
+- [Accordion](?path=/docs/components-accordion--docs)

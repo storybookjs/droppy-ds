@@ -1,0 +1,56 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as PageSectionStories from './PageSection.stories'
+
+<Meta of={PageSectionStories} />
+
+# PageSection
+
+Groups part of a page under a title, with room for one action such as "View all" at the end of the title row.
+
+```tsx
+import { PageSection } from '@droppy-ui/design-system'
+```
+
+<Canvas of={PageSectionStories.WithViewAllAction} />
+
+## When to use
+
+- A row of the home page: "Our favourite picks" over a grid or carousel of restaurants
+- A preview of a longer list, with `topButtonLabel` leading to the full list
+- Several titled groups stacked on one page, each scanned by its title
+
+## When not to use
+
+- For the title at the very top of a page, use [TopBanner](?path=/docs/components-topbanner--docs). A PageSection title is always an `h2`
+- For groups that people open and close, use [Accordion](?path=/docs/components-accordion--docs)
+- For groups shown one at a time, use [Tabs](?path=/docs/components-tabs--docs)
+- For a framed surface around one item, use [Card](?path=/docs/components-card--docs). A PageSection has no background or border
+
+## Do
+
+- Give every section a short title that names its content: it is the `h2` people scan and screen reader users jump between
+- Label the top action with where it leads, e.g. "View all restaurants"
+- Set the vertical gap between stacked sections on their parent: on desktop a section has no vertical padding of its own
+- Start headings inside the section at level 3, below the section's own `h2`
+- Keep the title while content is loading or empty, and show placeholders or a short explanation as children
+
+<Canvas of={PageSectionStories.StackedSectionsWithParentGap} />
+
+## Don't
+
+- Don't set `topButtonLabel` without `onTopButtonClick`: the button renders and does nothing when pressed
+- Don't nest one PageSection inside another: both titles are `h2`, which flattens the page outline
+- Don't use the top action for the page's main call to action: it is a low-emphasis `clear` button
+- Don't rely on it as a landmark: it renders a `div`, not a `<section>`
+
+## Props
+
+<ArgTypes of={PageSectionStories} />
+
+## Related
+
+- [TopBanner](?path=/docs/components-topbanner--docs)
+- [Container](?path=/docs/components-container--docs)
+- [PageTemplate](?path=/docs/components-pagetemplate--docs)
+- [Card](?path=/docs/components-card--docs)
+- [Carousel](?path=/docs/components-carousel--docs)

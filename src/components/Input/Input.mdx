@@ -1,0 +1,54 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as InputStories from './Input.stories'
+
+<Meta of={InputStories} />
+
+# Input
+
+A labelled single-line text field with a reserved slot for a validation message.
+
+```tsx
+import { Input } from '@droppy-ui/design-system'
+```
+
+<Canvas of={InputStories.DeliveryAddressForm} />
+
+## When to use
+
+- Free text in a checkout or account form: a street address, a name, an email, a phone number
+- A short code the person types or pastes, such as a promo code
+- A search box, with `type="search"` and an `aria-label` when the design has no visible label
+
+## When not to use
+
+- To pick one of a few known options, use [Select](?path=/docs/components-select--docs). An Input accepts any text; a Select only returns values from its list
+- To enter an amount or a count, use [NumberField](?path=/docs/components-numberfield--docs): it adds stepper buttons, arrow-key stepping and `min`/`max` clamping
+- To change how many of one dish are in the cart, use [QuantityStepper](?path=/docs/components-quantitystepper--docs): nothing needs typing there
+
+## Do
+
+- Give every field a `label`, or an `aria-label` when there is no visible one
+- Write `error` as the fix ("Enter a full postcode, e.g. NW1 6XE") and clear it once the value is valid
+- Set `aria-invalid` together with `error`: the message describes the field but does not mark it as invalid on its own
+- Set `type` and `autoComplete` to match the content (`email`, `tel`, `street-address`); `autoComplete` is `off` unless you pass one
+- Stack fields directly under each other: the reserved error slot already provides the gap between them
+
+<Canvas of={InputStories.WithError} />
+
+## Don't
+
+- Don't use `placeholder` as the label: it disappears as soon as the person types
+- Don't add your own spacing or wrapper to make room for an error; the slot is always mounted, so the form never jumps
+- Don't signal an error with a border or text colour through `className`: validity is carried by the message, and the input has no border by design
+- Don't pass `value` without `onChange`: the field stops accepting input
+
+## Props
+
+<ArgTypes of={InputStories} />
+
+## Related
+
+- [Select](?path=/docs/components-select--docs)
+- [NumberField](?path=/docs/components-numberfield--docs)
+- [QuantityStepper](?path=/docs/components-quantitystepper--docs)
+- [Button](?path=/docs/components-button--docs)

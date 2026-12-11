@@ -1,0 +1,64 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Getting started" />
+
+# Getting started
+
+Droppy is the React design system behind Mealdrop. Components are built on Base UI, styled by the Droppy theme, and configured with props instead of class names.
+
+## Install
+
+```bash
+npm install @droppy-ui/design-system
+```
+
+`react` and `react-dom` (18 or 19) are peer dependencies. Base UI is bundled; do not install it separately.
+
+## Set up
+
+Import the stylesheet once, in the app entry. It carries the design tokens and every component's styles. Components never import CSS themselves.
+
+```tsx
+import '@droppy-ui/design-system/styles.css'
+```
+
+The stylesheet does not set a page font. Set the body face on `body`, so text that inherits its font, such as `Link`, matches the rest of the system:
+
+```css
+body {
+  font-family: var(--ds-type-family-body);
+}
+```
+
+Then import components from the package root. There are no deep imports.
+
+```tsx
+import { Button, Input, Modal } from '@droppy-ui/design-system'
+```
+
+## Themes
+
+Droppy ships a light and a dark theme. With nothing set, it follows the OS preference. To force one, set `data-ds-theme` on the root element:
+
+```tsx
+document.documentElement.dataset.dsTheme = isDark ? 'dark' : 'light'
+```
+
+## Styling from the outside
+
+- Every component merges an incoming `className` with its own, so `styled(Button)` and utility classes add to the design system's styling instead of replacing it
+- App CSS wins over component CSS at equal specificity, without `!important`
+- Use the `--ds-*` custom properties for any custom styling: see [Design tokens](?path=/docs/guidelines-design-tokens--docs)
+
+## Overlays and providers
+
+- `Modal`, `Sidebar` and `ToastProvider` portal to `document.body` by default. Pass `container` (an element or a selector) to portal elsewhere
+- Toasts need one `ToastProvider` around the app; raise them with `useToast().add(...)`
+- `TooltipProvider` is optional. It shares open and close timing between neighbouring tooltips
+
+## Where to go next
+
+- [Choosing components](?path=/docs/guidelines-choosing-components--docs): which component fits which need
+- [Design tokens](?path=/docs/guidelines-design-tokens--docs): colour, type, space, radius, shadow and motion
+- [Accessibility](?path=/docs/guidelines-accessibility--docs): what the components handle, and what the app must supply
+- [Brand](?path=/docs/guidelines-brand--docs): the visual rules that make a screen look like Droppy

@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as BadgeStories from './Badge.stories'
+
+<Meta of={BadgeStories} />
+
+# Badge
+
+A short, non-interactive label for a category or status, such as "burgers" or "new".
+
+```tsx
+import { Badge } from '@droppy-ui/design-system'
+```
+
+<Canvas of={BadgeStories.CuisineTagsRow} />
+
+## When to use
+
+- Cuisine or category tags on a restaurant tile: "burgers", "comfort food"
+- A flag for an affirmative state, such as "new" on a recently added restaurant. Use `variant="positive"`
+- A one or two word status next to a title, such as "vegan" beside a dish name
+
+## When not to use
+
+- For a rating, use [Review](?path=/docs/components-review--docs), which formats the score and verdict
+- For a tag people can click, such as a filter, use [Button](?path=/docs/components-button--docs). A Badge is a `<span>` and cannot be focused
+- For a sentence or any longer supporting text, use [Body](?path=/docs/components-body--docs)
+- For a message that appears after an action and goes away, use [Toast](?path=/docs/components-toast--docs)
+
+## Do
+
+- Keep `text` to one or two words so the badge stays on one line
+- Pass `text` in any casing: the first letter of each word is capitalised for you
+- Space and position badges at the call site, e.g. a flex row with a gap or an absolutely placed corner flag
+
+<Canvas of={BadgeStories.NewFlagPinnedToCardCorner} />
+
+## Don't
+
+- Don't pass children: only the `text` string is rendered
+- Don't attach `onClick`: a `<span>` cannot be reached or activated from the keyboard
+- Don't search for the capitalised form in tests: the DOM keeps the `text` you passed, so query "comfort food", not "Comfort Food"
+- Don't override the fill or text colour through `className`: the badge tokens keep the pair readable in both themes
+
+## Props
+
+<ArgTypes of={BadgeStories} />
+
+## Related
+
+- [Body](?path=/docs/components-body--docs)
+- [Card](?path=/docs/components-card--docs)
+- [Review](?path=/docs/components-review--docs)

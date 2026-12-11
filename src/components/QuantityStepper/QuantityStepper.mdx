@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as QuantityStepperStories from './QuantityStepper.stories'
+
+<Meta of={QuantityStepperStories} />
+
+# QuantityStepper
+
+A minus/plus button pair around a count, for changing how many of one item are in an order.
+
+```tsx
+import { QuantityStepper } from '@droppy-ui/design-system'
+```
+
+<Canvas of={QuantityStepperStories.ControlledCartLineQuantity} />
+
+## When to use
+
+- The quantity of a dish in the order dialog, before it is added to the cart
+- The quantity of each line in the cart
+- A countable optional extra, such as extra portions of a topping, with `min={0}`
+
+## When not to use
+
+- When the number can be large, fractional or is quicker to type (a tip, a party size), use [NumberField](?path=/docs/components-numberfield--docs): it has a real input with a visible label, arrow-key stepping, clamping and formats. A QuantityStepper's count cannot be typed
+- To choose among options that are not a count, such as a delivery time, use [Select](?path=/docs/components-select--docs)
+- For a single action such as "Add to cart", use [Button](?path=/docs/components-button--docs)
+
+## Do
+
+- Hold the count in state and store what `onChange` gives you: the stepper keeps no state and shows exactly the `value` it receives
+- Give each stepper an `aria-label` that names its item when a view has several: every plus button announces the same "increase quantity by one"
+- Set `min` and `max` to the real limits of the order; the matching button disables at each bound
+- Offer a separate way to remove the item when `min` is left at 1, since the count cannot reach zero
+
+<Canvas of={QuantityStepperStories.DecrementDisabledAtMin} />
+
+## Don't
+
+- Don't pass a `value` outside `min` to `max`: it is displayed as it is, the stepper does not clamp it
+- Don't treat `onChange` as a DOM event handler: it receives the next number
+- Don't announce the new count yourself: the value is already an `aria-live` region and would be read twice
+- Don't expect a `disabled` prop for the whole control: when an order can no longer be edited, show the count as plain text
+
+## Props
+
+<ArgTypes of={QuantityStepperStories} />
+
+## Related
+
+- [NumberField](?path=/docs/components-numberfield--docs)
+- [Select](?path=/docs/components-select--docs)
+- [Button](?path=/docs/components-button--docs)

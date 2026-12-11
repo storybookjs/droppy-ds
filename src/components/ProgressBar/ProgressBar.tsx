@@ -3,12 +3,15 @@ import type { ComponentProps } from 'react'
 import { cx } from '../../utils/cx'
 
 type DefaultProps = {
-  /** How far along the track the fill sits. Clamped to `0`–`max` before it reaches the DOM. */
+  /** How far along the track the fill sits, in the same unit as `max` (e.g. the current step).
+   *  Clamped to the range 0 to `max` before it reaches the DOM. */
   value: number
-  /** Upper bound `value` is measured against. */
+  /** Upper bound `value` is measured against, e.g. the number of steps. */
   max?: number
-  /** Accessible name — the title/copy around the bar lives in the caller's own markup. */
+  /** Accessible name, set as `aria-label`. Nothing visible is rendered for it: the title and copy
+   *  around the bar live in the caller's own markup. Pass it unless `aria-labelledby` names the bar. */
   label?: string
+  /** Extra class for the track element. */
   className?: string
 }
 
@@ -16,11 +19,15 @@ export type ProgressBarProps = DefaultProps &
   Omit<ComponentProps<'div'>, keyof DefaultProps | 'role' | 'aria-label'>
 
 /**
- * A track-and-fill indicator for progress through a known number of steps —
- * a multi-step checkout, an upload, a form with a fixed page count.
+ * A bare track-and-fill bar for progress through a known number of steps.
+ *
+ * Made for a multi-step checkout, an upload, a form with a fixed page count.
+ * It is a thin full-width bar with no visible text of its own and no
+ * indeterminate mode.
  *
  * Renders `role="progressbar"` with `aria-valuenow`/`-min`/`-max` on the
- * track; the fill is a plain, `aria-hidden` sibling underneath it.
+ * track, with the fill as a plain child element. Other `div` attributes,
+ * such as `aria-labelledby`, are forwarded to the track.
  */
 export const ProgressBar = ({ value, max = 100, label, className, ...rest }: ProgressBarProps) => {
   const clampedValue = Math.min(Math.max(value, 0), max)

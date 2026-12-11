@@ -1,0 +1,55 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as IconStories from './Icon.stories'
+
+<Meta of={IconStories} />
+
+# Icon
+
+Renders one icon from Droppy's fixed, inlined icon set as a decorative SVG.
+
+```tsx
+import { Icon, iconNames } from '@droppy-ui/design-system'
+```
+
+<Canvas of={IconStories.DecorativeBesideLabel} />
+
+## When to use
+
+- A decorative glyph beside a visible label, such as a cart next to "Your cart"
+- A visual cue inside your own layout, such as the sun or moon of a theme switch built in the app
+- Listing or picking from the icon set: `iconNames` holds every valid `name`
+
+<Canvas of={IconStories.AllIconsByName} />
+
+## When not to use
+
+- For a clickable icon in the page flow, use [Button](?path=/docs/components-button--docs) with `icon`, `round` and an `aria-label`. An Icon is not focusable
+- For a clickable icon floating over a photo, use [IconButton](?path=/docs/components-iconbutton--docs)
+- For a rating line, use [Review](?path=/docs/components-review--docs), which prints its own star
+- To show that something is loading, use [Spinner](?path=/docs/components-spinner--docs)
+
+## Do
+
+- Pick `name` from `iconNames`; the set is fixed and there is no slot for a custom SVG
+- Keep visible text next to the icon: by default it is `aria-hidden` and adds nothing for screen reader users
+- Add `role="img"`, `aria-label` and `aria-hidden={false}` when an icon carries meaning with no text beside it
+- Pass a colour token to `color`, e.g. `var(--ds-color-text-secondary)`, so the icon still flips with the theme
+- Use a `rem` string for `size` when the icon should scale with the text around it
+
+## Don't
+
+- Don't attach `onClick` to an Icon: an `<svg>` cannot be reached or activated from the keyboard
+- Don't pass a `name` that is not in `iconNames`: an unknown name throws while rendering
+- Don't colour it with `fill`: icons are drawn with a stroke, which is what `color` sets
+- Don't hard-code a hex value in `color`: it is applied inline and will not change in the dark theme
+
+## Props
+
+<ArgTypes of={IconStories} />
+
+## Related
+
+- [Button](?path=/docs/components-button--docs)
+- [IconButton](?path=/docs/components-iconbutton--docs)
+- [Review](?path=/docs/components-review--docs)
+- [Spinner](?path=/docs/components-spinner--docs)

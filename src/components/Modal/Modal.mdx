@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ModalStories from './Modal.stories'
+
+<Meta of={ModalStories} />
+
+# Modal
+
+A dialog that blocks the page until the person makes one decision or dismisses it.
+
+```tsx
+import { Modal } from '@droppy-ui/design-system'
+```
+
+<Canvas of={ModalStories.OpenedFromTriggerButton} />
+
+## When to use
+
+- A decision that must be made before going on: removing the last item from a cart, cancelling an order
+- One item opened from a list for a single action: a dish with its quantity and "Add to cart"
+- A short message that has to be acknowledged where it happens, such as an address outside the delivery area
+
+## When not to use
+
+- For content that is long or list-like and needs a title bar, its own scrolling and a pinned footer, such as a cart or a set of filters, use [Sidebar](?path=/docs/components-sidebar--docs). A Modal is a small fixed-size card with no title or footer slots; a Sidebar is a full-height panel built around them
+- To confirm something that already happened ("Added to cart"), use [Toast](?path=/docs/components-toast--docs). A Modal waits for an answer; a Toast leaves on its own
+- To explain what a control does, use [Tooltip](?path=/docs/components-tooltip--docs)
+- For a page or section that failed to load, use [ErrorBlock](?path=/docs/components-errorblock--docs) in the page itself
+
+## Do
+
+- Keep `isOpen` in state and set it to `false` in `onClose`: Escape, the close button and a press outside all report through `onClose`
+- Pass an `aria-label` that names the content, e.g. "Remove item from cart"; the default name is the generic "dialog"
+- Pad the content yourself with the space tokens, e.g. `var(--ds-space-sm)`; children render edge to edge
+- Keep the content short: from 768px the card is a fixed 600 by 272 pixels and does not scroll
+- Keep the top right corner of the content clear; the built-in close button sits there
+
+## Don't
+
+- Don't add a second close button; one named "close modal" is always rendered
+- Don't ignore `onClose` to force an answer: the focus trap and scroll lock would leave people stuck in the dialog
+- Don't leave a Modal open as part of the page layout; it locks scrolling and covers the page with a backdrop
+
+## Props
+
+<ArgTypes of={ModalStories} />
+
+## Related
+
+- [Sidebar](?path=/docs/components-sidebar--docs)
+- [Toast](?path=/docs/components-toast--docs)
+- [Tooltip](?path=/docs/components-tooltip--docs)
+- [Button](?path=/docs/components-button--docs)

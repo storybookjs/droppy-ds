@@ -8,24 +8,29 @@ import { cx } from '../../utils/cx'
 import { useContainer } from '../../utils/useContainer'
 
 export type SidebarProps = {
+  /** Whether the panel is shown. Controlled only: there is no trigger or internal open state. */
   isOpen: boolean
   /** Heading shown in the top bar. Also names the dialog. */
   title: string
+  /** Called on the close button, Escape, a swipe or a press outside. Set `isOpen` to `false` here. */
   onClose: () => void
-  /** Pinned to the bottom of the panel — for totals and primary actions. */
+  /** Pinned to the bottom of the panel, for totals and primary actions. Omit to render no footer. */
   footer?: ReactNode
   /** Where to portal. Accepts an element or a selector; defaults to the body. */
   container?: HTMLElement | string | null
+  /** Extra class names for the panel, merged with the component's own. */
   className?: string
+  /** The panel content. Padded, and scrolls on its own between the top bar and the footer. */
   children?: ReactNode
 }
 
 /**
- * A panel that slides in from the trailing edge — for carts, filters, and
- * anything reviewed alongside the page rather than instead of it.
+ * A titled panel that slides in from the trailing edge: carts, filters.
  *
- * Base UI's `Drawer` supplies Escape-to-close, swipe-to-dismiss, the focus
- * trap and the scroll lock.
+ * Renders a full-height dialog with a top bar (title and close button), a
+ * scrolling content area and an optional pinned footer. Base UI's `Drawer`
+ * supplies Escape-to-close, swipe-to-dismiss, the focus trap and the scroll
+ * lock.
  */
 export const Sidebar = ({
   children,

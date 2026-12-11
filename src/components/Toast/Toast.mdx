@@ -1,0 +1,53 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ToastStories from './Toast.stories'
+
+<Meta of={ToastStories} />
+
+# Toast
+
+A brief notification that appears in the corner of the page and dismisses itself.
+
+```tsx
+import { ToastProvider, useToast } from '@droppy-ui/design-system'
+```
+
+<Canvas of={ToastStories.ProviderWithAddToCartTrigger} />
+
+## When to use
+
+- Confirming an action that already succeeded, without interrupting: "Added to cart", "Address saved"
+- Reporting how background work ended, with `useToast().promise`: placing an order, applying a promo code
+- Telling the person that an action failed and what to do next, with `type: 'error'`
+
+## When not to use
+
+- To explain what a control does before it is used, use [Tooltip](?path=/docs/components-tooltip--docs). A Toast is raised by an event and appears on its own in the corner of the page; a Tooltip belongs to one control and shows only while that control is hovered or focused
+- For a decision the person has to make, or a message they must not miss, use [Modal](?path=/docs/components-modal--docs). A Toast never blocks the page and leaves on its own
+- For a problem with one field's value, use the `error` prop of [Input](?path=/docs/components-input--docs)
+- For a page or section that failed to load, use [ErrorBlock](?path=/docs/components-errorblock--docs), which stays in the page with a recovery action
+
+## Do
+
+- Render one `ToastProvider` at the root of the app, and call `useToast()` only in components beneath it
+- Give every toast a `title`; it is the toast's accessible name, and a toast without one is exposed as an unnamed dialog
+- Keep the title to a few words and put any detail in `description`
+- Use `type: 'error'` for failures, so the text takes the error colour, and say what to do next
+- Pass `timeout: 0` to `add` for the rare toast that must stay until the person dismisses it
+
+## Don't
+
+- Don't use a toast for something the person must act on; it disappears on its own and its only control is "Dismiss"
+- Don't raise a toast for every routine event; past the provider's `limit`, older toasts are hidden
+- Don't render a second `ToastProvider` further down the tree; each provider keeps its own separate stack
+- Don't build toast markup by hand; the provider renders the title, description and "Dismiss" button of every toast
+
+## Props
+
+<ArgTypes of={ToastStories} />
+
+## Related
+
+- [Tooltip](?path=/docs/components-tooltip--docs)
+- [Modal](?path=/docs/components-modal--docs)
+- [ErrorBlock](?path=/docs/components-errorblock--docs)
+- [Button](?path=/docs/components-button--docs)
