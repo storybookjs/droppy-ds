@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">
+<title>Output length by suite size, at each share of failing tests</title>
+<desc>0% failing, 720 tests: Storybook 23,279 characters, Vitest 239 characters, Playwright 49,318 characters. 10% failing, 720 tests: Storybook 45,633 characters, Vitest 61,720 characters, Playwright 135,717 characters. 20% failing, 720 tests: Storybook 75,150 characters, Vitest 140,407 characters, Playwright 201,427 characters. 30% failing, 720 tests: Storybook 97,886 characters, Vitest 188,955 characters, Playwright 299,139 characters. 40% failing, 720 tests: Storybook 129,994 characters, Vitest 266,233 characters, Playwright 381,667 characters</desc>
+<rect id="background" width="880" height="440" fill="#ffffff"/>
+<text id="title" x="40" y="44" font-size="20" font-weight="600" fill="#1f1f1e">Output length by suite size, at each share of failing tests</text>
+<text id="subtitle" x="40" y="68" font-size="13" fill="#5c5b56">Default reporter of each tool. All panels share one scale.</text>
+<text x="40" y="96" font-size="12.5" fill="#5c5b56">Thousand characters</text>
+<g id="y-ticks" font-size="12.5" fill="#5c5b56" text-anchor="end">
+<text x="60" y="354.0">0</text>
+<text x="60" y="299.0">100</text>
+<text x="60" y="244.0">200</text>
+<text x="60" y="189.0">300</text>
+<text x="60" y="134.0">400</text>
+</g>
+<g id="panel-0">
+<text x="70" y="118" font-size="13" font-weight="600" fill="#1f1f1e">0% failing</text>
+<line x1="70" y1="295.0" x2="209.6" y2="295.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="70" y1="240.0" x2="209.6" y2="240.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="70" y1="185.0" x2="209.6" y2="185.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="70" y1="130.0" x2="209.6" y2="130.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="70" y1="350" x2="209.6" y2="350" stroke="#5c5b56" stroke-width="1"/>
+<text x="70.0" y="370" font-size="12.5" fill="#5c5b56" text-anchor="start">0</text>
+<text x="139.8" y="370" font-size="12.5" fill="#5c5b56" text-anchor="middle">360</text>
+<text x="209.6" y="370" font-size="12.5" fill="#5c5b56" text-anchor="end">720</text>
+<path d="M72.3,349.7 L77.0,349.3 L84.0,348.7 L97.9,347.4 L125.8,344.8 L153.8,342.3 L181.7,339.7 L209.6,337.2" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="209.6" cy="337.2" r="4" fill="#0072B2" stroke="#ffffff" stroke-width="2"><title>Storybook, 0% failing, 720 tests: 23,279 characters</title></circle>
+<path d="M72.3,349.9 L77.0,349.9 L84.0,349.9 L97.9,349.9 L125.8,349.9 L153.8,349.9 L181.7,349.9 L209.6,349.9" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="209.6" cy="349.9" r="4" fill="#D55E00" stroke="#ffffff" stroke-width="2"><title>Vitest, 0% failing, 720 tests: 239 characters</title></circle>
+<path d="M72.3,349.5 L77.0,348.6 L84.0,347.3 L97.9,344.6 L125.8,339.1 L153.8,333.7 L181.7,328.3 L209.6,322.9" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="209.6" cy="322.9" r="4" fill="#009E73" stroke="#ffffff" stroke-width="2"><title>Playwright, 0% failing, 720 tests: 49,318 characters</title></circle>
+<text x="199.6" y="314.0" font-size="12" fill="#1f1f1e" text-anchor="end">49</text>
+<text x="199.6" y="329.0" font-size="12" fill="#1f1f1e" text-anchor="end">23</text>
+<text x="199.6" y="344.0" font-size="12" fill="#1f1f1e" text-anchor="end">0.2</text>
+</g>
+<g id="panel-10">
+<text x="227.6" y="118" font-size="13" font-weight="600" fill="#1f1f1e">10% failing</text>
+<line x1="227.6" y1="295.0" x2="367.2" y2="295.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="227.6" y1="240.0" x2="367.2" y2="240.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="227.6" y1="185.0" x2="367.2" y2="185.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="227.6" y1="130.0" x2="367.2" y2="130.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="227.6" y1="350" x2="367.2" y2="350" stroke="#5c5b56" stroke-width="1"/>
+<text x="227.6" y="370" font-size="12.5" fill="#5c5b56" text-anchor="start">0</text>
+<text x="297.4" y="370" font-size="12.5" fill="#5c5b56" text-anchor="middle">360</text>
+<text x="367.2" y="370" font-size="12.5" fill="#5c5b56" text-anchor="end">720</text>
+<path d="M229.9,349.6 L234.6,348.5 L241.6,347.5 L255.5,345.0 L283.4,339.8 L311.4,335.0 L339.3,329.8 L367.2,324.9" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="367.2" cy="324.9" r="4" fill="#0072B2" stroke="#ffffff" stroke-width="2"><title>Storybook, 10% failing, 720 tests: 45,633 characters</title></circle>
+<path d="M229.9,349.5 L234.6,347.8 L241.6,346.6 L255.5,343.4 L283.4,336.2 L311.4,329.7 L339.3,322.5 L367.2,316.1" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="367.2" cy="316.1" r="4" fill="#D55E00" stroke="#ffffff" stroke-width="2"><title>Vitest, 10% failing, 720 tests: 61,720 characters</title></circle>
+<path d="M229.9,348.8 L234.6,346.0 L241.6,342.7 L255.5,335.3 L283.4,320.0 L311.4,305.3 L339.3,290.0 L367.2,275.4" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="367.2" cy="275.4" r="4" fill="#009E73" stroke="#ffffff" stroke-width="2"><title>Playwright, 10% failing, 720 tests: 135,717 characters</title></circle>
+<text x="357.2" y="267.4" font-size="12" fill="#1f1f1e" text-anchor="end">136</text>
+<text x="357.2" y="308.1" font-size="12" fill="#1f1f1e" text-anchor="end">62</text>
+<text x="357.2" y="323.1" font-size="12" fill="#1f1f1e" text-anchor="end">46</text>
+</g>
+<g id="panel-20">
+<text x="385.2" y="118" font-size="13" font-weight="600" fill="#1f1f1e">20% failing</text>
+<line x1="385.2" y1="295.0" x2="524.8" y2="295.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="385.2" y1="240.0" x2="524.8" y2="240.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="385.2" y1="185.0" x2="524.8" y2="185.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="385.2" y1="130.0" x2="524.8" y2="130.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="385.2" y1="350" x2="524.8" y2="350" stroke="#5c5b56" stroke-width="1"/>
+<text x="385.2" y="370" font-size="12.5" fill="#5c5b56" text-anchor="start">0</text>
+<text x="455.0" y="370" font-size="12.5" fill="#5c5b56" text-anchor="middle">360</text>
+<text x="524.8" y="370" font-size="12.5" fill="#5c5b56" text-anchor="end">720</text>
+<path d="M387.5,349.5 L392.2,347.9 L399.2,345.8 L413.1,341.6 L441.0,333.3 L469.0,325.2 L496.9,316.9 L524.8,308.7" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="524.8" cy="308.7" r="4" fill="#0072B2" stroke="#ffffff" stroke-width="2"><title>Storybook, 20% failing, 720 tests: 75,150 characters</title></circle>
+<path d="M387.5,349.2 L392.2,346.1 L399.2,342.3 L413.1,334.4 L441.0,318.9 L469.0,303.8 L496.9,288.3 L524.8,272.8" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="524.8" cy="272.8" r="4" fill="#D55E00" stroke="#ffffff" stroke-width="2"><title>Vitest, 20% failing, 720 tests: 140,407 characters</title></circle>
+<path d="M387.5,348.4 L392.2,344.6 L399.2,339.2 L413.1,327.7 L441.0,305.4 L469.0,283.8 L496.9,261.5 L524.8,239.2" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="524.8" cy="239.2" r="4" fill="#009E73" stroke="#ffffff" stroke-width="2"><title>Playwright, 20% failing, 720 tests: 201,427 characters</title></circle>
+<text x="514.8" y="231.2" font-size="12" fill="#1f1f1e" text-anchor="end">201</text>
+<text x="514.8" y="264.8" font-size="12" fill="#1f1f1e" text-anchor="end">140</text>
+<text x="514.8" y="300.7" font-size="12" fill="#1f1f1e" text-anchor="end">75</text>
+</g>
+<g id="panel-30">
+<text x="542.8" y="118" font-size="13" font-weight="600" fill="#1f1f1e">30% failing</text>
+<line x1="542.8" y1="295.0" x2="682.4" y2="295.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="542.8" y1="240.0" x2="682.4" y2="240.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="542.8" y1="185.0" x2="682.4" y2="185.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="542.8" y1="130.0" x2="682.4" y2="130.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="542.8" y1="350" x2="682.4" y2="350" stroke="#5c5b56" stroke-width="1"/>
+<text x="542.8" y="370" font-size="12.5" fill="#5c5b56" text-anchor="start">0</text>
+<text x="612.6" y="370" font-size="12.5" fill="#5c5b56" text-anchor="middle">360</text>
+<text x="682.4" y="370" font-size="12.5" fill="#5c5b56" text-anchor="end">720</text>
+<path d="M545.1,349.2 L549.8,347.2 L556.8,344.5 L570.7,339.2 L598.6,328.4 L626.6,317.6 L654.5,306.9 L682.4,296.2" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="682.4" cy="296.2" r="4" fill="#0072B2" stroke="#ffffff" stroke-width="2"><title>Storybook, 30% failing, 720 tests: 97,886 characters</title></circle>
+<path d="M545.1,348.6 L549.8,344.6 L556.8,339.4 L570.7,329.1 L598.6,308.4 L626.6,287.5 L654.5,266.8 L682.4,246.1" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="682.4" cy="246.1" r="4" fill="#D55E00" stroke="#ffffff" stroke-width="2"><title>Vitest, 30% failing, 720 tests: 188,955 characters</title></circle>
+<path d="M545.1,347.1 L549.8,341.6 L556.8,333.3 L570.7,317.2 L598.6,284.4 L626.6,251.0 L654.5,218.2 L682.4,185.5" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="682.4" cy="185.5" r="4" fill="#009E73" stroke="#ffffff" stroke-width="2"><title>Playwright, 30% failing, 720 tests: 299,139 characters</title></circle>
+<text x="672.4" y="177.5" font-size="12" fill="#1f1f1e" text-anchor="end">299</text>
+<text x="672.4" y="238.1" font-size="12" fill="#1f1f1e" text-anchor="end">189</text>
+<text x="672.4" y="288.2" font-size="12" fill="#1f1f1e" text-anchor="end">98</text>
+</g>
+<g id="panel-40">
+<text x="700.4" y="118" font-size="13" font-weight="600" fill="#1f1f1e">40% failing</text>
+<line x1="700.4" y1="295.0" x2="840" y2="295.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="700.4" y1="240.0" x2="840" y2="240.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="700.4" y1="185.0" x2="840" y2="185.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="700.4" y1="130.0" x2="840" y2="130.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="700.4" y1="350" x2="840" y2="350" stroke="#5c5b56" stroke-width="1"/>
+<text x="700.4" y="370" font-size="12.5" fill="#5c5b56" text-anchor="start">0</text>
+<text x="770.2" y="370" font-size="12.5" fill="#5c5b56" text-anchor="middle">360</text>
+<text x="840.0" y="370" font-size="12.5" fill="#5c5b56" text-anchor="end">720</text>
+<path d="M702.7,349.1 L707.4,346.4 L714.4,342.7 L728.3,335.5 L756.2,321.4 L784.2,307.0 L812.1,292.9 L840.0,278.5" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="840.0" cy="278.5" r="4" fill="#0072B2" stroke="#ffffff" stroke-width="2"><title>Storybook, 40% failing, 720 tests: 129,994 characters</title></circle>
+<path d="M702.7,348.3 L707.4,342.7 L714.4,335.1 L728.3,320.4 L756.2,291.4 L784.2,262.0 L812.1,233.0 L840.0,203.6" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="840.0" cy="203.6" r="4" fill="#D55E00" stroke="#ffffff" stroke-width="2"><title>Vitest, 40% failing, 720 tests: 266,233 characters</title></circle>
+<path d="M702.7,346.4 L707.4,339.8 L714.4,328.9 L728.3,307.7 L756.2,266.2 L784.2,223.9 L812.1,182.4 L840.0,140.1" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="840.0" cy="140.1" r="4" fill="#009E73" stroke="#ffffff" stroke-width="2"><title>Playwright, 40% failing, 720 tests: 381,667 characters</title></circle>
+<text x="830.0" y="132.1" font-size="12" fill="#1f1f1e" text-anchor="end">382</text>
+<text x="830.0" y="195.6" font-size="12" fill="#1f1f1e" text-anchor="end">266</text>
+<text x="830.0" y="270.5" font-size="12" fill="#1f1f1e" text-anchor="end">130</text>
+</g>
+<text x="455" y="396" font-size="12.5" fill="#5c5b56" text-anchor="middle">Number of tests in the suite</text>
+<g id="legend" font-size="13">
+<line x1="70" y1="420" x2="88" y2="420" stroke="#0072B2" stroke-width="2" stroke-linecap="round"/>
+<text x="94" y="424" fill="#1f1f1e">Storybook</text>
+<line x1="181.5" y1="420" x2="199.5" y2="420" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<text x="205.5" y="424" fill="#1f1f1e">Vitest</text>
+<line x1="270.5" y1="420" x2="288.5" y2="420" stroke="#009E73" stroke-width="2" stroke-linecap="round"/>
+<text x="294.5" y="424" fill="#1f1f1e">Playwright</text>
+</g>
+</svg>

@@ -1,0 +1,280 @@
+
+Running 720 tests using 4 workers
+···············F································································
+···F······································F································F····
+····································································F···········
+·······················F························································
+················F··································F····························
+········F·····································································F·
+····································F·····································F·····
+······························································F·················
+····················F···························································
+
+  1) bench/gen/pw/c01/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c01/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c01-QuantityStepper-Default/error-context.md
+
+  2) bench/gen/pw/c03/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c03/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c03-QuantityStepper-Default/error-context.md
+
+  3) bench/gen/pw/c04/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c04/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c04-QuantityStepper-Default/error-context.md
+
+  4) bench/gen/pw/c05/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c05/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c05-QuantityStepper-Default/error-context.md
+
+  5) bench/gen/pw/c07/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c07/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c07-QuantityStepper-Default/error-context.md
+
+  6) bench/gen/pw/c08/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c08/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c08-QuantityStepper-Default/error-context.md
+
+  7) bench/gen/pw/c10/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c10/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c10-QuantityStepper-Default/error-context.md
+
+  8) bench/gen/pw/c11/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c11/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c11-QuantityStepper-Default/error-context.md
+
+  9) bench/gen/pw/c12/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c12/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c12-QuantityStepper-Default/error-context.md
+
+  10) bench/gen/pw/c14/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c14/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c14-QuantityStepper-Default/error-context.md
+
+  11) bench/gen/pw/c15/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c15/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c15-QuantityStepper-Default/error-context.md
+
+  12) bench/gen/pw/c16/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c16/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c16-QuantityStepper-Default/error-context.md
+
+  13) bench/gen/pw/c18/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c18/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c18-QuantityStepper-Default/error-context.md
+
+  14) bench/gen/pw/c19/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c19/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c19-QuantityStepper-Default/error-context.md
+
+  14 failed
+    bench/gen/pw/c01/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c03/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c04/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c05/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c07/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c08/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c10/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c11/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c12/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c14/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c15/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c16/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c18/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c19/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+  706 passed (59.3s)

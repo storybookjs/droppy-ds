@@ -1,0 +1,2187 @@
+
+Running 576 tests using 2 workers
+
+  ✓    1 bench/gen/e2e/c01/Badge.spec.ts:3:1 › Neutral (188ms)
+  ✓    3 bench/gen/e2e/c01/Badge.spec.ts:8:1 › Positive (114ms)
+  ✓    4 bench/gen/e2e/c01/Badge.spec.ts:13:1 › Anatomy (111ms)
+  ✓    5 bench/gen/e2e/c01/Button.spec.ts:3:1 › Primary (146ms)
+  ✓    6 bench/gen/e2e/c01/Button.spec.ts:9:1 › Disabled (106ms)
+  ✓    7 bench/gen/e2e/c01/Button.spec.ts:15:1 › TestThemeFillApplied (103ms)
+  ✓    8 bench/gen/e2e/c01/Button.spec.ts:23:1 › Clear (102ms)
+  ✓    9 bench/gen/e2e/c01/Button.spec.ts:28:1 › Large (104ms)
+  ✓   10 bench/gen/e2e/c01/Button.spec.ts:33:1 › WithIcon (116ms)
+  ✓   11 bench/gen/e2e/c01/Button.spec.ts:38:1 › RoundIconOnly (118ms)
+  ✓   12 bench/gen/e2e/c01/Button.spec.ts:43:1 › Anatomy (115ms)
+  ✓   13 bench/gen/e2e/c01/Input.spec.ts:3:1 › Default (165ms)
+  ✘    2 bench/gen/e2e/c01/Accordion.spec.ts:3:1 › Default (5.2s)
+  ✓   15 bench/gen/e2e/c01/Accordion.spec.ts:14:1 › OpenMultiple (152ms)
+  ✓   16 bench/gen/e2e/c01/Accordion.spec.ts:19:1 › WithDisabledItem (121ms)
+  ✓   17 bench/gen/e2e/c01/Accordion.spec.ts:24:1 › Anatomy (121ms)
+  ✘   14 bench/gen/e2e/c01/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓   19 bench/gen/e2e/c01/Input.spec.ts:17:1 › Disabled (154ms)
+  ✓   20 bench/gen/e2e/c01/Input.spec.ts:22:1 › Anatomy (114ms)
+  ✓   21 bench/gen/e2e/c01/Review.spec.ts:3:1 › VeryGood (122ms)
+  ✓   22 bench/gen/e2e/c01/Review.spec.ts:8:1 › Excellent (126ms)
+  ✓   23 bench/gen/e2e/c01/Review.spec.ts:13:1 › Adequate (101ms)
+  ✓   24 bench/gen/e2e/c01/Review.spec.ts:18:1 › VeryPoor (107ms)
+  ✓   25 bench/gen/e2e/c01/Review.spec.ts:23:1 › NoReviews (106ms)
+  ✓   26 bench/gen/e2e/c01/Review.spec.ts:28:1 › CustomColor (113ms)
+  ✓   27 bench/gen/e2e/c01/Review.spec.ts:33:1 › Anatomy (109ms)
+  ✘   18 bench/gen/e2e/c01/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓   29 bench/gen/e2e/c01/QuantityStepper.spec.ts:11:1 › AtMinimum (169ms)
+  ✓   30 bench/gen/e2e/c01/QuantityStepper.spec.ts:17:1 › AtMaximum (146ms)
+  ✓   31 bench/gen/e2e/c01/QuantityStepper.spec.ts:23:1 › CustomRange (123ms)
+  ✓   32 bench/gen/e2e/c01/QuantityStepper.spec.ts:28:1 › Anatomy (124ms)
+  ✘   28 bench/gen/e2e/c01/TopBanner.spec.ts:3:1 › Default (5.1s)
+  ✓   34 bench/gen/e2e/c01/TopBanner.spec.ts:8:1 › WithPhoto (147ms)
+  ✓   35 bench/gen/e2e/c01/TopBanner.spec.ts:15:1 › DeeperLevel (127ms)
+  ✓   36 bench/gen/e2e/c01/TopBanner.spec.ts:20:1 › WithoutTitle (113ms)
+  ✓   37 bench/gen/e2e/c01/TopBanner.spec.ts:25:1 › Anatomy (115ms)
+  ✓   38 bench/gen/e2e/c02/Badge.spec.ts:3:1 › Neutral (116ms)
+  ✓   39 bench/gen/e2e/c02/Badge.spec.ts:8:1 › Positive (104ms)
+  ✓   40 bench/gen/e2e/c02/Badge.spec.ts:13:1 › Anatomy (112ms)
+  ✓   41 bench/gen/e2e/c02/Button.spec.ts:3:1 › Primary (152ms)
+  ✓   42 bench/gen/e2e/c02/Button.spec.ts:9:1 › Disabled (117ms)
+  ✓   43 bench/gen/e2e/c02/Button.spec.ts:15:1 › TestThemeFillApplied (107ms)
+  ✓   44 bench/gen/e2e/c02/Button.spec.ts:23:1 › Clear (104ms)
+  ✓   45 bench/gen/e2e/c02/Button.spec.ts:28:1 › Large (107ms)
+  ✓   46 bench/gen/e2e/c02/Button.spec.ts:33:1 › WithIcon (112ms)
+  ✓   47 bench/gen/e2e/c02/Button.spec.ts:38:1 › RoundIconOnly (123ms)
+  ✓   48 bench/gen/e2e/c02/Button.spec.ts:43:1 › Anatomy (111ms)
+  ✓   49 bench/gen/e2e/c02/Input.spec.ts:3:1 › Default (167ms)
+  ✘   33 bench/gen/e2e/c02/Accordion.spec.ts:3:1 › Default (5.1s)
+  ✓   51 bench/gen/e2e/c02/Accordion.spec.ts:14:1 › OpenMultiple (135ms)
+  ✓   52 bench/gen/e2e/c02/Accordion.spec.ts:19:1 › WithDisabledItem (94ms)
+  ✓   53 bench/gen/e2e/c02/Accordion.spec.ts:24:1 › Anatomy (105ms)
+  ✘   50 bench/gen/e2e/c02/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓   55 bench/gen/e2e/c02/Input.spec.ts:17:1 › Disabled (137ms)
+  ✓   56 bench/gen/e2e/c02/Input.spec.ts:22:1 › Anatomy (125ms)
+  ✓   57 bench/gen/e2e/c02/Review.spec.ts:3:1 › VeryGood (102ms)
+  ✓   58 bench/gen/e2e/c02/Review.spec.ts:8:1 › Excellent (116ms)
+  ✓   59 bench/gen/e2e/c02/Review.spec.ts:13:1 › Adequate (105ms)
+  ✓   60 bench/gen/e2e/c02/Review.spec.ts:18:1 › VeryPoor (103ms)
+  ✓   61 bench/gen/e2e/c02/Review.spec.ts:23:1 › NoReviews (117ms)
+  ✓   62 bench/gen/e2e/c02/Review.spec.ts:28:1 › CustomColor (117ms)
+  ✓   63 bench/gen/e2e/c02/Review.spec.ts:33:1 › Anatomy (97ms)
+  ✓   64 bench/gen/e2e/c02/TopBanner.spec.ts:3:1 › Default (102ms)
+  ✓   65 bench/gen/e2e/c02/TopBanner.spec.ts:8:1 › WithPhoto (101ms)
+  ✓   66 bench/gen/e2e/c02/TopBanner.spec.ts:15:1 › DeeperLevel (101ms)
+  ✓   67 bench/gen/e2e/c02/TopBanner.spec.ts:20:1 › WithoutTitle (113ms)
+  ✓   68 bench/gen/e2e/c02/TopBanner.spec.ts:25:1 › Anatomy (107ms)
+  ✘   54 bench/gen/e2e/c02/QuantityStepper.spec.ts:3:1 › Default (5.1s)
+  ✓   70 bench/gen/e2e/c02/QuantityStepper.spec.ts:11:1 › AtMinimum (134ms)
+  ✓   71 bench/gen/e2e/c02/QuantityStepper.spec.ts:17:1 › AtMaximum (112ms)
+  ✓   72 bench/gen/e2e/c02/QuantityStepper.spec.ts:23:1 › CustomRange (100ms)
+  ✓   73 bench/gen/e2e/c02/QuantityStepper.spec.ts:28:1 › Anatomy (106ms)
+  ✓   74 bench/gen/e2e/c03/Badge.spec.ts:3:1 › Neutral (105ms)
+  ✓   75 bench/gen/e2e/c03/Badge.spec.ts:8:1 › Positive (103ms)
+  ✓   76 bench/gen/e2e/c03/Badge.spec.ts:13:1 › Anatomy (103ms)
+  ✓   77 bench/gen/e2e/c03/Button.spec.ts:3:1 › Primary (150ms)
+  ✓   78 bench/gen/e2e/c03/Button.spec.ts:9:1 › Disabled (97ms)
+  ✓   79 bench/gen/e2e/c03/Button.spec.ts:15:1 › TestThemeFillApplied (104ms)
+  ✓   80 bench/gen/e2e/c03/Button.spec.ts:23:1 › Clear (113ms)
+  ✓   81 bench/gen/e2e/c03/Button.spec.ts:28:1 › Large (109ms)
+  ✓   82 bench/gen/e2e/c03/Button.spec.ts:33:1 › WithIcon (104ms)
+  ✓   83 bench/gen/e2e/c03/Button.spec.ts:38:1 › RoundIconOnly (98ms)
+  ✓   84 bench/gen/e2e/c03/Button.spec.ts:43:1 › Anatomy (105ms)
+  ✓   85 bench/gen/e2e/c03/Input.spec.ts:3:1 › Default (156ms)
+  ✘   69 bench/gen/e2e/c03/Accordion.spec.ts:3:1 › Default (5.1s)
+  ✓   87 bench/gen/e2e/c03/Accordion.spec.ts:14:1 › OpenMultiple (151ms)
+  ✓   88 bench/gen/e2e/c03/Accordion.spec.ts:19:1 › WithDisabledItem (110ms)
+  ✓   89 bench/gen/e2e/c03/Accordion.spec.ts:24:1 › Anatomy (109ms)
+  ✘   86 bench/gen/e2e/c03/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓   91 bench/gen/e2e/c03/Input.spec.ts:17:1 › Disabled (149ms)
+  ✓   92 bench/gen/e2e/c03/Input.spec.ts:22:1 › Anatomy (129ms)
+  ✓   93 bench/gen/e2e/c03/Review.spec.ts:3:1 › VeryGood (119ms)
+  ✓   94 bench/gen/e2e/c03/Review.spec.ts:8:1 › Excellent (124ms)
+  ✓   95 bench/gen/e2e/c03/Review.spec.ts:13:1 › Adequate (109ms)
+  ✓   96 bench/gen/e2e/c03/Review.spec.ts:18:1 › VeryPoor (113ms)
+  ✓   97 bench/gen/e2e/c03/Review.spec.ts:23:1 › NoReviews (106ms)
+  ✓   98 bench/gen/e2e/c03/Review.spec.ts:28:1 › CustomColor (102ms)
+  ✓   99 bench/gen/e2e/c03/Review.spec.ts:33:1 › Anatomy (110ms)
+  ✘   90 bench/gen/e2e/c03/QuantityStepper.spec.ts:3:1 › Default (5.1s)
+  ✓  101 bench/gen/e2e/c03/QuantityStepper.spec.ts:11:1 › AtMinimum (145ms)
+  ✓  102 bench/gen/e2e/c03/QuantityStepper.spec.ts:17:1 › AtMaximum (108ms)
+  ✓  103 bench/gen/e2e/c03/QuantityStepper.spec.ts:23:1 › CustomRange (98ms)
+  ✓  104 bench/gen/e2e/c03/QuantityStepper.spec.ts:28:1 › Anatomy (101ms)
+  ✘  100 bench/gen/e2e/c03/TopBanner.spec.ts:3:1 › Default (5.1s)
+  ✓  106 bench/gen/e2e/c03/TopBanner.spec.ts:8:1 › WithPhoto (137ms)
+  ✓  107 bench/gen/e2e/c03/TopBanner.spec.ts:15:1 › DeeperLevel (110ms)
+  ✓  108 bench/gen/e2e/c03/TopBanner.spec.ts:20:1 › WithoutTitle (113ms)
+  ✓  109 bench/gen/e2e/c03/TopBanner.spec.ts:25:1 › Anatomy (138ms)
+  ✓  110 bench/gen/e2e/c04/Badge.spec.ts:3:1 › Neutral (126ms)
+  ✓  111 bench/gen/e2e/c04/Badge.spec.ts:8:1 › Positive (105ms)
+  ✓  112 bench/gen/e2e/c04/Badge.spec.ts:13:1 › Anatomy (109ms)
+  ✓  113 bench/gen/e2e/c04/Button.spec.ts:3:1 › Primary (142ms)
+  ✓  114 bench/gen/e2e/c04/Button.spec.ts:9:1 › Disabled (137ms)
+  ✓  115 bench/gen/e2e/c04/Button.spec.ts:15:1 › TestThemeFillApplied (114ms)
+  ✓  116 bench/gen/e2e/c04/Button.spec.ts:23:1 › Clear (121ms)
+  ✓  117 bench/gen/e2e/c04/Button.spec.ts:28:1 › Large (125ms)
+  ✓  118 bench/gen/e2e/c04/Button.spec.ts:33:1 › WithIcon (111ms)
+  ✓  119 bench/gen/e2e/c04/Button.spec.ts:38:1 › RoundIconOnly (119ms)
+  ✓  120 bench/gen/e2e/c04/Button.spec.ts:43:1 › Anatomy (120ms)
+  ✘  105 bench/gen/e2e/c04/Accordion.spec.ts:3:1 › Default (5.1s)
+  ✓  121 bench/gen/e2e/c04/Input.spec.ts:3:1 › Default (198ms)
+  ✓  123 bench/gen/e2e/c04/Accordion.spec.ts:14:1 › OpenMultiple (169ms)
+  ✓  124 bench/gen/e2e/c04/Accordion.spec.ts:19:1 › WithDisabledItem (126ms)
+  ✓  125 bench/gen/e2e/c04/Accordion.spec.ts:24:1 › Anatomy (134ms)
+  ✘  122 bench/gen/e2e/c04/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  127 bench/gen/e2e/c04/Input.spec.ts:17:1 › Disabled (151ms)
+  ✓  128 bench/gen/e2e/c04/Input.spec.ts:22:1 › Anatomy (115ms)
+  ✓  129 bench/gen/e2e/c04/Review.spec.ts:3:1 › VeryGood (116ms)
+  ✘  126 bench/gen/e2e/c04/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  130 bench/gen/e2e/c04/Review.spec.ts:8:1 › Excellent (145ms)
+  ✓  131 bench/gen/e2e/c04/Review.spec.ts:13:1 › Adequate (150ms)
+  ✓  132 bench/gen/e2e/c04/Review.spec.ts:18:1 › VeryPoor (141ms)
+  ✓  133 bench/gen/e2e/c04/Review.spec.ts:23:1 › NoReviews (149ms)
+  ✓  135 bench/gen/e2e/c04/Review.spec.ts:28:1 › CustomColor (140ms)
+  ✓  134 bench/gen/e2e/c04/QuantityStepper.spec.ts:11:1 › AtMinimum (212ms)
+  ✓  136 bench/gen/e2e/c04/Review.spec.ts:33:1 › Anatomy (175ms)
+  ✓  138 bench/gen/e2e/c04/TopBanner.spec.ts:3:1 › Default (145ms)
+  ✓  137 bench/gen/e2e/c04/QuantityStepper.spec.ts:17:1 › AtMaximum (176ms)
+  ✓  139 bench/gen/e2e/c04/TopBanner.spec.ts:8:1 › WithPhoto (140ms)
+  ✓  140 bench/gen/e2e/c04/QuantityStepper.spec.ts:23:1 › CustomRange (154ms)
+  ✓  141 bench/gen/e2e/c04/TopBanner.spec.ts:15:1 › DeeperLevel (146ms)
+  ✓  142 bench/gen/e2e/c04/QuantityStepper.spec.ts:28:1 › Anatomy (132ms)
+  ✓  143 bench/gen/e2e/c04/TopBanner.spec.ts:20:1 › WithoutTitle (143ms)
+  ✓  145 bench/gen/e2e/c04/TopBanner.spec.ts:25:1 › Anatomy (130ms)
+  ✓  146 bench/gen/e2e/c05/Badge.spec.ts:3:1 › Neutral (118ms)
+  ✓  147 bench/gen/e2e/c05/Badge.spec.ts:8:1 › Positive (112ms)
+  ✓  148 bench/gen/e2e/c05/Badge.spec.ts:13:1 › Anatomy (106ms)
+  ✓  149 bench/gen/e2e/c05/Button.spec.ts:3:1 › Primary (159ms)
+  ✓  150 bench/gen/e2e/c05/Button.spec.ts:9:1 › Disabled (126ms)
+  ✓  151 bench/gen/e2e/c05/Button.spec.ts:15:1 › TestThemeFillApplied (125ms)
+  ✓  152 bench/gen/e2e/c05/Button.spec.ts:23:1 › Clear (106ms)
+  ✓  153 bench/gen/e2e/c05/Button.spec.ts:28:1 › Large (138ms)
+  ✓  154 bench/gen/e2e/c05/Button.spec.ts:33:1 › WithIcon (121ms)
+  ✓  155 bench/gen/e2e/c05/Button.spec.ts:38:1 › RoundIconOnly (109ms)
+  ✓  156 bench/gen/e2e/c05/Button.spec.ts:43:1 › Anatomy (132ms)
+  ✓  157 bench/gen/e2e/c05/Input.spec.ts:3:1 › Default (167ms)
+  ✘  144 bench/gen/e2e/c05/Accordion.spec.ts:3:1 › Default (5.2s)
+  ✓  159 bench/gen/e2e/c05/Accordion.spec.ts:14:1 › OpenMultiple (179ms)
+  ✓  160 bench/gen/e2e/c05/Accordion.spec.ts:19:1 › WithDisabledItem (132ms)
+  ✓  161 bench/gen/e2e/c05/Accordion.spec.ts:24:1 › Anatomy (138ms)
+  ✘  158 bench/gen/e2e/c05/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  163 bench/gen/e2e/c05/Input.spec.ts:17:1 › Disabled (167ms)
+  ✓  164 bench/gen/e2e/c05/Input.spec.ts:22:1 › Anatomy (130ms)
+  ✓  165 bench/gen/e2e/c05/Review.spec.ts:3:1 › VeryGood (120ms)
+  ✓  166 bench/gen/e2e/c05/Review.spec.ts:8:1 › Excellent (117ms)
+  ✓  167 bench/gen/e2e/c05/Review.spec.ts:13:1 › Adequate (119ms)
+  ✓  168 bench/gen/e2e/c05/Review.spec.ts:18:1 › VeryPoor (118ms)
+  ✓  169 bench/gen/e2e/c05/Review.spec.ts:23:1 › NoReviews (118ms)
+  ✓  170 bench/gen/e2e/c05/Review.spec.ts:28:1 › CustomColor (116ms)
+  ✓  171 bench/gen/e2e/c05/Review.spec.ts:33:1 › Anatomy (125ms)
+  ✘  162 bench/gen/e2e/c05/QuantityStepper.spec.ts:3:1 › Default (5.1s)
+  ✓  173 bench/gen/e2e/c05/QuantityStepper.spec.ts:11:1 › AtMinimum (166ms)
+  ✓  174 bench/gen/e2e/c05/QuantityStepper.spec.ts:17:1 › AtMaximum (131ms)
+  ✓  175 bench/gen/e2e/c05/QuantityStepper.spec.ts:23:1 › CustomRange (120ms)
+  ✓  176 bench/gen/e2e/c05/QuantityStepper.spec.ts:28:1 › Anatomy (120ms)
+  ✘  172 bench/gen/e2e/c05/TopBanner.spec.ts:3:1 › Default (5.1s)
+  ✓  178 bench/gen/e2e/c05/TopBanner.spec.ts:8:1 › WithPhoto (155ms)
+  ✓  179 bench/gen/e2e/c05/TopBanner.spec.ts:15:1 › DeeperLevel (119ms)
+  ✓  180 bench/gen/e2e/c05/TopBanner.spec.ts:20:1 › WithoutTitle (111ms)
+  ✓  181 bench/gen/e2e/c05/TopBanner.spec.ts:25:1 › Anatomy (117ms)
+  ✓  182 bench/gen/e2e/c06/Badge.spec.ts:3:1 › Neutral (118ms)
+  ✓  183 bench/gen/e2e/c06/Badge.spec.ts:8:1 › Positive (113ms)
+  ✓  184 bench/gen/e2e/c06/Badge.spec.ts:13:1 › Anatomy (111ms)
+  ✓  185 bench/gen/e2e/c06/Button.spec.ts:3:1 › Primary (180ms)
+  ✓  186 bench/gen/e2e/c06/Button.spec.ts:9:1 › Disabled (130ms)
+  ✓  187 bench/gen/e2e/c06/Button.spec.ts:15:1 › TestThemeFillApplied (112ms)
+  ✓  188 bench/gen/e2e/c06/Button.spec.ts:23:1 › Clear (111ms)
+  ✓  189 bench/gen/e2e/c06/Button.spec.ts:28:1 › Large (109ms)
+  ✓  190 bench/gen/e2e/c06/Button.spec.ts:33:1 › WithIcon (131ms)
+  ✓  191 bench/gen/e2e/c06/Button.spec.ts:38:1 › RoundIconOnly (114ms)
+  ✓  192 bench/gen/e2e/c06/Button.spec.ts:43:1 › Anatomy (103ms)
+  ✓  193 bench/gen/e2e/c06/Input.spec.ts:3:1 › Default (193ms)
+  ✘  177 bench/gen/e2e/c06/Accordion.spec.ts:3:1 › Default (5.1s)
+  ✓  195 bench/gen/e2e/c06/Accordion.spec.ts:14:1 › OpenMultiple (147ms)
+  ✓  196 bench/gen/e2e/c06/Accordion.spec.ts:19:1 › WithDisabledItem (111ms)
+  ✓  197 bench/gen/e2e/c06/Accordion.spec.ts:24:1 › Anatomy (119ms)
+  ✘  194 bench/gen/e2e/c06/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  199 bench/gen/e2e/c06/Input.spec.ts:17:1 › Disabled (138ms)
+  ✓  200 bench/gen/e2e/c06/Input.spec.ts:22:1 › Anatomy (109ms)
+  ✓  201 bench/gen/e2e/c06/Review.spec.ts:3:1 › VeryGood (103ms)
+  ✓  202 bench/gen/e2e/c06/Review.spec.ts:8:1 › Excellent (102ms)
+  ✓  203 bench/gen/e2e/c06/Review.spec.ts:13:1 › Adequate (100ms)
+  ✓  204 bench/gen/e2e/c06/Review.spec.ts:18:1 › VeryPoor (91ms)
+  ✓  205 bench/gen/e2e/c06/Review.spec.ts:23:1 › NoReviews (101ms)
+  ✓  206 bench/gen/e2e/c06/Review.spec.ts:28:1 › CustomColor (102ms)
+  ✓  207 bench/gen/e2e/c06/Review.spec.ts:33:1 › Anatomy (111ms)
+  ✘  198 bench/gen/e2e/c06/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  209 bench/gen/e2e/c06/QuantityStepper.spec.ts:11:1 › AtMinimum (148ms)
+  ✓  210 bench/gen/e2e/c06/QuantityStepper.spec.ts:17:1 › AtMaximum (126ms)
+  ✓  211 bench/gen/e2e/c06/QuantityStepper.spec.ts:23:1 › CustomRange (117ms)
+  ✓  212 bench/gen/e2e/c06/QuantityStepper.spec.ts:28:1 › Anatomy (114ms)
+  ✘  208 bench/gen/e2e/c06/TopBanner.spec.ts:3:1 › Default (5.1s)
+  ✓  214 bench/gen/e2e/c06/TopBanner.spec.ts:8:1 › WithPhoto (148ms)
+  ✓  215 bench/gen/e2e/c06/TopBanner.spec.ts:15:1 › DeeperLevel (109ms)
+  ✓  216 bench/gen/e2e/c06/TopBanner.spec.ts:20:1 › WithoutTitle (103ms)
+  ✓  217 bench/gen/e2e/c06/TopBanner.spec.ts:25:1 › Anatomy (112ms)
+  ✓  218 bench/gen/e2e/c07/Badge.spec.ts:3:1 › Neutral (101ms)
+  ✓  219 bench/gen/e2e/c07/Badge.spec.ts:8:1 › Positive (109ms)
+  ✓  220 bench/gen/e2e/c07/Badge.spec.ts:13:1 › Anatomy (109ms)
+  ✓  221 bench/gen/e2e/c07/Button.spec.ts:3:1 › Primary (142ms)
+  ✓  222 bench/gen/e2e/c07/Button.spec.ts:9:1 › Disabled (116ms)
+  ✘  213 bench/gen/e2e/c07/Accordion.spec.ts:3:1 › Default (5.2s)
+  ✓  223 bench/gen/e2e/c07/Button.spec.ts:15:1 › TestThemeFillApplied (112ms)
+  ✓  224 bench/gen/e2e/c07/Button.spec.ts:23:1 › Clear (118ms)
+  ✓  225 bench/gen/e2e/c07/Button.spec.ts:28:1 › Large (144ms)
+  ✓  226 bench/gen/e2e/c07/Button.spec.ts:33:1 › WithIcon (156ms)
+  ✓  228 bench/gen/e2e/c07/Button.spec.ts:38:1 › RoundIconOnly (149ms)
+  ✓  227 bench/gen/e2e/c07/Accordion.spec.ts:14:1 › OpenMultiple (195ms)
+  ✓  229 bench/gen/e2e/c07/Button.spec.ts:43:1 › Anatomy (135ms)
+  ✓  230 bench/gen/e2e/c07/Accordion.spec.ts:19:1 › WithDisabledItem (146ms)
+  ✓  232 bench/gen/e2e/c07/Accordion.spec.ts:24:1 › Anatomy (150ms)
+  ✓  231 bench/gen/e2e/c07/Input.spec.ts:3:1 › Default (242ms)
+  ✘  234 bench/gen/e2e/c07/Input.spec.ts:10:1 › WithError (5.1s)
+  ✘  233 bench/gen/e2e/c07/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  235 bench/gen/e2e/c07/Input.spec.ts:17:1 › Disabled (176ms)
+  ✓  237 bench/gen/e2e/c07/Input.spec.ts:22:1 › Anatomy (138ms)
+  ✓  236 bench/gen/e2e/c07/QuantityStepper.spec.ts:11:1 › AtMinimum (166ms)
+  ✓  238 bench/gen/e2e/c07/Review.spec.ts:3:1 › VeryGood (147ms)
+  ✓  239 bench/gen/e2e/c07/QuantityStepper.spec.ts:17:1 › AtMaximum (141ms)
+  ✓  240 bench/gen/e2e/c07/Review.spec.ts:8:1 › Excellent (126ms)
+  ✓  241 bench/gen/e2e/c07/QuantityStepper.spec.ts:23:1 › CustomRange (135ms)
+  ✓  242 bench/gen/e2e/c07/Review.spec.ts:13:1 › Adequate (126ms)
+  ✓  243 bench/gen/e2e/c07/QuantityStepper.spec.ts:28:1 › Anatomy (131ms)
+  ✓  244 bench/gen/e2e/c07/Review.spec.ts:18:1 › VeryPoor (160ms)
+  ✓  245 bench/gen/e2e/c07/TopBanner.spec.ts:3:1 › Default (158ms)
+  ✓  246 bench/gen/e2e/c07/Review.spec.ts:23:1 › NoReviews (155ms)
+  ✓  247 bench/gen/e2e/c07/TopBanner.spec.ts:8:1 › WithPhoto (130ms)
+  ✓  248 bench/gen/e2e/c07/Review.spec.ts:28:1 › CustomColor (139ms)
+  ✓  249 bench/gen/e2e/c07/TopBanner.spec.ts:15:1 › DeeperLevel (143ms)
+  ✓  250 bench/gen/e2e/c07/Review.spec.ts:33:1 › Anatomy (132ms)
+  ✓  251 bench/gen/e2e/c07/TopBanner.spec.ts:20:1 › WithoutTitle (121ms)
+  ✓  253 bench/gen/e2e/c07/TopBanner.spec.ts:25:1 › Anatomy (123ms)
+  ✓  254 bench/gen/e2e/c08/Badge.spec.ts:3:1 › Neutral (108ms)
+  ✓  255 bench/gen/e2e/c08/Badge.spec.ts:8:1 › Positive (124ms)
+  ✓  256 bench/gen/e2e/c08/Badge.spec.ts:13:1 › Anatomy (109ms)
+  ✓  257 bench/gen/e2e/c08/Button.spec.ts:3:1 › Primary (147ms)
+  ✓  258 bench/gen/e2e/c08/Button.spec.ts:9:1 › Disabled (112ms)
+  ✓  259 bench/gen/e2e/c08/Button.spec.ts:15:1 › TestThemeFillApplied (109ms)
+  ✓  260 bench/gen/e2e/c08/Button.spec.ts:23:1 › Clear (96ms)
+  ✓  261 bench/gen/e2e/c08/Button.spec.ts:28:1 › Large (116ms)
+  ✓  262 bench/gen/e2e/c08/Button.spec.ts:33:1 › WithIcon (111ms)
+  ✓  263 bench/gen/e2e/c08/Button.spec.ts:38:1 › RoundIconOnly (119ms)
+  ✓  264 bench/gen/e2e/c08/Button.spec.ts:43:1 › Anatomy (126ms)
+  ✓  265 bench/gen/e2e/c08/Input.spec.ts:3:1 › Default (220ms)
+  ✘  252 bench/gen/e2e/c08/Accordion.spec.ts:3:1 › Default (5.2s)
+  ✓  267 bench/gen/e2e/c08/Accordion.spec.ts:14:1 › OpenMultiple (165ms)
+  ✓  268 bench/gen/e2e/c08/Accordion.spec.ts:19:1 › WithDisabledItem (134ms)
+  ✓  269 bench/gen/e2e/c08/Accordion.spec.ts:24:1 › Anatomy (146ms)
+  ✘  266 bench/gen/e2e/c08/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  271 bench/gen/e2e/c08/Input.spec.ts:17:1 › Disabled (161ms)
+  ✓  272 bench/gen/e2e/c08/Input.spec.ts:22:1 › Anatomy (118ms)
+  ✓  273 bench/gen/e2e/c08/Review.spec.ts:3:1 › VeryGood (113ms)
+  ✓  274 bench/gen/e2e/c08/Review.spec.ts:8:1 › Excellent (104ms)
+  ✓  275 bench/gen/e2e/c08/Review.spec.ts:13:1 › Adequate (121ms)
+  ✓  276 bench/gen/e2e/c08/Review.spec.ts:18:1 › VeryPoor (103ms)
+  ✓  277 bench/gen/e2e/c08/Review.spec.ts:23:1 › NoReviews (108ms)
+  ✓  278 bench/gen/e2e/c08/Review.spec.ts:28:1 › CustomColor (104ms)
+  ✓  279 bench/gen/e2e/c08/Review.spec.ts:33:1 › Anatomy (135ms)
+  ✘  270 bench/gen/e2e/c08/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  281 bench/gen/e2e/c08/QuantityStepper.spec.ts:11:1 › AtMinimum (168ms)
+  ✓  282 bench/gen/e2e/c08/QuantityStepper.spec.ts:17:1 › AtMaximum (139ms)
+  ✓  283 bench/gen/e2e/c08/QuantityStepper.spec.ts:23:1 › CustomRange (126ms)
+  ✓  284 bench/gen/e2e/c08/QuantityStepper.spec.ts:28:1 › Anatomy (120ms)
+  ✘  280 bench/gen/e2e/c08/TopBanner.spec.ts:3:1 › Default (5.1s)
+  ✓  286 bench/gen/e2e/c08/TopBanner.spec.ts:8:1 › WithPhoto (163ms)
+  ✓  287 bench/gen/e2e/c08/TopBanner.spec.ts:15:1 › DeeperLevel (120ms)
+  ✓  288 bench/gen/e2e/c08/TopBanner.spec.ts:20:1 › WithoutTitle (120ms)
+  ✓  289 bench/gen/e2e/c08/TopBanner.spec.ts:25:1 › Anatomy (121ms)
+  ✓  290 bench/gen/e2e/c09/Badge.spec.ts:3:1 › Neutral (109ms)
+  ✓  291 bench/gen/e2e/c09/Badge.spec.ts:8:1 › Positive (111ms)
+  ✓  292 bench/gen/e2e/c09/Badge.spec.ts:13:1 › Anatomy (127ms)
+  ✓  293 bench/gen/e2e/c09/Button.spec.ts:3:1 › Primary (172ms)
+  ✓  294 bench/gen/e2e/c09/Button.spec.ts:9:1 › Disabled (134ms)
+  ✓  295 bench/gen/e2e/c09/Button.spec.ts:15:1 › TestThemeFillApplied (124ms)
+  ✓  296 bench/gen/e2e/c09/Button.spec.ts:23:1 › Clear (120ms)
+  ✓  297 bench/gen/e2e/c09/Button.spec.ts:28:1 › Large (122ms)
+  ✓  298 bench/gen/e2e/c09/Button.spec.ts:33:1 › WithIcon (115ms)
+  ✓  299 bench/gen/e2e/c09/Button.spec.ts:38:1 › RoundIconOnly (121ms)
+  ✓  300 bench/gen/e2e/c09/Button.spec.ts:43:1 › Anatomy (124ms)
+  ✓  301 bench/gen/e2e/c09/Input.spec.ts:3:1 › Default (182ms)
+  ✘  285 bench/gen/e2e/c09/Accordion.spec.ts:3:1 › Default (5.1s)
+  ✓  303 bench/gen/e2e/c09/Accordion.spec.ts:14:1 › OpenMultiple (152ms)
+  ✓  304 bench/gen/e2e/c09/Accordion.spec.ts:19:1 › WithDisabledItem (109ms)
+  ✓  305 bench/gen/e2e/c09/Accordion.spec.ts:24:1 › Anatomy (112ms)
+  ✘  302 bench/gen/e2e/c09/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  307 bench/gen/e2e/c09/Input.spec.ts:17:1 › Disabled (150ms)
+  ✓  308 bench/gen/e2e/c09/Input.spec.ts:22:1 › Anatomy (115ms)
+  ✓  309 bench/gen/e2e/c09/Review.spec.ts:3:1 › VeryGood (132ms)
+  ✓  310 bench/gen/e2e/c09/Review.spec.ts:8:1 › Excellent (110ms)
+  ✓  311 bench/gen/e2e/c09/Review.spec.ts:13:1 › Adequate (97ms)
+  ✓  312 bench/gen/e2e/c09/Review.spec.ts:18:1 › VeryPoor (125ms)
+  ✓  313 bench/gen/e2e/c09/Review.spec.ts:23:1 › NoReviews (120ms)
+  ✓  314 bench/gen/e2e/c09/Review.spec.ts:28:1 › CustomColor (121ms)
+  ✓  315 bench/gen/e2e/c09/Review.spec.ts:33:1 › Anatomy (103ms)
+  ✓  316 bench/gen/e2e/c09/TopBanner.spec.ts:3:1 › Default (106ms)
+  ✓  317 bench/gen/e2e/c09/TopBanner.spec.ts:8:1 › WithPhoto (97ms)
+  ✓  318 bench/gen/e2e/c09/TopBanner.spec.ts:15:1 › DeeperLevel (103ms)
+  ✓  319 bench/gen/e2e/c09/TopBanner.spec.ts:20:1 › WithoutTitle (96ms)
+  ✘  306 bench/gen/e2e/c09/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  320 bench/gen/e2e/c09/TopBanner.spec.ts:25:1 › Anatomy (128ms)
+  ✓  322 bench/gen/e2e/c09/QuantityStepper.spec.ts:11:1 › AtMinimum (153ms)
+  ✓  323 bench/gen/e2e/c09/QuantityStepper.spec.ts:17:1 › AtMaximum (129ms)
+  ✓  324 bench/gen/e2e/c09/QuantityStepper.spec.ts:23:1 › CustomRange (123ms)
+  ✓  325 bench/gen/e2e/c09/QuantityStepper.spec.ts:28:1 › Anatomy (105ms)
+  ✓  326 bench/gen/e2e/c10/Badge.spec.ts:3:1 › Neutral (108ms)
+  ✓  327 bench/gen/e2e/c10/Badge.spec.ts:8:1 › Positive (111ms)
+  ✓  328 bench/gen/e2e/c10/Badge.spec.ts:13:1 › Anatomy (98ms)
+  ✓  329 bench/gen/e2e/c10/Button.spec.ts:3:1 › Primary (140ms)
+  ✓  330 bench/gen/e2e/c10/Button.spec.ts:9:1 › Disabled (110ms)
+  ✓  331 bench/gen/e2e/c10/Button.spec.ts:15:1 › TestThemeFillApplied (104ms)
+  ✓  332 bench/gen/e2e/c10/Button.spec.ts:23:1 › Clear (101ms)
+  ✓  333 bench/gen/e2e/c10/Button.spec.ts:28:1 › Large (98ms)
+  ✓  334 bench/gen/e2e/c10/Button.spec.ts:33:1 › WithIcon (126ms)
+  ✓  335 bench/gen/e2e/c10/Button.spec.ts:38:1 › RoundIconOnly (116ms)
+  ✓  336 bench/gen/e2e/c10/Button.spec.ts:43:1 › Anatomy (116ms)
+  ✓  337 bench/gen/e2e/c10/Input.spec.ts:3:1 › Default (165ms)
+  ✘  321 bench/gen/e2e/c10/Accordion.spec.ts:3:1 › Default (5.1s)
+  ✓  339 bench/gen/e2e/c10/Accordion.spec.ts:14:1 › OpenMultiple (168ms)
+  ✓  340 bench/gen/e2e/c10/Accordion.spec.ts:19:1 › WithDisabledItem (133ms)
+  ✓  341 bench/gen/e2e/c10/Accordion.spec.ts:24:1 › Anatomy (125ms)
+  ✘  338 bench/gen/e2e/c10/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  343 bench/gen/e2e/c10/Input.spec.ts:17:1 › Disabled (128ms)
+  ✓  344 bench/gen/e2e/c10/Input.spec.ts:22:1 › Anatomy (101ms)
+  ✓  345 bench/gen/e2e/c10/Review.spec.ts:3:1 › VeryGood (97ms)
+  ✓  346 bench/gen/e2e/c10/Review.spec.ts:8:1 › Excellent (96ms)
+  ✓  347 bench/gen/e2e/c10/Review.spec.ts:13:1 › Adequate (95ms)
+  ✓  348 bench/gen/e2e/c10/Review.spec.ts:18:1 › VeryPoor (94ms)
+  ✓  349 bench/gen/e2e/c10/Review.spec.ts:23:1 › NoReviews (98ms)
+  ✓  350 bench/gen/e2e/c10/Review.spec.ts:28:1 › CustomColor (94ms)
+  ✓  351 bench/gen/e2e/c10/Review.spec.ts:33:1 › Anatomy (99ms)
+  ✘  342 bench/gen/e2e/c10/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  353 bench/gen/e2e/c10/QuantityStepper.spec.ts:11:1 › AtMinimum (161ms)
+  ✓  354 bench/gen/e2e/c10/QuantityStepper.spec.ts:17:1 › AtMaximum (124ms)
+  ✓  355 bench/gen/e2e/c10/QuantityStepper.spec.ts:23:1 › CustomRange (132ms)
+  ✓  356 bench/gen/e2e/c10/QuantityStepper.spec.ts:28:1 › Anatomy (120ms)
+  ✘  352 bench/gen/e2e/c10/TopBanner.spec.ts:3:1 › Default (5.1s)
+  ✓  358 bench/gen/e2e/c10/TopBanner.spec.ts:8:1 › WithPhoto (155ms)
+  ✓  359 bench/gen/e2e/c10/TopBanner.spec.ts:15:1 › DeeperLevel (124ms)
+  ✓  360 bench/gen/e2e/c10/TopBanner.spec.ts:20:1 › WithoutTitle (121ms)
+  ✓  361 bench/gen/e2e/c10/TopBanner.spec.ts:25:1 › Anatomy (116ms)
+  ✓  362 bench/gen/e2e/c11/Badge.spec.ts:3:1 › Neutral (111ms)
+  ✓  363 bench/gen/e2e/c11/Badge.spec.ts:8:1 › Positive (128ms)
+  ✓  364 bench/gen/e2e/c11/Badge.spec.ts:13:1 › Anatomy (120ms)
+  ✓  365 bench/gen/e2e/c11/Button.spec.ts:3:1 › Primary (173ms)
+  ✓  366 bench/gen/e2e/c11/Button.spec.ts:9:1 › Disabled (132ms)
+  ✓  367 bench/gen/e2e/c11/Button.spec.ts:15:1 › TestThemeFillApplied (115ms)
+  ✓  368 bench/gen/e2e/c11/Button.spec.ts:23:1 › Clear (104ms)
+  ✓  369 bench/gen/e2e/c11/Button.spec.ts:28:1 › Large (115ms)
+  ✓  370 bench/gen/e2e/c11/Button.spec.ts:33:1 › WithIcon (108ms)
+  ✓  371 bench/gen/e2e/c11/Button.spec.ts:38:1 › RoundIconOnly (130ms)
+  ✓  372 bench/gen/e2e/c11/Button.spec.ts:43:1 › Anatomy (107ms)
+  ✓  373 bench/gen/e2e/c11/Input.spec.ts:3:1 › Default (167ms)
+  ✘  357 bench/gen/e2e/c11/Accordion.spec.ts:3:1 › Default (5.1s)
+  ✓  375 bench/gen/e2e/c11/Accordion.spec.ts:14:1 › OpenMultiple (161ms)
+  ✓  376 bench/gen/e2e/c11/Accordion.spec.ts:19:1 › WithDisabledItem (130ms)
+  ✓  377 bench/gen/e2e/c11/Accordion.spec.ts:24:1 › Anatomy (138ms)
+  ✘  374 bench/gen/e2e/c11/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  379 bench/gen/e2e/c11/Input.spec.ts:17:1 › Disabled (152ms)
+  ✓  380 bench/gen/e2e/c11/Input.spec.ts:22:1 › Anatomy (130ms)
+  ✓  381 bench/gen/e2e/c11/Review.spec.ts:3:1 › VeryGood (124ms)
+  ✓  382 bench/gen/e2e/c11/Review.spec.ts:8:1 › Excellent (126ms)
+  ✓  383 bench/gen/e2e/c11/Review.spec.ts:13:1 › Adequate (134ms)
+  ✓  384 bench/gen/e2e/c11/Review.spec.ts:18:1 › VeryPoor (124ms)
+  ✓  385 bench/gen/e2e/c11/Review.spec.ts:23:1 › NoReviews (118ms)
+  ✓  386 bench/gen/e2e/c11/Review.spec.ts:28:1 › CustomColor (137ms)
+  ✘  378 bench/gen/e2e/c11/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  387 bench/gen/e2e/c11/Review.spec.ts:33:1 › Anatomy (131ms)
+  ✓  389 bench/gen/e2e/c11/QuantityStepper.spec.ts:11:1 › AtMinimum (162ms)
+  ✓  390 bench/gen/e2e/c11/QuantityStepper.spec.ts:17:1 › AtMaximum (136ms)
+  ✓  391 bench/gen/e2e/c11/QuantityStepper.spec.ts:23:1 › CustomRange (145ms)
+  ✓  392 bench/gen/e2e/c11/QuantityStepper.spec.ts:28:1 › Anatomy (126ms)
+  ✘  388 bench/gen/e2e/c11/TopBanner.spec.ts:3:1 › Default (5.1s)
+  ✓  394 bench/gen/e2e/c11/TopBanner.spec.ts:8:1 › WithPhoto (171ms)
+  ✓  395 bench/gen/e2e/c11/TopBanner.spec.ts:15:1 › DeeperLevel (121ms)
+  ✓  396 bench/gen/e2e/c11/TopBanner.spec.ts:20:1 › WithoutTitle (123ms)
+  ✓  397 bench/gen/e2e/c11/TopBanner.spec.ts:25:1 › Anatomy (128ms)
+  ✘  393 bench/gen/e2e/c12/Accordion.spec.ts:3:1 › Default (5.1s)
+  ✓  398 bench/gen/e2e/c12/Badge.spec.ts:3:1 › Neutral (147ms)
+  ✓  399 bench/gen/e2e/c12/Badge.spec.ts:8:1 › Positive (148ms)
+  ✓  400 bench/gen/e2e/c12/Badge.spec.ts:13:1 › Anatomy (154ms)
+  ✓  402 bench/gen/e2e/c12/Button.spec.ts:3:1 › Primary (206ms)
+  ✓  401 bench/gen/e2e/c12/Accordion.spec.ts:14:1 › OpenMultiple (173ms)
+  ✓  403 bench/gen/e2e/c12/Button.spec.ts:9:1 › Disabled (153ms)
+  ✓  404 bench/gen/e2e/c12/Accordion.spec.ts:19:1 › WithDisabledItem (155ms)
+  ✓  405 bench/gen/e2e/c12/Button.spec.ts:15:1 › TestThemeFillApplied (141ms)
+  ✓  406 bench/gen/e2e/c12/Accordion.spec.ts:24:1 › Anatomy (141ms)
+  ✓  407 bench/gen/e2e/c12/Button.spec.ts:23:1 › Clear (140ms)
+  ✓  409 bench/gen/e2e/c12/Button.spec.ts:28:1 › Large (158ms)
+  ✓  408 bench/gen/e2e/c12/Input.spec.ts:3:1 › Default (242ms)
+  ✓  410 bench/gen/e2e/c12/Button.spec.ts:33:1 › WithIcon (121ms)
+  ✓  412 bench/gen/e2e/c12/Button.spec.ts:38:1 › RoundIconOnly (113ms)
+  ✓  413 bench/gen/e2e/c12/Button.spec.ts:43:1 › Anatomy (121ms)
+  ✘  411 bench/gen/e2e/c12/Input.spec.ts:10:1 › WithError (5.1s)
+  ✘  414 bench/gen/e2e/c12/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  415 bench/gen/e2e/c12/Input.spec.ts:17:1 › Disabled (176ms)
+  ✓  416 bench/gen/e2e/c12/Input.spec.ts:22:1 › Anatomy (142ms)
+  ✓  417 bench/gen/e2e/c12/Review.spec.ts:3:1 › VeryGood (160ms)
+  ✓  419 bench/gen/e2e/c12/Review.spec.ts:8:1 › Excellent (135ms)
+  ✓  418 bench/gen/e2e/c12/QuantityStepper.spec.ts:11:1 › AtMinimum (191ms)
+  ✓  420 bench/gen/e2e/c12/Review.spec.ts:13:1 › Adequate (157ms)
+  ✓  421 bench/gen/e2e/c12/QuantityStepper.spec.ts:17:1 › AtMaximum (152ms)
+  ✓  422 bench/gen/e2e/c12/Review.spec.ts:18:1 › VeryPoor (126ms)
+  ✓  423 bench/gen/e2e/c12/QuantityStepper.spec.ts:23:1 › CustomRange (128ms)
+  ✓  424 bench/gen/e2e/c12/Review.spec.ts:23:1 › NoReviews (151ms)
+  ✓  425 bench/gen/e2e/c12/QuantityStepper.spec.ts:28:1 › Anatomy (148ms)
+  ✓  426 bench/gen/e2e/c12/Review.spec.ts:28:1 › CustomColor (147ms)
+  ✓  427 bench/gen/e2e/c12/TopBanner.spec.ts:3:1 › Default (140ms)
+  ✓  428 bench/gen/e2e/c12/Review.spec.ts:33:1 › Anatomy (133ms)
+  ✓  429 bench/gen/e2e/c12/TopBanner.spec.ts:8:1 › WithPhoto (137ms)
+  ✓  431 bench/gen/e2e/c12/TopBanner.spec.ts:15:1 › DeeperLevel (138ms)
+  ✓  432 bench/gen/e2e/c12/TopBanner.spec.ts:20:1 › WithoutTitle (112ms)
+  ✓  433 bench/gen/e2e/c12/TopBanner.spec.ts:25:1 › Anatomy (110ms)
+  ✓  434 bench/gen/e2e/c13/Badge.spec.ts:3:1 › Neutral (100ms)
+  ✓  435 bench/gen/e2e/c13/Badge.spec.ts:8:1 › Positive (114ms)
+  ✓  436 bench/gen/e2e/c13/Badge.spec.ts:13:1 › Anatomy (104ms)
+  ✓  437 bench/gen/e2e/c13/Button.spec.ts:3:1 › Primary (147ms)
+  ✓  438 bench/gen/e2e/c13/Button.spec.ts:9:1 › Disabled (107ms)
+  ✓  439 bench/gen/e2e/c13/Button.spec.ts:15:1 › TestThemeFillApplied (104ms)
+  ✓  440 bench/gen/e2e/c13/Button.spec.ts:23:1 › Clear (105ms)
+  ✓  441 bench/gen/e2e/c13/Button.spec.ts:28:1 › Large (103ms)
+  ✓  442 bench/gen/e2e/c13/Button.spec.ts:33:1 › WithIcon (123ms)
+  ✓  443 bench/gen/e2e/c13/Button.spec.ts:38:1 › RoundIconOnly (108ms)
+  ✓  444 bench/gen/e2e/c13/Button.spec.ts:43:1 › Anatomy (108ms)
+  ✓  445 bench/gen/e2e/c13/Input.spec.ts:3:1 › Default (151ms)
+  ✘  430 bench/gen/e2e/c13/Accordion.spec.ts:3:1 › Default (5.2s)
+  ✓  447 bench/gen/e2e/c13/Accordion.spec.ts:14:1 › OpenMultiple (170ms)
+  ✓  448 bench/gen/e2e/c13/Accordion.spec.ts:19:1 › WithDisabledItem (124ms)
+  ✓  449 bench/gen/e2e/c13/Accordion.spec.ts:24:1 › Anatomy (113ms)
+  ✘  446 bench/gen/e2e/c13/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  451 bench/gen/e2e/c13/Input.spec.ts:17:1 › Disabled (147ms)
+  ✓  452 bench/gen/e2e/c13/Input.spec.ts:22:1 › Anatomy (114ms)
+  ✓  453 bench/gen/e2e/c13/Review.spec.ts:3:1 › VeryGood (108ms)
+  ✓  454 bench/gen/e2e/c13/Review.spec.ts:8:1 › Excellent (106ms)
+  ✓  455 bench/gen/e2e/c13/Review.spec.ts:13:1 › Adequate (107ms)
+  ✓  456 bench/gen/e2e/c13/Review.spec.ts:18:1 › VeryPoor (116ms)
+  ✓  457 bench/gen/e2e/c13/Review.spec.ts:23:1 › NoReviews (114ms)
+  ✓  458 bench/gen/e2e/c13/Review.spec.ts:28:1 › CustomColor (115ms)
+  ✓  459 bench/gen/e2e/c13/Review.spec.ts:33:1 › Anatomy (109ms)
+  ✘  450 bench/gen/e2e/c13/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  461 bench/gen/e2e/c13/QuantityStepper.spec.ts:11:1 › AtMinimum (160ms)
+  ✓  462 bench/gen/e2e/c13/QuantityStepper.spec.ts:17:1 › AtMaximum (121ms)
+  ✓  463 bench/gen/e2e/c13/QuantityStepper.spec.ts:23:1 › CustomRange (120ms)
+  ✓  464 bench/gen/e2e/c13/QuantityStepper.spec.ts:28:1 › Anatomy (117ms)
+  ✘  460 bench/gen/e2e/c13/TopBanner.spec.ts:3:1 › Default (5.1s)
+  ✓  466 bench/gen/e2e/c13/TopBanner.spec.ts:8:1 › WithPhoto (160ms)
+  ✓  467 bench/gen/e2e/c13/TopBanner.spec.ts:15:1 › DeeperLevel (125ms)
+  ✓  468 bench/gen/e2e/c13/TopBanner.spec.ts:20:1 › WithoutTitle (129ms)
+  ✓  469 bench/gen/e2e/c13/TopBanner.spec.ts:25:1 › Anatomy (128ms)
+  ✓  470 bench/gen/e2e/c14/Badge.spec.ts:3:1 › Neutral (110ms)
+  ✓  471 bench/gen/e2e/c14/Badge.spec.ts:8:1 › Positive (127ms)
+  ✓  472 bench/gen/e2e/c14/Badge.spec.ts:13:1 › Anatomy (121ms)
+  ✓  473 bench/gen/e2e/c14/Button.spec.ts:3:1 › Primary (169ms)
+  ✓  474 bench/gen/e2e/c14/Button.spec.ts:9:1 › Disabled (111ms)
+  ✓  475 bench/gen/e2e/c14/Button.spec.ts:15:1 › TestThemeFillApplied (104ms)
+  ✓  476 bench/gen/e2e/c14/Button.spec.ts:23:1 › Clear (113ms)
+  ✓  477 bench/gen/e2e/c14/Button.spec.ts:28:1 › Large (125ms)
+  ✓  478 bench/gen/e2e/c14/Button.spec.ts:33:1 › WithIcon (125ms)
+  ✓  479 bench/gen/e2e/c14/Button.spec.ts:38:1 › RoundIconOnly (129ms)
+  ✓  480 bench/gen/e2e/c14/Button.spec.ts:43:1 › Anatomy (122ms)
+  ✓  481 bench/gen/e2e/c14/Input.spec.ts:3:1 › Default (174ms)
+  ✘  465 bench/gen/e2e/c14/Accordion.spec.ts:3:1 › Default (5.1s)
+  ✓  483 bench/gen/e2e/c14/Accordion.spec.ts:14:1 › OpenMultiple (155ms)
+  ✓  484 bench/gen/e2e/c14/Accordion.spec.ts:19:1 › WithDisabledItem (126ms)
+  ✓  485 bench/gen/e2e/c14/Accordion.spec.ts:24:1 › Anatomy (145ms)
+  ✘  482 bench/gen/e2e/c14/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  487 bench/gen/e2e/c14/Input.spec.ts:17:1 › Disabled (169ms)
+  ✓  488 bench/gen/e2e/c14/Input.spec.ts:22:1 › Anatomy (131ms)
+  ✓  489 bench/gen/e2e/c14/Review.spec.ts:3:1 › VeryGood (121ms)
+  ✓  490 bench/gen/e2e/c14/Review.spec.ts:8:1 › Excellent (111ms)
+  ✓  491 bench/gen/e2e/c14/Review.spec.ts:13:1 › Adequate (102ms)
+  ✓  492 bench/gen/e2e/c14/Review.spec.ts:18:1 › VeryPoor (100ms)
+  ✓  493 bench/gen/e2e/c14/Review.spec.ts:23:1 › NoReviews (102ms)
+  ✓  494 bench/gen/e2e/c14/Review.spec.ts:28:1 › CustomColor (110ms)
+  ✓  495 bench/gen/e2e/c14/Review.spec.ts:33:1 › Anatomy (105ms)
+  ✓  496 bench/gen/e2e/c14/TopBanner.spec.ts:3:1 › Default (110ms)
+  ✓  497 bench/gen/e2e/c14/TopBanner.spec.ts:8:1 › WithPhoto (114ms)
+  ✓  498 bench/gen/e2e/c14/TopBanner.spec.ts:15:1 › DeeperLevel (114ms)
+  ✓  499 bench/gen/e2e/c14/TopBanner.spec.ts:20:1 › WithoutTitle (116ms)
+  ✘  486 bench/gen/e2e/c14/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  500 bench/gen/e2e/c14/TopBanner.spec.ts:25:1 › Anatomy (149ms)
+  ✓  502 bench/gen/e2e/c14/QuantityStepper.spec.ts:11:1 › AtMinimum (155ms)
+  ✓  503 bench/gen/e2e/c14/QuantityStepper.spec.ts:17:1 › AtMaximum (140ms)
+  ✓  504 bench/gen/e2e/c14/QuantityStepper.spec.ts:23:1 › CustomRange (117ms)
+  ✓  505 bench/gen/e2e/c14/QuantityStepper.spec.ts:28:1 › Anatomy (128ms)
+  ✓  506 bench/gen/e2e/c15/Badge.spec.ts:3:1 › Neutral (131ms)
+  ✓  507 bench/gen/e2e/c15/Badge.spec.ts:8:1 › Positive (124ms)
+  ✓  508 bench/gen/e2e/c15/Badge.spec.ts:13:1 › Anatomy (123ms)
+  ✓  509 bench/gen/e2e/c15/Button.spec.ts:3:1 › Primary (149ms)
+  ✓  510 bench/gen/e2e/c15/Button.spec.ts:9:1 › Disabled (117ms)
+  ✓  511 bench/gen/e2e/c15/Button.spec.ts:15:1 › TestThemeFillApplied (111ms)
+  ✓  512 bench/gen/e2e/c15/Button.spec.ts:23:1 › Clear (122ms)
+  ✓  513 bench/gen/e2e/c15/Button.spec.ts:28:1 › Large (114ms)
+  ✓  514 bench/gen/e2e/c15/Button.spec.ts:33:1 › WithIcon (120ms)
+  ✓  515 bench/gen/e2e/c15/Button.spec.ts:38:1 › RoundIconOnly (107ms)
+  ✓  516 bench/gen/e2e/c15/Button.spec.ts:43:1 › Anatomy (116ms)
+  ✓  517 bench/gen/e2e/c15/Input.spec.ts:3:1 › Default (198ms)
+  ✘  501 bench/gen/e2e/c15/Accordion.spec.ts:3:1 › Default (5.2s)
+  ✓  519 bench/gen/e2e/c15/Accordion.spec.ts:14:1 › OpenMultiple (149ms)
+  ✓  520 bench/gen/e2e/c15/Accordion.spec.ts:19:1 › WithDisabledItem (123ms)
+  ✓  521 bench/gen/e2e/c15/Accordion.spec.ts:24:1 › Anatomy (138ms)
+  ✘  518 bench/gen/e2e/c15/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  523 bench/gen/e2e/c15/Input.spec.ts:17:1 › Disabled (153ms)
+  ✓  524 bench/gen/e2e/c15/Input.spec.ts:22:1 › Anatomy (126ms)
+  ✓  525 bench/gen/e2e/c15/Review.spec.ts:3:1 › VeryGood (111ms)
+  ✓  526 bench/gen/e2e/c15/Review.spec.ts:8:1 › Excellent (127ms)
+  ✓  527 bench/gen/e2e/c15/Review.spec.ts:13:1 › Adequate (115ms)
+  ✓  528 bench/gen/e2e/c15/Review.spec.ts:18:1 › VeryPoor (112ms)
+  ✓  529 bench/gen/e2e/c15/Review.spec.ts:23:1 › NoReviews (104ms)
+  ✓  530 bench/gen/e2e/c15/Review.spec.ts:28:1 › CustomColor (130ms)
+  ✓  531 bench/gen/e2e/c15/Review.spec.ts:33:1 › Anatomy (125ms)
+  ✘  522 bench/gen/e2e/c15/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  533 bench/gen/e2e/c15/QuantityStepper.spec.ts:11:1 › AtMinimum (158ms)
+  ✓  534 bench/gen/e2e/c15/QuantityStepper.spec.ts:17:1 › AtMaximum (113ms)
+  ✓  535 bench/gen/e2e/c15/QuantityStepper.spec.ts:23:1 › CustomRange (105ms)
+  ✓  536 bench/gen/e2e/c15/QuantityStepper.spec.ts:28:1 › Anatomy (101ms)
+  ✘  532 bench/gen/e2e/c15/TopBanner.spec.ts:3:1 › Default (5.1s)
+  ✓  538 bench/gen/e2e/c15/TopBanner.spec.ts:8:1 › WithPhoto (167ms)
+  ✓  539 bench/gen/e2e/c15/TopBanner.spec.ts:15:1 › DeeperLevel (126ms)
+  ✓  540 bench/gen/e2e/c15/TopBanner.spec.ts:20:1 › WithoutTitle (107ms)
+  ✓  541 bench/gen/e2e/c15/TopBanner.spec.ts:25:1 › Anatomy (112ms)
+  ✓  542 bench/gen/e2e/c16/Badge.spec.ts:3:1 › Neutral (117ms)
+  ✓  543 bench/gen/e2e/c16/Badge.spec.ts:8:1 › Positive (111ms)
+  ✓  544 bench/gen/e2e/c16/Badge.spec.ts:13:1 › Anatomy (114ms)
+  ✓  545 bench/gen/e2e/c16/Button.spec.ts:3:1 › Primary (169ms)
+  ✓  546 bench/gen/e2e/c16/Button.spec.ts:9:1 › Disabled (131ms)
+  ✓  547 bench/gen/e2e/c16/Button.spec.ts:15:1 › TestThemeFillApplied (118ms)
+  ✓  548 bench/gen/e2e/c16/Button.spec.ts:23:1 › Clear (108ms)
+  ✓  549 bench/gen/e2e/c16/Button.spec.ts:28:1 › Large (114ms)
+  ✓  550 bench/gen/e2e/c16/Button.spec.ts:33:1 › WithIcon (114ms)
+  ✓  551 bench/gen/e2e/c16/Button.spec.ts:38:1 › RoundIconOnly (95ms)
+  ✓  552 bench/gen/e2e/c16/Button.spec.ts:43:1 › Anatomy (119ms)
+  ✓  553 bench/gen/e2e/c16/Input.spec.ts:3:1 › Default (166ms)
+  ✘  537 bench/gen/e2e/c16/Accordion.spec.ts:3:1 › Default (5.1s)
+  ✓  555 bench/gen/e2e/c16/Accordion.spec.ts:14:1 › OpenMultiple (171ms)
+  ✓  556 bench/gen/e2e/c16/Accordion.spec.ts:19:1 › WithDisabledItem (135ms)
+  ✓  557 bench/gen/e2e/c16/Accordion.spec.ts:24:1 › Anatomy (126ms)
+  ✘  554 bench/gen/e2e/c16/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  559 bench/gen/e2e/c16/Input.spec.ts:17:1 › Disabled (154ms)
+  ✓  560 bench/gen/e2e/c16/Input.spec.ts:22:1 › Anatomy (122ms)
+  ✓  561 bench/gen/e2e/c16/Review.spec.ts:3:1 › VeryGood (121ms)
+  ✓  562 bench/gen/e2e/c16/Review.spec.ts:8:1 › Excellent (102ms)
+  ✓  563 bench/gen/e2e/c16/Review.spec.ts:13:1 › Adequate (102ms)
+  ✓  564 bench/gen/e2e/c16/Review.spec.ts:18:1 › VeryPoor (106ms)
+  ✘  558 bench/gen/e2e/c16/QuantityStepper.spec.ts:3:1 › Default (5.2s)
+  ✓  565 bench/gen/e2e/c16/Review.spec.ts:23:1 › NoReviews (117ms)
+  ✓  566 bench/gen/e2e/c16/Review.spec.ts:28:1 › CustomColor (108ms)
+  ✓  567 bench/gen/e2e/c16/Review.spec.ts:33:1 › Anatomy (105ms)
+  ✓  569 bench/gen/e2e/c16/QuantityStepper.spec.ts:11:1 › AtMinimum (165ms)
+  ✓  570 bench/gen/e2e/c16/QuantityStepper.spec.ts:17:1 › AtMaximum (127ms)
+  ✓  571 bench/gen/e2e/c16/QuantityStepper.spec.ts:23:1 › CustomRange (118ms)
+  ✓  572 bench/gen/e2e/c16/QuantityStepper.spec.ts:28:1 › Anatomy (121ms)
+  ✘  568 bench/gen/e2e/c16/TopBanner.spec.ts:3:1 › Default (5.1s)
+  ✓  573 bench/gen/e2e/c16/TopBanner.spec.ts:8:1 › WithPhoto (166ms)
+  ✓  574 bench/gen/e2e/c16/TopBanner.spec.ts:15:1 › DeeperLevel (118ms)
+  ✓  575 bench/gen/e2e/c16/TopBanner.spec.ts:20:1 › WithoutTitle (114ms)
+  ✓  576 bench/gen/e2e/c16/TopBanner.spec.ts:25:1 › Anatomy (117ms)
+
+
+  1) bench/gen/e2e/c01/Accordion.spec.ts:3:1 › Default ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c01/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c01-Accordion-Default/error-context.md
+
+  2) bench/gen/e2e/c01/Input.spec.ts:10:1 › WithError ──────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c01/Input.spec.ts:12:42
+
+    Error Context: test-results/c01-Input-WithError/error-context.md
+
+  3) bench/gen/e2e/c01/QuantityStepper.spec.ts:3:1 › Default ───────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c01/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c01-QuantityStepper-Default/error-context.md
+
+  4) bench/gen/e2e/c01/TopBanner.spec.ts:3:1 › Default ─────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Burger Place', level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Burger Place', level: 1 })
+
+
+      3 | test('Default', async ({ page }) => {
+      4 |   await page.goto('/TopBanner/Default')
+    > 5 |   await expect(page.getByRole('heading', { level: 1, name: 'Burger Place' })).toBeVisible()
+        |                                                                               ^
+      6 | })
+      7 |
+      8 | test('WithPhoto', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c01/TopBanner.spec.ts:5:79
+
+    Error Context: test-results/c01-TopBanner-Default/error-context.md
+
+  5) bench/gen/e2e/c02/Accordion.spec.ts:3:1 › Default ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c02/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c02-Accordion-Default/error-context.md
+
+  6) bench/gen/e2e/c02/Input.spec.ts:10:1 › WithError ──────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c02/Input.spec.ts:12:42
+
+    Error Context: test-results/c02-Input-WithError/error-context.md
+
+  7) bench/gen/e2e/c02/QuantityStepper.spec.ts:3:1 › Default ───────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c02/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c02-QuantityStepper-Default/error-context.md
+
+  8) bench/gen/e2e/c03/Accordion.spec.ts:3:1 › Default ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c03/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c03-Accordion-Default/error-context.md
+
+  9) bench/gen/e2e/c03/Input.spec.ts:10:1 › WithError ──────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c03/Input.spec.ts:12:42
+
+    Error Context: test-results/c03-Input-WithError/error-context.md
+
+  10) bench/gen/e2e/c03/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c03/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c03-QuantityStepper-Default/error-context.md
+
+  11) bench/gen/e2e/c03/TopBanner.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Burger Place', level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Burger Place', level: 1 })
+
+
+      3 | test('Default', async ({ page }) => {
+      4 |   await page.goto('/TopBanner/Default')
+    > 5 |   await expect(page.getByRole('heading', { level: 1, name: 'Burger Place' })).toBeVisible()
+        |                                                                               ^
+      6 | })
+      7 |
+      8 | test('WithPhoto', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c03/TopBanner.spec.ts:5:79
+
+    Error Context: test-results/c03-TopBanner-Default/error-context.md
+
+  12) bench/gen/e2e/c04/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c04/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c04-Accordion-Default/error-context.md
+
+  13) bench/gen/e2e/c04/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c04/Input.spec.ts:12:42
+
+    Error Context: test-results/c04-Input-WithError/error-context.md
+
+  14) bench/gen/e2e/c04/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c04/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c04-QuantityStepper-Default/error-context.md
+
+  15) bench/gen/e2e/c05/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c05/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c05-Accordion-Default/error-context.md
+
+  16) bench/gen/e2e/c05/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c05/Input.spec.ts:12:42
+
+    Error Context: test-results/c05-Input-WithError/error-context.md
+
+  17) bench/gen/e2e/c05/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c05/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c05-QuantityStepper-Default/error-context.md
+
+  18) bench/gen/e2e/c05/TopBanner.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Burger Place', level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Burger Place', level: 1 })
+
+
+      3 | test('Default', async ({ page }) => {
+      4 |   await page.goto('/TopBanner/Default')
+    > 5 |   await expect(page.getByRole('heading', { level: 1, name: 'Burger Place' })).toBeVisible()
+        |                                                                               ^
+      6 | })
+      7 |
+      8 | test('WithPhoto', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c05/TopBanner.spec.ts:5:79
+
+    Error Context: test-results/c05-TopBanner-Default/error-context.md
+
+  19) bench/gen/e2e/c06/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c06/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c06-Accordion-Default/error-context.md
+
+  20) bench/gen/e2e/c06/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c06/Input.spec.ts:12:42
+
+    Error Context: test-results/c06-Input-WithError/error-context.md
+
+  21) bench/gen/e2e/c06/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c06/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c06-QuantityStepper-Default/error-context.md
+
+  22) bench/gen/e2e/c06/TopBanner.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Burger Place', level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Burger Place', level: 1 })
+
+
+      3 | test('Default', async ({ page }) => {
+      4 |   await page.goto('/TopBanner/Default')
+    > 5 |   await expect(page.getByRole('heading', { level: 1, name: 'Burger Place' })).toBeVisible()
+        |                                                                               ^
+      6 | })
+      7 |
+      8 | test('WithPhoto', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c06/TopBanner.spec.ts:5:79
+
+    Error Context: test-results/c06-TopBanner-Default/error-context.md
+
+  23) bench/gen/e2e/c07/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c07/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c07-Accordion-Default/error-context.md
+
+  24) bench/gen/e2e/c07/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c07/Input.spec.ts:12:42
+
+    Error Context: test-results/c07-Input-WithError/error-context.md
+
+  25) bench/gen/e2e/c07/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c07/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c07-QuantityStepper-Default/error-context.md
+
+  26) bench/gen/e2e/c08/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c08/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c08-Accordion-Default/error-context.md
+
+  27) bench/gen/e2e/c08/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c08/Input.spec.ts:12:42
+
+    Error Context: test-results/c08-Input-WithError/error-context.md
+
+  28) bench/gen/e2e/c08/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c08/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c08-QuantityStepper-Default/error-context.md
+
+  29) bench/gen/e2e/c08/TopBanner.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Burger Place', level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Burger Place', level: 1 })
+
+
+      3 | test('Default', async ({ page }) => {
+      4 |   await page.goto('/TopBanner/Default')
+    > 5 |   await expect(page.getByRole('heading', { level: 1, name: 'Burger Place' })).toBeVisible()
+        |                                                                               ^
+      6 | })
+      7 |
+      8 | test('WithPhoto', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c08/TopBanner.spec.ts:5:79
+
+    Error Context: test-results/c08-TopBanner-Default/error-context.md
+
+  30) bench/gen/e2e/c09/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c09/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c09-Accordion-Default/error-context.md
+
+  31) bench/gen/e2e/c09/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c09/Input.spec.ts:12:42
+
+    Error Context: test-results/c09-Input-WithError/error-context.md
+
+  32) bench/gen/e2e/c09/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c09/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c09-QuantityStepper-Default/error-context.md
+
+  33) bench/gen/e2e/c10/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c10/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c10-Accordion-Default/error-context.md
+
+  34) bench/gen/e2e/c10/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c10/Input.spec.ts:12:42
+
+    Error Context: test-results/c10-Input-WithError/error-context.md
+
+  35) bench/gen/e2e/c10/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c10/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c10-QuantityStepper-Default/error-context.md
+
+  36) bench/gen/e2e/c10/TopBanner.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Burger Place', level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Burger Place', level: 1 })
+
+
+      3 | test('Default', async ({ page }) => {
+      4 |   await page.goto('/TopBanner/Default')
+    > 5 |   await expect(page.getByRole('heading', { level: 1, name: 'Burger Place' })).toBeVisible()
+        |                                                                               ^
+      6 | })
+      7 |
+      8 | test('WithPhoto', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c10/TopBanner.spec.ts:5:79
+
+    Error Context: test-results/c10-TopBanner-Default/error-context.md
+
+  37) bench/gen/e2e/c11/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c11/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c11-Accordion-Default/error-context.md
+
+  38) bench/gen/e2e/c11/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c11/Input.spec.ts:12:42
+
+    Error Context: test-results/c11-Input-WithError/error-context.md
+
+  39) bench/gen/e2e/c11/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c11/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c11-QuantityStepper-Default/error-context.md
+
+  40) bench/gen/e2e/c11/TopBanner.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Burger Place', level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Burger Place', level: 1 })
+
+
+      3 | test('Default', async ({ page }) => {
+      4 |   await page.goto('/TopBanner/Default')
+    > 5 |   await expect(page.getByRole('heading', { level: 1, name: 'Burger Place' })).toBeVisible()
+        |                                                                               ^
+      6 | })
+      7 |
+      8 | test('WithPhoto', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c11/TopBanner.spec.ts:5:79
+
+    Error Context: test-results/c11-TopBanner-Default/error-context.md
+
+  41) bench/gen/e2e/c12/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c12/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c12-Accordion-Default/error-context.md
+
+  42) bench/gen/e2e/c12/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c12/Input.spec.ts:12:42
+
+    Error Context: test-results/c12-Input-WithError/error-context.md
+
+  43) bench/gen/e2e/c12/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c12/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c12-QuantityStepper-Default/error-context.md
+
+  44) bench/gen/e2e/c13/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c13/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c13-Accordion-Default/error-context.md
+
+  45) bench/gen/e2e/c13/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c13/Input.spec.ts:12:42
+
+    Error Context: test-results/c13-Input-WithError/error-context.md
+
+  46) bench/gen/e2e/c13/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c13/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c13-QuantityStepper-Default/error-context.md
+
+  47) bench/gen/e2e/c13/TopBanner.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Burger Place', level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Burger Place', level: 1 })
+
+
+      3 | test('Default', async ({ page }) => {
+      4 |   await page.goto('/TopBanner/Default')
+    > 5 |   await expect(page.getByRole('heading', { level: 1, name: 'Burger Place' })).toBeVisible()
+        |                                                                               ^
+      6 | })
+      7 |
+      8 | test('WithPhoto', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c13/TopBanner.spec.ts:5:79
+
+    Error Context: test-results/c13-TopBanner-Default/error-context.md
+
+  48) bench/gen/e2e/c14/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c14/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c14-Accordion-Default/error-context.md
+
+  49) bench/gen/e2e/c14/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c14/Input.spec.ts:12:42
+
+    Error Context: test-results/c14-Input-WithError/error-context.md
+
+  50) bench/gen/e2e/c14/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c14/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c14-QuantityStepper-Default/error-context.md
+
+  51) bench/gen/e2e/c15/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c15/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c15-Accordion-Default/error-context.md
+
+  52) bench/gen/e2e/c15/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c15/Input.spec.ts:12:42
+
+    Error Context: test-results/c15-Input-WithError/error-context.md
+
+  53) bench/gen/e2e/c15/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c15/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c15-QuantityStepper-Default/error-context.md
+
+  54) bench/gen/e2e/c15/TopBanner.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Burger Place', level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Burger Place', level: 1 })
+
+
+      3 | test('Default', async ({ page }) => {
+      4 |   await page.goto('/TopBanner/Default')
+    > 5 |   await expect(page.getByRole('heading', { level: 1, name: 'Burger Place' })).toBeVisible()
+        |                                                                               ^
+      6 | })
+      7 |
+      8 | test('WithPhoto', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c15/TopBanner.spec.ts:5:79
+
+    Error Context: test-results/c15-TopBanner-Default/error-context.md
+
+  55) bench/gen/e2e/c16/Accordion.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('button', { name: 'How long does delivery take?' })
+    Expected: "true"
+    Received: "false"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" with timeout 5000ms
+      - waiting for getByRole('button', { name: 'How long does delivery take?' })
+        14 × locator resolved to <button tabindex="0" type="button" data-value="" data-hidden="" id="base-ui-_r_2_" data-part="trigger" aria-disabled="false" aria-expanded="false" class="AccordionTrigger" data-orientation="vertical">…</button>
+           - unexpected value "false"
+
+
+       5 |   const trigger = page.getByRole('button', { name: 'How long does delivery take?' })
+       6 |   await expect(trigger).toHaveAttribute('aria-expanded', 'false')
+    >  7 |   await expect(trigger).toHaveAttribute('aria-expanded', 'true')
+         |                         ^
+       8 |   await expect(page.getByTestId('log')).toHaveText('["delivery-time"]')
+       9 |   await expect(
+      10 |     page.getByText('Most orders arrive within 30 minutes of the restaurant accepting them.')
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c16/Accordion.spec.ts:7:25
+
+    Error Context: test-results/c16-Accordion-Default/error-context.md
+
+  56) bench/gen/e2e/c16/Input.spec.ts:10:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c16/Input.spec.ts:12:42
+
+    Error Context: test-results/c16-Input-WithError/error-context.md
+
+  57) bench/gen/e2e/c16/QuantityStepper.spec.ts:3:1 › Default ──────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "4"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 5000ms
+      - waiting for getByTestId('log')
+        14 × locator resolved to <output data-testid="log">3</output>
+           - unexpected value "3"
+
+
+      4 |   await page.goto('/QuantityStepper/Default')
+      5 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('4')
+        |                                         ^
+      7 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      8 |   await expect(page.getByTestId('log')).toHaveText('3 1')
+      9 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c16/QuantityStepper.spec.ts:6:41
+
+    Error Context: test-results/c16-QuantityStepper-Default/error-context.md
+
+  58) bench/gen/e2e/c16/TopBanner.spec.ts:3:1 › Default ────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Burger Place', level: 1 })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Burger Place', level: 1 })
+
+
+      3 | test('Default', async ({ page }) => {
+      4 |   await page.goto('/TopBanner/Default')
+    > 5 |   await expect(page.getByRole('heading', { level: 1, name: 'Burger Place' })).toBeVisible()
+        |                                                                               ^
+      6 | })
+      7 |
+      8 | test('WithPhoto', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c16/TopBanner.spec.ts:5:79
+
+    Error Context: test-results/c16-TopBanner-Default/error-context.md
+
+  58 failed
+    bench/gen/e2e/c01/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c01/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c01/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c01/TopBanner.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c02/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c02/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c02/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c03/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c03/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c03/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c03/TopBanner.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c04/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c04/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c04/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c05/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c05/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c05/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c05/TopBanner.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c06/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c06/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c06/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c06/TopBanner.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c07/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c07/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c07/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c08/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c08/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c08/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c08/TopBanner.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c09/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c09/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c09/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c10/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c10/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c10/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c10/TopBanner.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c11/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c11/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c11/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c11/TopBanner.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c12/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c12/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c12/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c13/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c13/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c13/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c13/TopBanner.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c14/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c14/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c14/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c15/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c15/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c15/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c15/TopBanner.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c16/Accordion.spec.ts:3:1 › Default ──────────────────────────────────────────────
+    bench/gen/e2e/c16/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+    bench/gen/e2e/c16/QuantityStepper.spec.ts:3:1 › Default ────────────────────────────────────────
+    bench/gen/e2e/c16/TopBanner.spec.ts:3:1 › Default ──────────────────────────────────────────────
+  518 passed (3.4m)

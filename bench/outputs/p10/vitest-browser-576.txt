@@ -1,0 +1,1714 @@
+
+ RUN  v4.1.10 /home/user/storybookjs/droppy-ds/bench
+
+ ❯ |chromium| gen/vitest/c01/Input.test.tsx (4 tests | 1 failed) 454ms
+   × WithError 302ms
+ ❯ |chromium| gen/vitest/c01/QuantityStepper.test.tsx (5 tests | 1 failed) 443ms
+   × Default 428ms
+ ❯ |chromium| gen/vitest/c01/Accordion.test.tsx (4 tests | 1 failed) 467ms
+   × Default 432ms
+ ❯ |chromium| gen/vitest/c03/Input.test.tsx (4 tests | 1 failed) 246ms
+   × WithError 145ms
+ ❯ |chromium| gen/vitest/c05/Input.test.tsx (4 tests | 1 failed) 247ms
+   × WithError 124ms
+ ❯ |chromium| gen/vitest/c08/Input.test.tsx (4 tests | 1 failed) 315ms
+   × WithError 184ms
+ ❯ |chromium| gen/vitest/c12/Input.test.tsx (4 tests | 1 failed) 245ms
+   × WithError 146ms
+ ❯ |chromium| gen/vitest/c06/Input.test.tsx (4 tests | 1 failed) 260ms
+   × WithError 155ms
+ ❯ |chromium| gen/vitest/c02/Input.test.tsx (4 tests | 1 failed) 266ms
+   × WithError 171ms
+ ❯ |chromium| gen/vitest/c04/Input.test.tsx (4 tests | 1 failed) 242ms
+   × WithError 146ms
+ ❯ |chromium| gen/vitest/c07/Input.test.tsx (4 tests | 1 failed) 250ms
+   × WithError 143ms
+ ❯ |chromium| gen/vitest/c11/Input.test.tsx (4 tests | 1 failed) 260ms
+   × WithError 166ms
+ ❯ |chromium| gen/vitest/c01/TopBanner.test.tsx (5 tests | 1 failed) 178ms
+   × Default 167ms
+ ❯ |chromium| gen/vitest/c09/Input.test.tsx (4 tests | 1 failed) 323ms
+   × WithError 222ms
+ ❯ |chromium| gen/vitest/c10/Input.test.tsx (4 tests | 1 failed) 288ms
+   × WithError 188ms
+ ❯ |chromium| gen/vitest/c09/QuantityStepper.test.tsx (5 tests | 1 failed) 178ms
+   × Default 167ms
+ ❯ |chromium| gen/vitest/c12/Accordion.test.tsx (4 tests | 1 failed) 143ms
+   × Default 125ms
+ ❯ |chromium| gen/vitest/c12/QuantityStepper.test.tsx (5 tests | 1 failed) 198ms
+   × Default 174ms
+ ❯ |chromium| gen/vitest/c06/TopBanner.test.tsx (5 tests | 1 failed) 181ms
+   × Default 171ms
+ ❯ |chromium| gen/vitest/c04/QuantityStepper.test.tsx (5 tests | 1 failed) 223ms
+   × Default 209ms
+ ❯ |chromium| gen/vitest/c05/Accordion.test.tsx (4 tests | 1 failed) 219ms
+   × Default 184ms
+ ❯ |chromium| gen/vitest/c11/Accordion.test.tsx (4 tests | 1 failed) 177ms
+   × Default 150ms
+ ❯ |chromium| gen/vitest/c06/QuantityStepper.test.tsx (5 tests | 1 failed) 165ms
+   × Default 156ms
+ ❯ |chromium| gen/vitest/c03/TopBanner.test.tsx (5 tests | 1 failed) 179ms
+   × Default 168ms
+ ❯ |chromium| gen/vitest/c08/QuantityStepper.test.tsx (5 tests | 1 failed) 179ms
+   × Default 166ms
+ ❯ |chromium| gen/vitest/c02/Accordion.test.tsx (4 tests | 1 failed) 172ms
+   × Default 150ms
+ ❯ |chromium| gen/vitest/c10/Accordion.test.tsx (4 tests | 1 failed) 178ms
+   × Default 158ms
+ ❯ |chromium| gen/vitest/c07/Accordion.test.tsx (4 tests | 1 failed) 167ms
+   × Default 148ms
+ ❯ |chromium| gen/vitest/c02/QuantityStepper.test.tsx (5 tests | 1 failed) 217ms
+   × Default 207ms
+ ❯ |chromium| gen/vitest/c05/QuantityStepper.test.tsx (5 tests | 1 failed) 216ms
+   × Default 208ms
+ ❯ |chromium| gen/vitest/c08/TopBanner.test.tsx (5 tests | 1 failed) 166ms
+   × Default 157ms
+ ❯ |chromium| gen/vitest/c04/Accordion.test.tsx (4 tests | 1 failed) 163ms
+   × Default 147ms
+ ❯ |chromium| gen/vitest/c03/QuantityStepper.test.tsx (5 tests | 1 failed) 191ms
+   × Default 179ms
+ ❯ |chromium| gen/vitest/c07/QuantityStepper.test.tsx (5 tests | 1 failed) 208ms
+   × Default 192ms
+ ❯ |chromium| gen/vitest/c11/QuantityStepper.test.tsx (5 tests | 1 failed) 190ms
+   × Default 180ms
+ ❯ |chromium| gen/vitest/c06/Accordion.test.tsx (4 tests | 1 failed) 213ms
+   × Default 192ms
+ ❯ |chromium| gen/vitest/c09/Accordion.test.tsx (4 tests | 1 failed) 189ms
+   × Default 156ms
+ ❯ |chromium| gen/vitest/c08/Accordion.test.tsx (4 tests | 1 failed) 181ms
+   × Default 156ms
+ ❯ |chromium| gen/vitest/c03/Accordion.test.tsx (4 tests | 1 failed) 205ms
+   × Default 173ms
+ ❯ |chromium| gen/vitest/c05/TopBanner.test.tsx (5 tests | 1 failed) 209ms
+   × Default 197ms
+ ❯ |chromium| gen/vitest/c10/TopBanner.test.tsx (5 tests | 1 failed) 189ms
+   × Default 181ms
+ ❯ |chromium| gen/vitest/c11/TopBanner.test.tsx (5 tests | 1 failed) 186ms
+   × Default 179ms
+ ❯ |chromium| gen/vitest/c10/QuantityStepper.test.tsx (5 tests | 1 failed) 227ms
+   × Default 218ms
+ ❯ |chromium| gen/vitest/c15/Input.test.tsx (4 tests | 1 failed) 260ms
+   × WithError 153ms
+ ❯ |chromium| gen/vitest/c16/Input.test.tsx (4 tests | 1 failed) 260ms
+   × WithError 160ms
+ ❯ |chromium| gen/vitest/c13/Input.test.tsx (4 tests | 1 failed) 294ms
+   × WithError 194ms
+ ❯ |chromium| gen/vitest/c14/Input.test.tsx (4 tests | 1 failed) 275ms
+   × WithError 154ms
+ ❯ |chromium| gen/vitest/c13/Accordion.test.tsx (4 tests | 1 failed) 155ms
+   × Default 134ms
+ ❯ |chromium| gen/vitest/c15/Accordion.test.tsx (4 tests | 1 failed) 196ms
+   × Default 171ms
+ ❯ |chromium| gen/vitest/c13/QuantityStepper.test.tsx (5 tests | 1 failed) 211ms
+   × Default 197ms
+ ❯ |chromium| gen/vitest/c14/Accordion.test.tsx (4 tests | 1 failed) 237ms
+   × Default 204ms
+ ❯ |chromium| gen/vitest/c16/Accordion.test.tsx (4 tests | 1 failed) 207ms
+   × Default 158ms
+ ❯ |chromium| gen/vitest/c15/QuantityStepper.test.tsx (5 tests | 1 failed) 253ms
+   × Default 234ms
+ ❯ |chromium| gen/vitest/c16/QuantityStepper.test.tsx (5 tests | 1 failed) 266ms
+   × Default 235ms
+ ❯ |chromium| gen/vitest/c14/QuantityStepper.test.tsx (5 tests | 1 failed) 216ms
+   × Default 200ms
+ ❯ |chromium| gen/vitest/c13/TopBanner.test.tsx (5 tests | 1 failed) 139ms
+   × Default 133ms
+ ❯ |chromium| gen/vitest/c16/TopBanner.test.tsx (5 tests | 1 failed) 208ms
+   × Default 200ms
+ ❯ |chromium| gen/vitest/c15/TopBanner.test.tsx (5 tests | 1 failed) 190ms
+   × Default 183ms
+
+ Test Files  58 failed | 54 passed (112)
+      Tests  58 failed | 518 passed (576)
+   Start at  20:33:56
+   Duration  15.31s (transform 0ms, setup 7.06s, import 4.96s, tests 14.25s, environment 0ms)
+
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 58 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |chromium| gen/vitest/c01/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c01/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c01/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/58]⎯
+
+ FAIL  |chromium| gen/vitest/c01/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c01/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c01/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/58]⎯
+
+ FAIL  |chromium| gen/vitest/c01/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c01/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c01/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/58]⎯
+
+ FAIL  |chromium| gen/vitest/c01/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  
+  
+
+
+  <div>
+    <div
+      class="droppy-TopBanner"
+      data-part="root"
+    >
+      <h1
+        class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+        data-part="title"
+      >
+        Burger Palace
+      </h1>
+    </div>
+  </div>
+</body>
+
+Failure screenshot:
+  - bench/gen/vitest/c01/__screenshots__/TopBanner.test.tsx/Default-1.png
+
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:338:18
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1197:24
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1176:16
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1219:18
+ ❯ gen/vitest/c01/TopBanner.test.tsx:9:16
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/58]⎯
+
+ FAIL  |chromium| gen/vitest/c02/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c02/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c02/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/58]⎯
+
+ FAIL  |chromium| gen/vitest/c02/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c02/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c02/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/58]⎯
+
+ FAIL  |chromium| gen/vitest/c02/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c02/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c02/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/58]⎯
+
+ FAIL  |chromium| gen/vitest/c03/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c03/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c03/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/58]⎯
+
+ FAIL  |chromium| gen/vitest/c03/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c03/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c03/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/58]⎯
+
+ FAIL  |chromium| gen/vitest/c03/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c03/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c03/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/58]⎯
+
+ FAIL  |chromium| gen/vitest/c03/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  
+  
+
+
+  <div>
+    <div
+      class="droppy-TopBanner"
+      data-part="root"
+    >
+      <h1
+        class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+        data-part="title"
+      >
+        Burger Palace
+      </h1>
+    </div>
+  </div>
+</body>
+
+Failure screenshot:
+  - bench/gen/vitest/c03/__screenshots__/TopBanner.test.tsx/Default-1.png
+
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:338:18
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1197:24
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1176:16
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1219:18
+ ❯ gen/vitest/c03/TopBanner.test.tsx:9:16
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/58]⎯
+
+ FAIL  |chromium| gen/vitest/c04/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c04/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c04/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/58]⎯
+
+ FAIL  |chromium| gen/vitest/c04/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c04/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c04/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/58]⎯
+
+ FAIL  |chromium| gen/vitest/c04/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c04/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c04/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/58]⎯
+
+ FAIL  |chromium| gen/vitest/c05/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c05/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c05/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/58]⎯
+
+ FAIL  |chromium| gen/vitest/c05/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c05/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c05/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[16/58]⎯
+
+ FAIL  |chromium| gen/vitest/c05/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c05/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c05/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[17/58]⎯
+
+ FAIL  |chromium| gen/vitest/c05/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  
+  
+
+
+  <div>
+    <div
+      class="droppy-TopBanner"
+      data-part="root"
+    >
+      <h1
+        class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+        data-part="title"
+      >
+        Burger Palace
+      </h1>
+    </div>
+  </div>
+</body>
+
+Failure screenshot:
+  - bench/gen/vitest/c05/__screenshots__/TopBanner.test.tsx/Default-1.png
+
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:338:18
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1197:24
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1176:16
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1219:18
+ ❯ gen/vitest/c05/TopBanner.test.tsx:9:16
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[18/58]⎯
+
+ FAIL  |chromium| gen/vitest/c06/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c06/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c06/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[19/58]⎯
+
+ FAIL  |chromium| gen/vitest/c06/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c06/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c06/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[20/58]⎯
+
+ FAIL  |chromium| gen/vitest/c06/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c06/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c06/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[21/58]⎯
+
+ FAIL  |chromium| gen/vitest/c06/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  
+  
+
+
+  <div>
+    <div
+      class="droppy-TopBanner"
+      data-part="root"
+    >
+      <h1
+        class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+        data-part="title"
+      >
+        Burger Palace
+      </h1>
+    </div>
+  </div>
+</body>
+
+Failure screenshot:
+  - bench/gen/vitest/c06/__screenshots__/TopBanner.test.tsx/Default-1.png
+
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:338:18
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1197:24
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1176:16
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1219:18
+ ❯ gen/vitest/c06/TopBanner.test.tsx:9:16
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[22/58]⎯
+
+ FAIL  |chromium| gen/vitest/c07/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c07/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c07/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[23/58]⎯
+
+ FAIL  |chromium| gen/vitest/c07/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c07/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c07/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[24/58]⎯
+
+ FAIL  |chromium| gen/vitest/c07/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c07/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c07/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[25/58]⎯
+
+ FAIL  |chromium| gen/vitest/c08/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c08/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c08/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[26/58]⎯
+
+ FAIL  |chromium| gen/vitest/c08/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c08/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c08/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[27/58]⎯
+
+ FAIL  |chromium| gen/vitest/c08/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c08/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c08/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[28/58]⎯
+
+ FAIL  |chromium| gen/vitest/c08/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  
+  
+
+
+  <div>
+    <div
+      class="droppy-TopBanner"
+      data-part="root"
+    >
+      <h1
+        class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+        data-part="title"
+      >
+        Burger Palace
+      </h1>
+    </div>
+  </div>
+</body>
+
+Failure screenshot:
+  - bench/gen/vitest/c08/__screenshots__/TopBanner.test.tsx/Default-1.png
+
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:338:18
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1197:24
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1176:16
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1219:18
+ ❯ gen/vitest/c08/TopBanner.test.tsx:9:16
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[29/58]⎯
+
+ FAIL  |chromium| gen/vitest/c09/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c09/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c09/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[30/58]⎯
+
+ FAIL  |chromium| gen/vitest/c09/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c09/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c09/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[31/58]⎯
+
+ FAIL  |chromium| gen/vitest/c09/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c09/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c09/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[32/58]⎯
+
+ FAIL  |chromium| gen/vitest/c10/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c10/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c10/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[33/58]⎯
+
+ FAIL  |chromium| gen/vitest/c10/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c10/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c10/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[34/58]⎯
+
+ FAIL  |chromium| gen/vitest/c10/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c10/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c10/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[35/58]⎯
+
+ FAIL  |chromium| gen/vitest/c10/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  
+  
+
+
+  <div>
+    <div
+      class="droppy-TopBanner"
+      data-part="root"
+    >
+      <h1
+        class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+        data-part="title"
+      >
+        Burger Palace
+      </h1>
+    </div>
+  </div>
+</body>
+
+Failure screenshot:
+  - bench/gen/vitest/c10/__screenshots__/TopBanner.test.tsx/Default-1.png
+
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:338:18
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1197:24
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1176:16
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1219:18
+ ❯ gen/vitest/c10/TopBanner.test.tsx:9:16
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[36/58]⎯
+
+ FAIL  |chromium| gen/vitest/c11/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c11/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c11/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[37/58]⎯
+
+ FAIL  |chromium| gen/vitest/c11/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c11/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c11/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[38/58]⎯
+
+ FAIL  |chromium| gen/vitest/c11/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c11/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c11/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[39/58]⎯
+
+ FAIL  |chromium| gen/vitest/c11/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  
+  
+
+
+  <div>
+    <div
+      class="droppy-TopBanner"
+      data-part="root"
+    >
+      <h1
+        class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+        data-part="title"
+      >
+        Burger Palace
+      </h1>
+    </div>
+  </div>
+</body>
+
+Failure screenshot:
+  - bench/gen/vitest/c11/__screenshots__/TopBanner.test.tsx/Default-1.png
+
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:338:18
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1197:24
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1176:16
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1219:18
+ ❯ gen/vitest/c11/TopBanner.test.tsx:9:16
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[40/58]⎯
+
+ FAIL  |chromium| gen/vitest/c12/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c12/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c12/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[41/58]⎯
+
+ FAIL  |chromium| gen/vitest/c12/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c12/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c12/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[42/58]⎯
+
+ FAIL  |chromium| gen/vitest/c12/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c12/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c12/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[43/58]⎯
+
+ FAIL  |chromium| gen/vitest/c13/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c13/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c13/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[44/58]⎯
+
+ FAIL  |chromium| gen/vitest/c13/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c13/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c13/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[45/58]⎯
+
+ FAIL  |chromium| gen/vitest/c13/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c13/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c13/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[46/58]⎯
+
+ FAIL  |chromium| gen/vitest/c13/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  
+  
+
+
+  <div>
+    <div
+      class="droppy-TopBanner"
+      data-part="root"
+    >
+      <h1
+        class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+        data-part="title"
+      >
+        Burger Palace
+      </h1>
+    </div>
+  </div>
+</body>
+
+Failure screenshot:
+  - bench/gen/vitest/c13/__screenshots__/TopBanner.test.tsx/Default-1.png
+
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:338:18
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1197:24
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1176:16
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1219:18
+ ❯ gen/vitest/c13/TopBanner.test.tsx:9:16
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[47/58]⎯
+
+ FAIL  |chromium| gen/vitest/c14/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c14/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c14/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[48/58]⎯
+
+ FAIL  |chromium| gen/vitest/c14/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c14/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c14/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[49/58]⎯
+
+ FAIL  |chromium| gen/vitest/c14/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c14/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c14/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[50/58]⎯
+
+ FAIL  |chromium| gen/vitest/c15/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c15/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c15/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[51/58]⎯
+
+ FAIL  |chromium| gen/vitest/c15/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c15/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c15/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[52/58]⎯
+
+ FAIL  |chromium| gen/vitest/c15/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c15/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c15/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[53/58]⎯
+
+ FAIL  |chromium| gen/vitest/c15/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  
+  
+
+
+  <div>
+    <div
+      class="droppy-TopBanner"
+      data-part="root"
+    >
+      <h1
+        class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+        data-part="title"
+      >
+        Burger Palace
+      </h1>
+    </div>
+  </div>
+</body>
+
+Failure screenshot:
+  - bench/gen/vitest/c15/__screenshots__/TopBanner.test.tsx/Default-1.png
+
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:338:18
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1197:24
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1176:16
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1219:18
+ ❯ gen/vitest/c15/TopBanner.test.tsx:9:16
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[54/58]⎯
+
+ FAIL  |chromium| gen/vitest/c16/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c16/__screenshots__/Accordion.test.tsx/Default-1.png
+
+ ❯ gen/vitest/c16/Accordion.test.tsx:13:18
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                  ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[55/58]⎯
+
+ FAIL  |chromium| gen/vitest/c16/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c16/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c16/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[56/58]⎯
+
+ FAIL  |chromium| gen/vitest/c16/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c16/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c16/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[57/58]⎯
+
+ FAIL  |chromium| gen/vitest/c16/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  
+  
+
+
+  <div>
+    <div
+      class="droppy-TopBanner"
+      data-part="root"
+    >
+      <h1
+        class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+        data-part="title"
+      >
+        Burger Palace
+      </h1>
+    </div>
+  </div>
+</body>
+
+Failure screenshot:
+  - bench/gen/vitest/c16/__screenshots__/TopBanner.test.tsx/Default-1.png
+
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:338:18
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1197:24
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1176:16
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/@testing-library/dom.esm.js:1219:18
+ ❯ gen/vitest/c16/TopBanner.test.tsx:9:16
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[58/58]⎯
+

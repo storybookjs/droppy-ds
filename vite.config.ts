@@ -70,7 +70,7 @@ export default defineConfig({
           browser: {
             enabled: true,
             headless: true,
-            provider: playwright({}),
+            provider: playwright({ launchOptions: process.env.BENCH_CHROMIUM ? { executablePath: process.env.BENCH_CHROMIUM } : {} }),
             instances: [{ browser: 'chromium' }],
           },
         },

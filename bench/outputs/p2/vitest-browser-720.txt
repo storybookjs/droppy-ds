@@ -1,0 +1,376 @@
+
+ RUN  v4.1.10 /home/user/storybookjs/droppy-ds/bench
+
+ ❯ |chromium| gen/vitest/c14/QuantityStepper.test.tsx (5 tests | 1 failed) 265ms
+   × Default 247ms
+ ❯ |chromium| gen/vitest/c12/QuantityStepper.test.tsx (5 tests | 1 failed) 215ms
+   × Default 192ms
+ ❯ |chromium| gen/vitest/c07/QuantityStepper.test.tsx (5 tests | 1 failed) 203ms
+   × Default 194ms
+ ❯ |chromium| gen/vitest/c19/QuantityStepper.test.tsx (5 tests | 1 failed) 185ms
+   × Default 166ms
+ ❯ |chromium| gen/vitest/c01/QuantityStepper.test.tsx (5 tests | 1 failed) 172ms
+   × Default 161ms
+ ❯ |chromium| gen/vitest/c04/QuantityStepper.test.tsx (5 tests | 1 failed) 209ms
+   × Default 201ms
+ ❯ |chromium| gen/vitest/c18/QuantityStepper.test.tsx (5 tests | 1 failed) 178ms
+   × Default 162ms
+ ❯ |chromium| gen/vitest/c05/QuantityStepper.test.tsx (5 tests | 1 failed) 166ms
+   × Default 156ms
+ ❯ |chromium| gen/vitest/c03/QuantityStepper.test.tsx (5 tests | 1 failed) 203ms
+   × Default 194ms
+ ❯ |chromium| gen/vitest/c15/QuantityStepper.test.tsx (5 tests | 1 failed) 220ms
+   × Default 207ms
+ ❯ |chromium| gen/vitest/c10/QuantityStepper.test.tsx (5 tests | 1 failed) 168ms
+   × Default 160ms
+ ❯ |chromium| gen/vitest/c08/QuantityStepper.test.tsx (5 tests | 1 failed) 162ms
+   × Default 146ms
+ ❯ |chromium| gen/vitest/c11/QuantityStepper.test.tsx (5 tests | 1 failed) 195ms
+   × Default 172ms
+ ❯ |chromium| gen/vitest/c16/QuantityStepper.test.tsx (5 tests | 1 failed) 205ms
+   × Default 197ms
+
+ Test Files  14 failed | 126 passed (140)
+      Tests  14 failed | 706 passed (720)
+   Start at  23:50:22
+   Duration  15.95s (transform 0ms, setup 8.79s, import 6.30s, tests 8.34s, environment 0ms)
+
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 14 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |chromium| gen/vitest/c01/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c01/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c01/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/14]⎯
+
+ FAIL  |chromium| gen/vitest/c03/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c03/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c03/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/14]⎯
+
+ FAIL  |chromium| gen/vitest/c04/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c04/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c04/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/14]⎯
+
+ FAIL  |chromium| gen/vitest/c05/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c05/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c05/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/14]⎯
+
+ FAIL  |chromium| gen/vitest/c07/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c07/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c07/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/14]⎯
+
+ FAIL  |chromium| gen/vitest/c08/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c08/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c08/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/14]⎯
+
+ FAIL  |chromium| gen/vitest/c10/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c10/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c10/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/14]⎯
+
+ FAIL  |chromium| gen/vitest/c11/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c11/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c11/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/14]⎯
+
+ FAIL  |chromium| gen/vitest/c12/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c12/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c12/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/14]⎯
+
+ FAIL  |chromium| gen/vitest/c14/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c14/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c14/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/14]⎯
+
+ FAIL  |chromium| gen/vitest/c15/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c15/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c15/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/14]⎯
+
+ FAIL  |chromium| gen/vitest/c16/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c16/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c16/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/14]⎯
+
+ FAIL  |chromium| gen/vitest/c18/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c18/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c18/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/14]⎯
+
+ FAIL  |chromium| gen/vitest/c19/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+Failure screenshot:
+  - bench/gen/vitest/c19/__screenshots__/QuantityStepper.test.tsx/Default-1.png
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  [[22m
+[32m-   4,[39m
+[31m+   3,[39m
+[2m  ][22m
+
+ ❯ gen/vitest/c19/QuantityStepper.test.tsx:11:19
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                   ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/14]⎯
+

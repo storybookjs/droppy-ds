@@ -1,0 +1,47 @@
+
+Running 12 tests using 2 workers
+
+  ✓   2 bench/gen/e2e/c01/Button.spec.ts:3:1 › Primary (253ms)
+  ✓   1 bench/gen/e2e/c01/Input.spec.ts:3:1 › Default (308ms)
+  ✓   3 bench/gen/e2e/c01/Button.spec.ts:9:1 › Disabled (145ms)
+  ✓   5 bench/gen/e2e/c01/Button.spec.ts:15:1 › TestThemeFillApplied (123ms)
+  ✓   6 bench/gen/e2e/c01/Button.spec.ts:23:1 › Clear (123ms)
+  ✓   7 bench/gen/e2e/c01/Button.spec.ts:28:1 › Large (111ms)
+  ✓   8 bench/gen/e2e/c01/Button.spec.ts:33:1 › WithIcon (113ms)
+  ✓   9 bench/gen/e2e/c01/Button.spec.ts:38:1 › RoundIconOnly (110ms)
+  ✓  10 bench/gen/e2e/c01/Button.spec.ts:43:1 › Anatomy (118ms)
+  ✘   4 bench/gen/e2e/c01/Input.spec.ts:10:1 › WithError (5.1s)
+  ✓  11 bench/gen/e2e/c01/Input.spec.ts:17:1 › Disabled (149ms)
+  ✓  12 bench/gen/e2e/c01/Input.spec.ts:22:1 › Anatomy (117ms)
+
+
+  1) bench/gen/e2e/c01/Input.spec.ts:10:1 › WithError ──────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 5000ms
+      - waiting for getByLabel('Email')
+        14 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c01/Input.spec.ts:12:42
+
+    Error Context: test-results/c01-Input-WithError/error-context.md
+
+  1 failed
+    bench/gen/e2e/c01/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+  11 passed (7.7s)

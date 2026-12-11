@@ -1,0 +1,17 @@
+
+Running 12 tests using 2 workers
+
+  ✓   1 bench/gen/e2e/c01/Button.spec.ts:3:1 › Primary (326ms)
+  ✓   2 bench/gen/e2e/c01/Input.spec.ts:3:1 › Default (281ms)
+  ✓   3 bench/gen/e2e/c01/Button.spec.ts:9:1 › Disabled (164ms)
+  ✓   4 bench/gen/e2e/c01/Input.spec.ts:10:1 › WithError (152ms)
+  ✓   5 bench/gen/e2e/c01/Button.spec.ts:15:1 › TestThemeFillApplied (147ms)
+  ✓   6 bench/gen/e2e/c01/Input.spec.ts:17:1 › Disabled (141ms)
+  ✓   7 bench/gen/e2e/c01/Button.spec.ts:23:1 › Clear (152ms)
+  ✓   8 bench/gen/e2e/c01/Input.spec.ts:22:1 › Anatomy (189ms)
+  ✓   9 bench/gen/e2e/c01/Button.spec.ts:28:1 › Large (139ms)
+  ✓  10 bench/gen/e2e/c01/Button.spec.ts:33:1 › WithIcon (102ms)
+  ✓  11 bench/gen/e2e/c01/Button.spec.ts:38:1 › RoundIconOnly (106ms)
+  ✓  12 bench/gen/e2e/c01/Button.spec.ts:43:1 › Anatomy (99ms)
+
+  12 passed (2.3s)

@@ -1,0 +1,35 @@
+
+ RUN  v4.1.10 /home/user/storybookjs/droppy-ds/bench
+
+ ❯ |chromium| gen/vitest/c01/Input.test.tsx (4 tests | 1 failed) 411ms
+   × WithError 269ms
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  1 failed | 11 passed (12)
+   Start at  20:07:31
+   Duration  2.31s (transform 0ms, setup 1.26s, import 144ms, tests 457ms, environment 0ms)
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |chromium| gen/vitest/c01/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+
+Failure screenshot:
+  - bench/gen/vitest/c01/__screenshots__/Input.test.tsx/WithError-1.png
+
+ ❯ gen/vitest/c01/Input.test.tsx:18:41
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                         ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+

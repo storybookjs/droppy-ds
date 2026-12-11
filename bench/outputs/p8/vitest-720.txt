@@ -1,0 +1,1194 @@
+
+ RUN  v4.1.10 /home/user/storybookjs/droppy-ds/bench
+
+ ❯ gen/vitest/c19/Input.test.tsx (4 tests | 1 failed) 178ms
+   × WithError 11ms
+ ❯ gen/vitest/c02/Input.test.tsx (4 tests | 1 failed) 223ms
+   × WithError 14ms
+ ❯ gen/vitest/c13/Input.test.tsx (4 tests | 1 failed) 199ms
+   × WithError 14ms
+ ❯ gen/vitest/c12/Input.test.tsx (4 tests | 1 failed) 161ms
+   × WithError 12ms
+ ❯ gen/vitest/c15/Input.test.tsx (4 tests | 1 failed) 141ms
+   × WithError 12ms
+ ❯ gen/vitest/c17/Input.test.tsx (4 tests | 1 failed) 221ms
+   × WithError 15ms
+ ❯ gen/vitest/c03/Input.test.tsx (4 tests | 1 failed) 180ms
+   × WithError 13ms
+ ❯ gen/vitest/c05/Input.test.tsx (4 tests | 1 failed) 205ms
+   × WithError 22ms
+ ❯ gen/vitest/c15/QuantityStepper.test.tsx (5 tests | 1 failed) 185ms
+   × Default 155ms
+ ❯ gen/vitest/c04/Input.test.tsx (4 tests | 1 failed) 178ms
+   × WithError 10ms
+ ❯ gen/vitest/c16/Input.test.tsx (4 tests | 1 failed) 196ms
+   × WithError 17ms
+ ❯ gen/vitest/c18/Input.test.tsx (4 tests | 1 failed) 255ms
+   × WithError 13ms
+ ❯ gen/vitest/c06/Input.test.tsx (4 tests | 1 failed) 160ms
+   × WithError 12ms
+ ❯ gen/vitest/c08/Input.test.tsx (4 tests | 1 failed) 179ms
+   × WithError 20ms
+ ❯ gen/vitest/c05/QuantityStepper.test.tsx (5 tests | 1 failed) 153ms
+   × Default 125ms
+ ❯ gen/vitest/c10/Input.test.tsx (4 tests | 1 failed) 177ms
+   × WithError 14ms
+ ❯ gen/vitest/c20/QuantityStepper.test.tsx (5 tests | 1 failed) 153ms
+   × Default 120ms
+ ❯ gen/vitest/c07/Input.test.tsx (4 tests | 1 failed) 195ms
+   × WithError 12ms
+ ❯ gen/vitest/c01/Input.test.tsx (4 tests | 1 failed) 173ms
+   × WithError 13ms
+ ❯ gen/vitest/c16/QuantityStepper.test.tsx (5 tests | 1 failed) 189ms
+   × Default 166ms
+ ❯ gen/vitest/c20/Input.test.tsx (4 tests | 1 failed) 165ms
+   × WithError 12ms
+ ❯ gen/vitest/c11/Input.test.tsx (4 tests | 1 failed) 204ms
+   × WithError 14ms
+ ❯ gen/vitest/c07/QuantityStepper.test.tsx (5 tests | 1 failed) 172ms
+   × Default 140ms
+ ❯ gen/vitest/c11/QuantityStepper.test.tsx (5 tests | 1 failed) 163ms
+   × Default 132ms
+ ❯ gen/vitest/c18/QuantityStepper.test.tsx (5 tests | 1 failed) 123ms
+   × Default 95ms
+ ❯ gen/vitest/c12/QuantityStepper.test.tsx (5 tests | 1 failed) 126ms
+   × Default 103ms
+ ❯ gen/vitest/c08/QuantityStepper.test.tsx (5 tests | 1 failed) 154ms
+   × Default 125ms
+ ❯ gen/vitest/c01/QuantityStepper.test.tsx (5 tests | 1 failed) 157ms
+   × Default 125ms
+ ❯ gen/vitest/c14/Input.test.tsx (4 tests | 1 failed) 192ms
+   × WithError 17ms
+ ❯ gen/vitest/c14/QuantityStepper.test.tsx (5 tests | 1 failed) 119ms
+   × Default 91ms
+ ❯ gen/vitest/c03/QuantityStepper.test.tsx (5 tests | 1 failed) 153ms
+   × Default 124ms
+ ❯ gen/vitest/c13/QuantityStepper.test.tsx (5 tests | 1 failed) 159ms
+   × Default 124ms
+ ❯ gen/vitest/c09/Input.test.tsx (4 tests | 1 failed) 157ms
+   × WithError 16ms
+ ❯ gen/vitest/c19/QuantityStepper.test.tsx (5 tests | 1 failed) 132ms
+   × Default 112ms
+ ❯ gen/vitest/c17/QuantityStepper.test.tsx (5 tests | 1 failed) 134ms
+   × Default 112ms
+ ❯ gen/vitest/c10/QuantityStepper.test.tsx (5 tests | 1 failed) 141ms
+   × Default 123ms
+ ❯ gen/vitest/c06/QuantityStepper.test.tsx (5 tests | 1 failed) 209ms
+   × Default 176ms
+ ❯ gen/vitest/c04/QuantityStepper.test.tsx (5 tests | 1 failed) 182ms
+   × Default 154ms
+ ❯ gen/vitest/c16/Accordion.test.tsx (4 tests | 1 failed) 110ms
+   × Default 79ms
+ ❯ gen/vitest/c10/Accordion.test.tsx (4 tests | 1 failed) 144ms
+   × Default 113ms
+ ❯ gen/vitest/c09/QuantityStepper.test.tsx (5 tests | 1 failed) 189ms
+   × Default 156ms
+ ❯ gen/vitest/c04/Accordion.test.tsx (4 tests | 1 failed) 164ms
+   × Default 112ms
+ ❯ gen/vitest/c02/QuantityStepper.test.tsx (5 tests | 1 failed) 138ms
+   × Default 108ms
+ ❯ gen/vitest/c11/Accordion.test.tsx (4 tests | 1 failed) 123ms
+   × Default 85ms
+ ❯ gen/vitest/c09/Accordion.test.tsx (4 tests | 1 failed) 129ms
+   × Default 91ms
+ ❯ gen/vitest/c06/Accordion.test.tsx (4 tests | 1 failed) 128ms
+   × Default 89ms
+ ❯ gen/vitest/c08/Accordion.test.tsx (4 tests | 1 failed) 124ms
+   × Default 92ms
+ ❯ gen/vitest/c12/Accordion.test.tsx (4 tests | 1 failed) 148ms
+   × Default 108ms
+ ❯ gen/vitest/c03/Accordion.test.tsx (4 tests | 1 failed) 94ms
+   × Default 68ms
+ ❯ gen/vitest/c01/Accordion.test.tsx (4 tests | 1 failed) 135ms
+   × Default 100ms
+ ❯ gen/vitest/c19/Accordion.test.tsx (4 tests | 1 failed) 106ms
+   × Default 78ms
+ ❯ gen/vitest/c18/Accordion.test.tsx (4 tests | 1 failed) 119ms
+   × Default 84ms
+ ❯ gen/vitest/c15/Accordion.test.tsx (4 tests | 1 failed) 121ms
+   × Default 90ms
+ ❯ gen/vitest/c14/Accordion.test.tsx (4 tests | 1 failed) 126ms
+   × Default 92ms
+ ❯ gen/vitest/c17/Accordion.test.tsx (4 tests | 1 failed) 164ms
+   × Default 127ms
+ ❯ gen/vitest/c20/Accordion.test.tsx (4 tests | 1 failed) 141ms
+   × Default 94ms
+ ❯ gen/vitest/c07/Accordion.test.tsx (4 tests | 1 failed) 122ms
+   × Default 82ms
+ ❯ gen/vitest/c02/Accordion.test.tsx (4 tests | 1 failed) 154ms
+   × Default 113ms
+
+ Test Files  58 failed | 82 passed (140)
+      Tests  58 failed | 662 passed (720)
+   Start at  00:05:12
+   Duration  46.00s (transform 1.48s, setup 21.21s, import 7.77s, tests 17.14s, environment 72.64s)
+
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 58 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  gen/vitest/c01/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c01/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/58]⎯
+
+ FAIL  gen/vitest/c01/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c01/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/58]⎯
+
+ FAIL  gen/vitest/c01/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c01/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/58]⎯
+
+ FAIL  gen/vitest/c02/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c02/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/58]⎯
+
+ FAIL  gen/vitest/c02/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c02/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/58]⎯
+
+ FAIL  gen/vitest/c02/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c02/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/58]⎯
+
+ FAIL  gen/vitest/c03/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c03/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/58]⎯
+
+ FAIL  gen/vitest/c03/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c03/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/58]⎯
+
+ FAIL  gen/vitest/c03/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c03/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/58]⎯
+
+ FAIL  gen/vitest/c04/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c04/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/58]⎯
+
+ FAIL  gen/vitest/c04/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c04/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/58]⎯
+
+ FAIL  gen/vitest/c04/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c04/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/58]⎯
+
+ FAIL  gen/vitest/c05/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c05/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/58]⎯
+
+ FAIL  gen/vitest/c05/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c05/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/58]⎯
+
+ FAIL  gen/vitest/c06/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c06/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/58]⎯
+
+ FAIL  gen/vitest/c06/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c06/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[16/58]⎯
+
+ FAIL  gen/vitest/c06/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c06/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[17/58]⎯
+
+ FAIL  gen/vitest/c07/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c07/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[18/58]⎯
+
+ FAIL  gen/vitest/c07/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c07/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[19/58]⎯
+
+ FAIL  gen/vitest/c07/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c07/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[20/58]⎯
+
+ FAIL  gen/vitest/c08/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c08/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[21/58]⎯
+
+ FAIL  gen/vitest/c08/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c08/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[22/58]⎯
+
+ FAIL  gen/vitest/c08/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c08/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[23/58]⎯
+
+ FAIL  gen/vitest/c09/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c09/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[24/58]⎯
+
+ FAIL  gen/vitest/c09/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c09/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[25/58]⎯
+
+ FAIL  gen/vitest/c09/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c09/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[26/58]⎯
+
+ FAIL  gen/vitest/c10/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c10/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[27/58]⎯
+
+ FAIL  gen/vitest/c10/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c10/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[28/58]⎯
+
+ FAIL  gen/vitest/c10/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c10/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[29/58]⎯
+
+ FAIL  gen/vitest/c11/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c11/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[30/58]⎯
+
+ FAIL  gen/vitest/c11/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c11/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[31/58]⎯
+
+ FAIL  gen/vitest/c11/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c11/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[32/58]⎯
+
+ FAIL  gen/vitest/c12/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c12/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[33/58]⎯
+
+ FAIL  gen/vitest/c12/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c12/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[34/58]⎯
+
+ FAIL  gen/vitest/c12/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c12/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[35/58]⎯
+
+ FAIL  gen/vitest/c13/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c13/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[36/58]⎯
+
+ FAIL  gen/vitest/c13/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c13/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[37/58]⎯
+
+ FAIL  gen/vitest/c14/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c14/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[38/58]⎯
+
+ FAIL  gen/vitest/c14/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c14/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[39/58]⎯
+
+ FAIL  gen/vitest/c14/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c14/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[40/58]⎯
+
+ FAIL  gen/vitest/c15/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c15/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[41/58]⎯
+
+ FAIL  gen/vitest/c15/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c15/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[42/58]⎯
+
+ FAIL  gen/vitest/c15/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c15/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[43/58]⎯
+
+ FAIL  gen/vitest/c16/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c16/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[44/58]⎯
+
+ FAIL  gen/vitest/c16/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c16/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[45/58]⎯
+
+ FAIL  gen/vitest/c16/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c16/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[46/58]⎯
+
+ FAIL  gen/vitest/c17/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c17/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[47/58]⎯
+
+ FAIL  gen/vitest/c17/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c17/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[48/58]⎯
+
+ FAIL  gen/vitest/c17/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c17/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[49/58]⎯
+
+ FAIL  gen/vitest/c18/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c18/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[50/58]⎯
+
+ FAIL  gen/vitest/c18/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c18/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[51/58]⎯
+
+ FAIL  gen/vitest/c18/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c18/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[52/58]⎯
+
+ FAIL  gen/vitest/c19/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c19/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[53/58]⎯
+
+ FAIL  gen/vitest/c19/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c19/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[54/58]⎯
+
+ FAIL  gen/vitest/c19/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c19/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[55/58]⎯
+
+ FAIL  gen/vitest/c20/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c20/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[56/58]⎯
+
+ FAIL  gen/vitest/c20/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c20/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[57/58]⎯
+
+ FAIL  gen/vitest/c20/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c20/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[58/58]⎯
+

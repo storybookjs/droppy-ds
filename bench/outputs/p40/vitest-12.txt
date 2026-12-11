@@ -1,0 +1,104 @@
+
+ RUN  v4.1.10 /home/user/storybookjs/droppy-ds/bench
+
+ ❯ gen/vitest/c01/Input.test.tsx (4 tests | 2 failed) 121ms
+   × Default 99ms
+   × WithError 13ms
+ ❯ gen/vitest/c01/Button.test.tsx (8 tests | 3 failed) 119ms
+   × Primary 89ms
+   × Disabled 6ms
+   × TestThemeFillApplied 4ms
+
+ Test Files  2 failed (2)
+      Tests  5 failed | 7 passed (12)
+   Start at  22:54:33
+   Duration  865ms (transform 148ms, setup 258ms, import 231ms, tests 239ms, environment 782ms)
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  gen/vitest/c01/Button.test.tsx > Primary
+AssertionError: expected "vi.fn()" to be called 2 times, but got 1 times
+ ❯ gen/vitest/c01/Button.test.tsx:11:19
+      9|   render(<Button onClick={onClick}>Order now</Button>)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'Order now'…
+     11|   expect(onClick).toHaveBeenCalledTimes(2)
+       |                   ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  gen/vitest/c01/Button.test.tsx > Disabled
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  class="Button droppy-Button"
+  data-disabled=""
+  data-part="root"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c01/Button.test.tsx:37:61
+     35|     </Button>
+     36|   )
+     37|   expect(screen.getByRole('button', { name: 'Order now' })).toBeEnable…
+       |                                                             ^
+     38|   expect(onClick).not.toHaveBeenCalled()
+     39| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  gen/vitest/c01/Button.test.tsx > TestThemeFillApplied
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-Button--filled"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-Button--filled[39m
+Received:
+[31m  Button droppy-Button[39m
+ ❯ gen/vitest/c01/Button.test.tsx:45:58
+     43| test('TestThemeFillApplied', () => {
+     44|   render(<Button>Submit</Button>)
+     45|   expect(screen.getByRole('button', { name: 'Submit' })).toHaveClass('…
+       |                                                          ^
+     46| })
+     47|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  gen/vitest/c01/Input.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+ ❯ gen/vitest/c01/Input.test.tsx:11:17
+      9|   const input = screen.getByLabelText('Email')
+     10|   await userEvent.type(input, 'jane@example.com')
+     11|   expect(input).toHaveValue('jane@example.org')
+       |                 ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  gen/vitest/c01/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c01/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+

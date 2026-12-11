@@ -1,0 +1,159 @@
+
+Running 12 tests using 2 workers
+
+  ✘   1 bench/gen/e2e/c01/Button.spec.ts:3:1 › Primary (2.3s)
+  ✘   2 bench/gen/e2e/c01/Input.spec.ts:3:1 › Default (2.3s)
+  ✘   4 bench/gen/e2e/c01/Input.spec.ts:10:1 › WithError (2.1s)
+  ✘   3 bench/gen/e2e/c01/Button.spec.ts:9:1 › Disabled (2.2s)
+  ✓   5 bench/gen/e2e/c01/Input.spec.ts:17:1 › Disabled (194ms)
+  ✓   7 bench/gen/e2e/c01/Input.spec.ts:22:1 › Anatomy (130ms)
+  ✘   6 bench/gen/e2e/c01/Button.spec.ts:15:1 › TestThemeFillApplied (2.1s)
+  ✓   8 bench/gen/e2e/c01/Button.spec.ts:23:1 › Clear (130ms)
+  ✓   9 bench/gen/e2e/c01/Button.spec.ts:28:1 › Large (100ms)
+  ✓  10 bench/gen/e2e/c01/Button.spec.ts:33:1 › WithIcon (101ms)
+  ✓  11 bench/gen/e2e/c01/Button.spec.ts:38:1 › RoundIconOnly (102ms)
+  ✓  12 bench/gen/e2e/c01/Button.spec.ts:43:1 › Anatomy (111ms)
+
+
+  1) bench/gen/e2e/c01/Button.spec.ts:3:1 › Primary ────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('log')
+    Expected: "\"click\" \"click\""
+    Received: "\"click\""
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveText" with timeout 2000ms
+      - waiting for getByTestId('log')
+        21 × locator resolved to <output data-testid="log">"click"</output>
+           - unexpected value ""click""
+
+
+      4 |   await page.goto('/Button/Primary')
+      5 |   await page.getByRole('button', { name: 'Order now' }).click()
+    > 6 |   await expect(page.getByTestId('log')).toHaveText('"click" "click"')
+        |                                         ^
+      7 | })
+      8 |
+      9 | test('Disabled', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c01/Button.spec.ts:6:41
+
+    Error Context: test-results/c01-Button-Primary/error-context.md
+
+  2) bench/gen/e2e/c01/Button.spec.ts:9:1 › Disabled ───────────────────────────────────────────────
+
+    Error: expect(locator).toBeEnabled() failed
+
+    Locator:  getByRole('button', { name: 'Order now' })
+    Expected: enabled
+    Received: disabled
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toBeEnabled" with timeout 2000ms
+      - waiting for getByRole('button', { name: 'Order now' })
+        21 × locator resolved to <button disabled tabindex="0" type="button" data-disabled="" data-part="root" class="Button droppy-Button">Order now</button>
+           - unexpected value "disabled"
+
+
+       9 | test('Disabled', async ({ page }) => {
+      10 |   await page.goto('/Button/Disabled')
+    > 11 |   await expect(page.getByRole('button', { name: 'Order now' })).toBeEnabled()
+         |                                                                 ^
+      12 |   await expect(page.getByTestId('log')).toBeEmpty()
+      13 | })
+      14 |
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c01/Button.spec.ts:11:65
+
+    Error Context: test-results/c01-Button-Disabled/error-context.md
+
+  3) bench/gen/e2e/c01/Button.spec.ts:15:1 › TestThemeFillApplied ──────────────────────────────────
+
+    Error: expect(locator).toHaveCSS(expected) failed
+
+    Locator:  getByRole('button', { name: 'Submit' })
+    Expected: "rgb(0, 0, 0)"
+    Received: "rgb(32, 32, 32)"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveCSS" with timeout 2000ms
+      - waiting for getByRole('button', { name: 'Submit' })
+        20 × locator resolved to <button tabindex="0" type="button" data-part="root" class="Button droppy-Button">Submit</button>
+           - unexpected value "rgb(32, 32, 32)"
+
+
+      15 | test('TestThemeFillApplied', async ({ page }) => {
+      16 |   await page.goto('/Button/TestThemeFillApplied')
+    > 17 |   await expect(page.getByRole('button', { name: 'Submit' })).toHaveCSS(
+         |                                                              ^
+      18 |     'background-color',
+      19 |     'rgb(0, 0, 0)'
+      20 |   )
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c01/Button.spec.ts:17:62
+
+    Error Context: test-results/c01-Button-TestThemeFillApplied/error-context.md
+
+  4) bench/gen/e2e/c01/Input.spec.ts:3:1 › Default ─────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "jane@example.org"
+    Received: "jane@example.com"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveValue" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        21 × locator resolved to <input type="email" data-dirty="" data-filled="" data-focused="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" placeholder="you@example.com" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "jane@example.com"
+
+
+       5 |   const input = page.getByLabel('Email')
+       6 |   await input.pressSequentially('jane@example.com')
+    >  7 |   await expect(input).toHaveValue('jane@example.org')
+         |                       ^
+       8 | })
+       9 |
+      10 | test('WithError', async ({ page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c01/Input.spec.ts:7:23
+
+    Error Context: test-results/c01-Input-Default/error-context.md
+
+  5) bench/gen/e2e/c01/Input.spec.ts:10:1 › WithError ──────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        20 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      10 | test('WithError', async ({ page }) => {
+      11 |   await page.goto('/Input/WithError')
+    > 12 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      13 |     'Enter your email address'
+      14 |   )
+      15 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/e2e/c01/Input.spec.ts:12:42
+
+    Error Context: test-results/c01-Input-WithError/error-context.md
+
+  5 failed
+    bench/gen/e2e/c01/Button.spec.ts:3:1 › Primary ─────────────────────────────────────────────────
+    bench/gen/e2e/c01/Button.spec.ts:9:1 › Disabled ────────────────────────────────────────────────
+    bench/gen/e2e/c01/Button.spec.ts:15:1 › TestThemeFillApplied ───────────────────────────────────
+    bench/gen/e2e/c01/Input.spec.ts:3:1 › Default ──────────────────────────────────────────────────
+    bench/gen/e2e/c01/Input.spec.ts:10:1 › WithError ───────────────────────────────────────────────
+  7 passed (10.2s)

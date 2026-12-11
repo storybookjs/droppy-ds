@@ -1,0 +1,236 @@
+## Passing Stories
+
+- bench-c01-button--clear
+- bench-c01-button--large
+- bench-c01-button--with-icon
+- bench-c01-button--round-icon-only
+- bench-c01-button--anatomy
+- bench-c01-input--disabled
+- bench-c01-input--anatomy
+- bench-c01-review--excellent
+- bench-c01-review--adequate
+- bench-c01-review--very-poor
+- bench-c01-review--custom-color
+- bench-c01-review--anatomy
+- bench-c01-quantitystepper--at-maximum
+- bench-c01-quantitystepper--custom-range
+- bench-c01-quantitystepper--anatomy
+- bench-c01-accordion--open-multiple
+- bench-c01-accordion--with-disabled-item
+- bench-c01-accordion--anatomy
+- bench-c01-topbanner--without-title
+- bench-c01-topbanner--anatomy
+- bench-c01-badge--positive
+- bench-c01-badge--anatomy
+
+## Failing Stories
+
+### bench-c01-button--primary
+
+expected "onClick" to be called 2 times, but got 1 times
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Button.stories.tsx:17:31)
+
+### bench-c01-button--disabled
+
+[2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  class="Button droppy-Button"
+  data-disabled=""
+  data-part="root"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Button.stories.tsx:41:68)
+
+### bench-c01-button--test-theme-fill-applied
+
+expected 'rgb(32, 32, 32)' to be 'rgb(0, 0, 0)' // Object.is equality
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Button.stories.tsx:53:59)
+
+### bench-c01-input--default
+
+[2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Input.stories.tsx:18:24)
+
+### bench-c01-input--with-error
+
+[2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Input.stories.tsx:30:49)
+
+### bench-c01-review--very-good
+
+Unable to find an element with the text: ★ 4.5 Great. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+<div>
+  <div
+    class="droppy-Review"
+    data-part="root"
+  >
+    <span
+      class="droppy-Body droppy-Body--size-s droppy-Review-text"
+      data-part="text"
+    >
+      ★ 4.5 Very good
+    </span>
+  </div>
+</div>
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Review.stories.tsx:15:24)
+
+### bench-c01-review--no-reviews
+
+Unable to find an element with the text: Not reviewed yet. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+<div>
+  <div
+    class="droppy-Review"
+    data-part="root"
+  >
+    <span
+      class="droppy-Body droppy-Body--size-s droppy-Review-text"
+      data-part="text"
+    >
+      No reviews yet
+    </span>
+  </div>
+</div>
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Review.stories.tsx:36:24)
+
+### bench-c01-quantitystepper--default
+
+expected last "onChange" call to have been called with [ 4 ]
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/QuantityStepper.stories.tsx:17:32)
+
+### bench-c01-quantitystepper--at-minimum
+
+[2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="decrease quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="decrement"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/QuantityStepper.stories.tsx:26:83)
+
+### bench-c01-accordion--default
+
+[2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Accordion.stories.tsx:38:26)
+
+### bench-c01-topbanner--default
+
+Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h1
+    class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<div>
+  <div
+    class="droppy-TopBanner"
+    data-part="root"
+  >
+    <h1
+      class="droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"
+      data-part="title"
+    >
+      Burger Palace
+    </h1>
+  </div>
+</div>
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/TopBanner.stories.tsx:25:24)
+
+### bench-c01-topbanner--with-photo
+
+[2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-TopBanner__heading--photo"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-TopBanner__heading--photo[39m
+Received:
+[31m  droppy-Heading droppy-Heading--1 droppy-TopBanner__heading droppy-TopBanner__heading--onPhoto[39m
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/TopBanner.stories.tsx:32:73)
+
+### bench-c01-topbanner--deeper-level
+
+Unable to find an accessible element with the role "heading" and name "Burger Palace"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  <h2
+    class="droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"
+    data-part="title"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<div>
+  <div
+    class="droppy-TopBanner"
+    data-part="root"
+  >
+    <h2
+      class="droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"
+      data-part="title"
+    >
+      Burger Palace
+    </h2>
+  </div>
+</div>
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/TopBanner.stories.tsx:42:24)
+
+### bench-c01-badge--neutral
+
+Unable to find an element with the text: vegetarian. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+<div>
+  <span
+    class="droppy-Badge"
+    data-part="root"
+  >
+    vegan
+  </span>
+</div>
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Badge.stories.tsx:16:24)
+
+## Result
+
+Failed: 14 component tests failed.
+Accessibility: 22 stories checked, no violations. Stories with a failing component test get no accessibility result.

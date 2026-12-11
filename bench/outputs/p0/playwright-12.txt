@@ -1,0 +1,17 @@
+
+Running 12 tests using 2 workers
+
+  ✓   1 bench/gen/pw/c01/Input.spec.tsx:5:1 › Default (333ms)
+  ✓   2 bench/gen/pw/c01/Button.spec.tsx:5:1 › Primary (277ms)
+  ✓   4 bench/gen/pw/c01/Button.spec.tsx:12:1 › Clear (186ms)
+  ✓   3 bench/gen/pw/c01/Input.spec.tsx:12:1 › WithError (230ms)
+  ✓   5 bench/gen/pw/c01/Button.spec.tsx:16:1 › Large (190ms)
+  ✓   6 bench/gen/pw/c01/Input.spec.tsx:21:1 › Disabled (182ms)
+  ✓   8 bench/gen/pw/c01/Input.spec.tsx:25:1 › Anatomy (170ms)
+  ✓   7 bench/gen/pw/c01/Button.spec.tsx:20:1 › WithIcon (201ms)
+  ✓   9 bench/gen/pw/c01/Button.spec.tsx:24:1 › RoundIconOnly (147ms)
+  ✓  10 bench/gen/pw/c01/Button.spec.tsx:28:1 › Disabled (176ms)
+  ✓  11 bench/gen/pw/c01/Button.spec.tsx:39:1 › TestThemeFillApplied (146ms)
+  ✓  12 bench/gen/pw/c01/Button.spec.tsx:47:1 › Anatomy (122ms)
+
+  12 passed (2.4s)

@@ -10,3 +10,12 @@ build/
 
 *storybook.log
 storybook-static
+
+# Benchmark: generated or local files
+bench/gen/
+src/bench/
+bench/e2e-app/dist/
+bench/node_modules/
+bench/.vitest-attachments/
+bench/results.backup.jsonl
+test-results/

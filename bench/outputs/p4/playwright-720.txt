@@ -1,0 +1,1359 @@
+
+Running 720 tests using 4 workers
+
+  ✓    1 bench/gen/pw/c01/Badge.spec.tsx:5:1 › Neutral (350ms)
+  ✓    3 bench/gen/pw/c01/Input.spec.tsx:5:1 › Default (421ms)
+  ✓    2 bench/gen/pw/c01/Accordion.spec.tsx:6:1 › Default (438ms)
+  ✓    4 bench/gen/pw/c01/Button.spec.tsx:5:1 › Primary (431ms)
+  ✓    5 bench/gen/pw/c01/Badge.spec.tsx:10:1 › Positive (223ms)
+  ✓    7 bench/gen/pw/c01/Accordion.spec.tsx:19:1 › OpenMultiple (255ms)
+  ✓    8 bench/gen/pw/c01/Button.spec.tsx:12:1 › Clear (288ms)
+  ✓    6 bench/gen/pw/c01/Input.spec.tsx:12:1 › WithError (328ms)
+  ✓    9 bench/gen/pw/c01/Badge.spec.tsx:14:1 › Anatomy (222ms)
+  ✓   10 bench/gen/pw/c01/Accordion.spec.tsx:25:1 › WithDisabledItem (206ms)
+  ✓   11 bench/gen/pw/c01/Button.spec.tsx:16:1 › Large (255ms)
+  ✓   12 bench/gen/pw/c01/Input.spec.tsx:21:1 › Disabled (232ms)
+  ✓   14 bench/gen/pw/c01/Accordion.spec.tsx:35:1 › Anatomy (230ms)
+  ✓   15 bench/gen/pw/c01/Button.spec.tsx:20:1 › WithIcon (220ms)
+  ✓   16 bench/gen/pw/c01/Input.spec.tsx:25:1 › Anatomy (227ms)
+  ✘   13 bench/gen/pw/c01/QuantityStepper.spec.tsx:5:1 › Default (376ms)
+  ✓   18 bench/gen/pw/c01/Review.spec.tsx:5:1 › VeryGood (236ms)
+  ✓   17 bench/gen/pw/c01/Button.spec.tsx:24:1 › RoundIconOnly (228ms)
+  ✓   19 bench/gen/pw/c01/TopBanner.spec.tsx:6:1 › Default (223ms)
+  ✓   21 bench/gen/pw/c01/Button.spec.tsx:28:1 › Disabled (250ms)
+  ✓   22 bench/gen/pw/c01/TopBanner.spec.tsx:11:1 › WithPhoto (254ms)
+  ✓   20 bench/gen/pw/c01/Review.spec.tsx:10:1 › Excellent (252ms)
+  ✓   24 bench/gen/pw/c01/TopBanner.spec.tsx:18:1 › DeeperLevel (239ms)
+  ✓   23 bench/gen/pw/c01/Button.spec.tsx:39:1 › TestThemeFillApplied (257ms)
+  ✓   25 bench/gen/pw/c01/Review.spec.tsx:15:1 › Adequate (270ms)
+  ✓   28 bench/gen/pw/c01/Button.spec.tsx:47:1 › Anatomy (216ms)
+  ✓   26 bench/gen/pw/c01/QuantityStepper.spec.tsx:14:1 › AtMinimum (373ms)
+  ✓   29 bench/gen/pw/c01/Review.spec.tsx:19:1 › VeryPoor (228ms)
+  ✓   27 bench/gen/pw/c01/TopBanner.spec.tsx:23:1 › WithoutTitle (293ms)
+  ✓   33 bench/gen/pw/c01/TopBanner.spec.tsx:28:1 › Anatomy (208ms)
+  ✓   30 bench/gen/pw/c01/QuantityStepper.spec.tsx:20:1 › AtMaximum (271ms)
+  ✓   32 bench/gen/pw/c01/Review.spec.tsx:23:1 › NoReviews (258ms)
+  ✓   31 bench/gen/pw/c02/Accordion.spec.tsx:6:1 › Default (353ms)
+  ✓   36 bench/gen/pw/c01/Review.spec.tsx:28:1 › CustomColor (193ms)
+  ✓   34 bench/gen/pw/c01/QuantityStepper.spec.tsx:26:1 › CustomRange (233ms)
+  ✓   35 bench/gen/pw/c02/Badge.spec.tsx:5:1 › Neutral (250ms)
+  ✓   37 bench/gen/pw/c02/Accordion.spec.tsx:19:1 › OpenMultiple (223ms)
+  ✓   38 bench/gen/pw/c01/Review.spec.tsx:32:1 › Anatomy (193ms)
+  ✓   40 bench/gen/pw/c02/Badge.spec.tsx:10:1 › Positive (192ms)
+  ✓   39 bench/gen/pw/c01/QuantityStepper.spec.tsx:32:1 › Anatomy (246ms)
+  ✓   41 bench/gen/pw/c02/Accordion.spec.tsx:25:1 › WithDisabledItem (234ms)
+  ✓   43 bench/gen/pw/c02/Badge.spec.tsx:14:1 › Anatomy (212ms)
+  ✓   42 bench/gen/pw/c02/Button.spec.tsx:5:1 › Primary (311ms)
+  ✓   45 bench/gen/pw/c02/Accordion.spec.tsx:35:1 › Anatomy (228ms)
+  ✓   44 bench/gen/pw/c02/Input.spec.tsx:5:1 › Default (375ms)
+  ✓   47 bench/gen/pw/c02/Button.spec.tsx:12:1 › Clear (230ms)
+  ✓   48 bench/gen/pw/c02/Review.spec.tsx:5:1 › VeryGood (251ms)
+  ✘   46 bench/gen/pw/c02/QuantityStepper.spec.tsx:5:1 › Default (348ms)
+  ✓   50 bench/gen/pw/c02/Button.spec.tsx:16:1 › Large (210ms)
+  ✓   51 bench/gen/pw/c02/Review.spec.tsx:10:1 › Excellent (258ms)
+  ✓   52 bench/gen/pw/c02/Button.spec.tsx:20:1 › WithIcon (153ms)
+  ✓   54 bench/gen/pw/c02/Button.spec.tsx:24:1 › RoundIconOnly (208ms)
+  ✓   53 bench/gen/pw/c02/Review.spec.tsx:15:1 › Adequate (233ms)
+  ✓   56 bench/gen/pw/c02/Review.spec.tsx:19:1 › VeryPoor (208ms)
+  ✓   55 bench/gen/pw/c02/Button.spec.tsx:28:1 › Disabled (212ms)
+  ✓   57 bench/gen/pw/c02/QuantityStepper.spec.tsx:14:1 › AtMinimum (279ms)
+  ✓   58 bench/gen/pw/c02/Review.spec.tsx:23:1 › NoReviews (204ms)
+  ✓   59 bench/gen/pw/c02/Button.spec.tsx:39:1 › TestThemeFillApplied (202ms)
+  ✓   60 bench/gen/pw/c02/Review.spec.tsx:28:1 › CustomColor (206ms)
+  ✓   62 bench/gen/pw/c02/Button.spec.tsx:47:1 › Anatomy (223ms)
+  ✓   61 bench/gen/pw/c02/QuantityStepper.spec.tsx:20:1 › AtMaximum (263ms)
+  ✓   63 bench/gen/pw/c02/Review.spec.tsx:32:1 › Anatomy (190ms)
+  ✓   64 bench/gen/pw/c02/TopBanner.spec.tsx:6:1 › Default (215ms)
+  ✓   65 bench/gen/pw/c02/QuantityStepper.spec.tsx:26:1 › CustomRange (202ms)
+  ✓   67 bench/gen/pw/c02/TopBanner.spec.tsx:11:1 › WithPhoto (228ms)
+  ✓   66 bench/gen/pw/c03/Accordion.spec.tsx:6:1 › Default (297ms)
+  ✓   68 bench/gen/pw/c02/QuantityStepper.spec.tsx:32:1 › Anatomy (212ms)
+  ✓   70 bench/gen/pw/c03/Accordion.spec.tsx:19:1 › OpenMultiple (194ms)
+  ✓   69 bench/gen/pw/c02/TopBanner.spec.tsx:18:1 › DeeperLevel (219ms)
+  ✓   71 bench/gen/pw/c03/Badge.spec.tsx:5:1 › Neutral (214ms)
+  ✓   72 bench/gen/pw/c03/Accordion.spec.tsx:25:1 › WithDisabledItem (189ms)
+  ✓   73 bench/gen/pw/c02/TopBanner.spec.tsx:23:1 › WithoutTitle (208ms)
+  ✓   74 bench/gen/pw/c03/Badge.spec.tsx:10:1 › Positive (212ms)
+  ✘   49 bench/gen/pw/c02/Input.spec.tsx:12:1 › WithError (2.3s)
+  ✓   76 bench/gen/pw/c02/TopBanner.spec.tsx:28:1 › Anatomy (216ms)
+  ✓   75 bench/gen/pw/c03/Accordion.spec.tsx:35:1 › Anatomy (251ms)
+  ✓   77 bench/gen/pw/c03/Badge.spec.tsx:14:1 › Anatomy (224ms)
+  ✓   78 bench/gen/pw/c03/Button.spec.tsx:5:1 › Primary (345ms)
+  ✓   79 bench/gen/pw/c03/Input.spec.tsx:5:1 › Default (359ms)
+  ✘   80 bench/gen/pw/c03/QuantityStepper.spec.tsx:5:1 › Default (364ms)
+  ✓   81 bench/gen/pw/c03/Button.spec.tsx:12:1 › Clear (226ms)
+  ✓   82 bench/gen/pw/c03/Input.spec.tsx:12:1 › WithError (295ms)
+  ✓   84 bench/gen/pw/c03/Button.spec.tsx:16:1 › Large (311ms)
+  ✓   83 bench/gen/pw/c02/Input.spec.tsx:21:1 › Disabled (298ms)
+  ✓   85 bench/gen/pw/c03/Input.spec.tsx:21:1 › Disabled (247ms)
+  ✓   86 bench/gen/pw/c03/Button.spec.tsx:20:1 › WithIcon (221ms)
+  ✓   87 bench/gen/pw/c02/Input.spec.tsx:25:1 › Anatomy (232ms)
+  ✓   88 bench/gen/pw/c03/Input.spec.tsx:25:1 › Anatomy (255ms)
+  ✓   89 bench/gen/pw/c03/Button.spec.tsx:24:1 › RoundIconOnly (309ms)
+  ✓   90 bench/gen/pw/c03/Review.spec.tsx:5:1 › VeryGood (339ms)
+  ✓   91 bench/gen/pw/c03/TopBanner.spec.tsx:6:1 › Default (362ms)
+  ✓   93 bench/gen/pw/c03/Button.spec.tsx:28:1 › Disabled (305ms)
+  ✓   92 bench/gen/pw/c03/QuantityStepper.spec.tsx:14:1 › AtMinimum (438ms)
+  ✓   94 bench/gen/pw/c03/Review.spec.tsx:10:1 › Excellent (281ms)
+  ✓   95 bench/gen/pw/c03/TopBanner.spec.tsx:11:1 › WithPhoto (308ms)
+  ✓   96 bench/gen/pw/c03/Button.spec.tsx:39:1 › TestThemeFillApplied (244ms)
+  ✓   98 bench/gen/pw/c03/Review.spec.tsx:15:1 › Adequate (225ms)
+  ✓   97 bench/gen/pw/c03/QuantityStepper.spec.tsx:20:1 › AtMaximum (317ms)
+  ✓   99 bench/gen/pw/c03/TopBanner.spec.tsx:18:1 › DeeperLevel (270ms)
+  ✓  100 bench/gen/pw/c03/Button.spec.tsx:47:1 › Anatomy (250ms)
+  ✓  101 bench/gen/pw/c03/Review.spec.tsx:19:1 › VeryPoor (243ms)
+  ✓  102 bench/gen/pw/c03/QuantityStepper.spec.tsx:26:1 › CustomRange (246ms)
+  ✓  103 bench/gen/pw/c03/TopBanner.spec.tsx:23:1 › WithoutTitle (250ms)
+  ✓  105 bench/gen/pw/c03/Review.spec.tsx:23:1 › NoReviews (269ms)
+  ✓  106 bench/gen/pw/c03/QuantityStepper.spec.tsx:32:1 › Anatomy (217ms)
+  ✓  104 bench/gen/pw/c04/Accordion.spec.tsx:6:1 › Default (381ms)
+  ✓  107 bench/gen/pw/c03/TopBanner.spec.tsx:28:1 › Anatomy (250ms)
+  ✓  108 bench/gen/pw/c03/Review.spec.tsx:28:1 › CustomColor (233ms)
+  ✓  110 bench/gen/pw/c04/Badge.spec.tsx:5:1 › Neutral (263ms)
+  ✓  109 bench/gen/pw/c04/Accordion.spec.tsx:19:1 › OpenMultiple (288ms)
+  ✓  111 bench/gen/pw/c04/Button.spec.tsx:5:1 › Primary (383ms)
+  ✓  112 bench/gen/pw/c03/Review.spec.tsx:32:1 › Anatomy (245ms)
+  ✓  114 bench/gen/pw/c04/Accordion.spec.tsx:25:1 › WithDisabledItem (257ms)
+  ✓  113 bench/gen/pw/c04/Badge.spec.tsx:10:1 › Positive (261ms)
+  ✓  115 bench/gen/pw/c04/Button.spec.tsx:12:1 › Clear (264ms)
+  ✓  116 bench/gen/pw/c04/Input.spec.tsx:5:1 › Default (317ms)
+  ✓  118 bench/gen/pw/c04/Badge.spec.tsx:14:1 › Anatomy (225ms)
+  ✓  117 bench/gen/pw/c04/Accordion.spec.tsx:35:1 › Anatomy (277ms)
+  ✓  119 bench/gen/pw/c04/Button.spec.tsx:16:1 › Large (280ms)
+  ✓  122 bench/gen/pw/c04/Review.spec.tsx:5:1 › VeryGood (253ms)
+  ✘  121 bench/gen/pw/c04/QuantityStepper.spec.tsx:5:1 › Default (326ms)
+  ✓  123 bench/gen/pw/c04/Button.spec.tsx:20:1 › WithIcon (242ms)
+  ✓  124 bench/gen/pw/c04/Review.spec.tsx:10:1 › Excellent (227ms)
+  ✓  125 bench/gen/pw/c04/Button.spec.tsx:24:1 › RoundIconOnly (195ms)
+  ✓  126 bench/gen/pw/c04/Review.spec.tsx:15:1 › Adequate (170ms)
+  ✓  127 bench/gen/pw/c04/Button.spec.tsx:28:1 › Disabled (252ms)
+  ✓  128 bench/gen/pw/c04/Review.spec.tsx:19:1 › VeryPoor (201ms)
+  ✓  130 bench/gen/pw/c04/Button.spec.tsx:39:1 › TestThemeFillApplied (238ms)
+  ✓  131 bench/gen/pw/c04/Review.spec.tsx:23:1 › NoReviews (257ms)
+  ✓  129 bench/gen/pw/c04/QuantityStepper.spec.tsx:14:1 › AtMinimum (280ms)
+  ✓  132 bench/gen/pw/c04/Button.spec.tsx:47:1 › Anatomy (197ms)
+  ✓  133 bench/gen/pw/c04/Review.spec.tsx:28:1 › CustomColor (203ms)
+  ✓  134 bench/gen/pw/c04/QuantityStepper.spec.tsx:20:1 › AtMaximum (275ms)
+  ✓  135 bench/gen/pw/c04/TopBanner.spec.tsx:6:1 › Default (233ms)
+  ✓  136 bench/gen/pw/c04/Review.spec.tsx:32:1 › Anatomy (192ms)
+  ✓  137 bench/gen/pw/c04/QuantityStepper.spec.tsx:26:1 › CustomRange (209ms)
+  ✓  138 bench/gen/pw/c04/TopBanner.spec.tsx:11:1 › WithPhoto (210ms)
+  ✓  139 bench/gen/pw/c05/Accordion.spec.tsx:6:1 › Default (312ms)
+  ✓  141 bench/gen/pw/c04/TopBanner.spec.tsx:18:1 › DeeperLevel (221ms)
+  ✓  140 bench/gen/pw/c04/QuantityStepper.spec.tsx:32:1 › Anatomy (225ms)
+  ✓  142 bench/gen/pw/c05/Accordion.spec.tsx:19:1 › OpenMultiple (197ms)
+  ✘  120 bench/gen/pw/c04/Input.spec.tsx:12:1 › WithError (2.2s)
+  ✓  143 bench/gen/pw/c04/TopBanner.spec.tsx:23:1 › WithoutTitle (234ms)
+  ✓  144 bench/gen/pw/c05/Badge.spec.tsx:5:1 › Neutral (266ms)
+  ✓  145 bench/gen/pw/c05/Accordion.spec.tsx:25:1 › WithDisabledItem (280ms)
+  ✓  146 bench/gen/pw/c04/TopBanner.spec.tsx:28:1 › Anatomy (191ms)
+  ✓  147 bench/gen/pw/c05/Badge.spec.tsx:10:1 › Positive (207ms)
+  ✓  148 bench/gen/pw/c05/Accordion.spec.tsx:35:1 › Anatomy (246ms)
+  ✓  149 bench/gen/pw/c05/Button.spec.tsx:5:1 › Primary (311ms)
+  ✓  150 bench/gen/pw/c05/Badge.spec.tsx:14:1 › Anatomy (251ms)
+  ✓  152 bench/gen/pw/c05/Button.spec.tsx:12:1 › Clear (269ms)
+  ✓  151 bench/gen/pw/c05/Input.spec.tsx:5:1 › Default (398ms)
+  ✓  154 bench/gen/pw/c05/Button.spec.tsx:16:1 › Large (241ms)
+  ✘  153 bench/gen/pw/c05/QuantityStepper.spec.tsx:5:1 › Default (424ms)
+  ✓  156 bench/gen/pw/c05/Input.spec.tsx:12:1 › WithError (285ms)
+  ✓  157 bench/gen/pw/c05/Button.spec.tsx:20:1 › WithIcon (241ms)
+  ✓  155 bench/gen/pw/c04/Input.spec.tsx:21:1 › Disabled (339ms)
+  ✓  158 bench/gen/pw/c05/Input.spec.tsx:21:1 › Disabled (240ms)
+  ✓  159 bench/gen/pw/c05/Button.spec.tsx:24:1 › RoundIconOnly (208ms)
+  ✓  160 bench/gen/pw/c04/Input.spec.tsx:25:1 › Anatomy (237ms)
+  ✓  161 bench/gen/pw/c05/Input.spec.tsx:25:1 › Anatomy (207ms)
+  ✓  162 bench/gen/pw/c05/Button.spec.tsx:28:1 › Disabled (292ms)
+  ✓  164 bench/gen/pw/c05/TopBanner.spec.tsx:6:1 › Default (250ms)
+  ✓  163 bench/gen/pw/c05/Review.spec.tsx:5:1 › VeryGood (310ms)
+  ✓  166 bench/gen/pw/c05/Button.spec.tsx:39:1 › TestThemeFillApplied (297ms)
+  ✓  167 bench/gen/pw/c05/TopBanner.spec.tsx:11:1 › WithPhoto (259ms)
+  ✓  168 bench/gen/pw/c05/Review.spec.tsx:10:1 › Excellent (239ms)
+  ✓  165 bench/gen/pw/c05/QuantityStepper.spec.tsx:14:1 › AtMinimum (340ms)
+  ✓  169 bench/gen/pw/c05/Button.spec.tsx:47:1 › Anatomy (232ms)
+  ✓  171 bench/gen/pw/c05/Review.spec.tsx:15:1 › Adequate (200ms)
+  ✓  170 bench/gen/pw/c05/TopBanner.spec.tsx:18:1 › DeeperLevel (254ms)
+  ✓  172 bench/gen/pw/c05/QuantityStepper.spec.tsx:20:1 › AtMaximum (318ms)
+  ✓  174 bench/gen/pw/c05/Review.spec.tsx:19:1 › VeryPoor (196ms)
+  ✓  173 bench/gen/pw/c06/Accordion.spec.tsx:6:1 › Default (354ms)
+  ✓  175 bench/gen/pw/c05/TopBanner.spec.tsx:23:1 › WithoutTitle (294ms)
+  ✓  176 bench/gen/pw/c05/QuantityStepper.spec.tsx:26:1 › CustomRange (215ms)
+  ✓  177 bench/gen/pw/c05/Review.spec.tsx:23:1 › NoReviews (316ms)
+  ✓  179 bench/gen/pw/c05/TopBanner.spec.tsx:28:1 › Anatomy (233ms)
+  ✓  178 bench/gen/pw/c06/Accordion.spec.tsx:19:1 › OpenMultiple (256ms)
+  ✓  180 bench/gen/pw/c05/QuantityStepper.spec.tsx:32:1 › Anatomy (221ms)
+  ✓  183 bench/gen/pw/c06/Accordion.spec.tsx:25:1 › WithDisabledItem (227ms)
+  ✓  181 bench/gen/pw/c05/Review.spec.tsx:28:1 › CustomColor (242ms)
+  ✓  182 bench/gen/pw/c06/Badge.spec.tsx:5:1 › Neutral (282ms)
+  ✓  184 bench/gen/pw/c06/Button.spec.tsx:5:1 › Primary (258ms)
+  ✓  186 bench/gen/pw/c05/Review.spec.tsx:32:1 › Anatomy (210ms)
+  ✓  185 bench/gen/pw/c06/Accordion.spec.tsx:35:1 › Anatomy (215ms)
+  ✓  187 bench/gen/pw/c06/Badge.spec.tsx:10:1 › Positive (259ms)
+  ✓  188 bench/gen/pw/c06/Button.spec.tsx:12:1 › Clear (290ms)
+  ✓  191 bench/gen/pw/c06/Badge.spec.tsx:14:1 › Anatomy (231ms)
+  ✓  190 bench/gen/pw/c06/Input.spec.tsx:5:1 › Default (361ms)
+  ✓  192 bench/gen/pw/c06/Button.spec.tsx:16:1 › Large (233ms)
+  ✘  189 bench/gen/pw/c06/QuantityStepper.spec.tsx:5:1 › Default (362ms)
+  ✓  195 bench/gen/pw/c06/Button.spec.tsx:20:1 › WithIcon (217ms)
+  ✓  193 bench/gen/pw/c06/Review.spec.tsx:5:1 › VeryGood (321ms)
+  ✓  196 bench/gen/pw/c06/Button.spec.tsx:24:1 › RoundIconOnly (178ms)
+  ✓  197 bench/gen/pw/c06/Review.spec.tsx:10:1 › Excellent (209ms)
+  ✓  198 bench/gen/pw/c06/Button.spec.tsx:28:1 › Disabled (242ms)
+  ✓  199 bench/gen/pw/c06/Review.spec.tsx:15:1 › Adequate (302ms)
+  ✓  201 bench/gen/pw/c06/Button.spec.tsx:39:1 › TestThemeFillApplied (229ms)
+  ✓  202 bench/gen/pw/c06/Review.spec.tsx:19:1 › VeryPoor (216ms)
+  ✓  200 bench/gen/pw/c06/QuantityStepper.spec.tsx:14:1 › AtMinimum (325ms)
+  ✓  203 bench/gen/pw/c06/Button.spec.tsx:47:1 › Anatomy (195ms)
+  ✓  204 bench/gen/pw/c06/Review.spec.tsx:23:1 › NoReviews (255ms)
+  ✓  205 bench/gen/pw/c06/QuantityStepper.spec.tsx:20:1 › AtMaximum (284ms)
+  ✓  206 bench/gen/pw/c06/TopBanner.spec.tsx:6:1 › Default (242ms)
+  ✓  207 bench/gen/pw/c06/Review.spec.tsx:28:1 › CustomColor (192ms)
+  ✓  208 bench/gen/pw/c06/QuantityStepper.spec.tsx:26:1 › CustomRange (214ms)
+  ✓  209 bench/gen/pw/c06/TopBanner.spec.tsx:11:1 › WithPhoto (223ms)
+  ✓  210 bench/gen/pw/c06/Review.spec.tsx:32:1 › Anatomy (193ms)
+  ✓  211 bench/gen/pw/c06/QuantityStepper.spec.tsx:32:1 › Anatomy (207ms)
+  ✓  212 bench/gen/pw/c06/TopBanner.spec.tsx:18:1 › DeeperLevel (198ms)
+  ✓  214 bench/gen/pw/c07/Badge.spec.tsx:5:1 › Neutral (242ms)
+  ✓  213 bench/gen/pw/c07/Accordion.spec.tsx:6:1 › Default (341ms)
+  ✓  215 bench/gen/pw/c06/TopBanner.spec.tsx:23:1 › WithoutTitle (234ms)
+  ✘  194 bench/gen/pw/c06/Input.spec.tsx:12:1 › WithError (2.2s)
+  ✓  217 bench/gen/pw/c07/Badge.spec.tsx:10:1 › Positive (215ms)
+  ✓  216 bench/gen/pw/c07/Accordion.spec.tsx:19:1 › OpenMultiple (225ms)
+  ✓  218 bench/gen/pw/c06/TopBanner.spec.tsx:28:1 › Anatomy (214ms)
+  ✓  219 bench/gen/pw/c07/Badge.spec.tsx:14:1 › Anatomy (238ms)
+  ✓  220 bench/gen/pw/c07/Accordion.spec.tsx:25:1 › WithDisabledItem (269ms)
+  ✓  221 bench/gen/pw/c07/Button.spec.tsx:5:1 › Primary (329ms)
+  ✓  223 bench/gen/pw/c07/Accordion.spec.tsx:35:1 › Anatomy (260ms)
+  ✓  224 bench/gen/pw/c07/Button.spec.tsx:12:1 › Clear (225ms)
+  ✓  222 bench/gen/pw/c07/Input.spec.tsx:5:1 › Default (397ms)
+  ✓  227 bench/gen/pw/c07/Button.spec.tsx:16:1 › Large (321ms)
+  ✓  226 bench/gen/pw/c06/Input.spec.tsx:21:1 › Disabled (260ms)
+  ✓  228 bench/gen/pw/c07/Input.spec.tsx:12:1 › WithError (312ms)
+  ✘  225 bench/gen/pw/c07/QuantityStepper.spec.tsx:5:1 › Default (386ms)
+  ✓  229 bench/gen/pw/c07/Button.spec.tsx:20:1 › WithIcon (233ms)
+  ✓  231 bench/gen/pw/c07/Input.spec.tsx:21:1 › Disabled (228ms)
+  ✓  230 bench/gen/pw/c06/Input.spec.tsx:25:1 › Anatomy (214ms)
+  ✓  232 bench/gen/pw/c07/Button.spec.tsx:24:1 › RoundIconOnly (217ms)
+  ✓  233 bench/gen/pw/c07/Input.spec.tsx:25:1 › Anatomy (241ms)
+  ✓  234 bench/gen/pw/c07/Review.spec.tsx:5:1 › VeryGood (248ms)
+  ✓  235 bench/gen/pw/c07/Button.spec.tsx:28:1 › Disabled (278ms)
+  ✓  236 bench/gen/pw/c07/TopBanner.spec.tsx:6:1 › Default (313ms)
+  ✓  237 bench/gen/pw/c07/Review.spec.tsx:10:1 › Excellent (293ms)
+  ✓  238 bench/gen/pw/c07/Button.spec.tsx:39:1 › TestThemeFillApplied (328ms)
+  ✓  240 bench/gen/pw/c07/TopBanner.spec.tsx:11:1 › WithPhoto (251ms)
+  ✓  241 bench/gen/pw/c07/Review.spec.tsx:15:1 › Adequate (224ms)
+  ✓  239 bench/gen/pw/c07/QuantityStepper.spec.tsx:14:1 › AtMinimum (392ms)
+  ✓  242 bench/gen/pw/c07/Button.spec.tsx:47:1 › Anatomy (251ms)
+  ✓  244 bench/gen/pw/c07/Review.spec.tsx:19:1 › VeryPoor (283ms)
+  ✓  243 bench/gen/pw/c07/TopBanner.spec.tsx:18:1 › DeeperLevel (333ms)
+  ✓  245 bench/gen/pw/c07/QuantityStepper.spec.tsx:20:1 › AtMaximum (275ms)
+  ✓  247 bench/gen/pw/c07/Review.spec.tsx:23:1 › NoReviews (305ms)
+  ✓  248 bench/gen/pw/c07/TopBanner.spec.tsx:23:1 › WithoutTitle (337ms)
+  ✓  246 bench/gen/pw/c08/Accordion.spec.tsx:6:1 › Default (447ms)
+  ✓  249 bench/gen/pw/c07/QuantityStepper.spec.tsx:26:1 › CustomRange (277ms)
+  ✓  250 bench/gen/pw/c07/Review.spec.tsx:28:1 › CustomColor (217ms)
+  ✓  251 bench/gen/pw/c07/TopBanner.spec.tsx:28:1 › Anatomy (257ms)
+  ✓  252 bench/gen/pw/c08/Accordion.spec.tsx:19:1 › OpenMultiple (283ms)
+  ✓  253 bench/gen/pw/c07/QuantityStepper.spec.tsx:32:1 › Anatomy (200ms)
+  ✓  254 bench/gen/pw/c07/Review.spec.tsx:32:1 › Anatomy (290ms)
+  ✓  255 bench/gen/pw/c08/Badge.spec.tsx:5:1 › Neutral (367ms)
+  ✓  256 bench/gen/pw/c08/Accordion.spec.tsx:25:1 › WithDisabledItem (383ms)
+  ✓  257 bench/gen/pw/c08/Button.spec.tsx:5:1 › Primary (401ms)
+  ✓  258 bench/gen/pw/c08/Input.spec.tsx:5:1 › Default (470ms)
+  ✓  259 bench/gen/pw/c08/Badge.spec.tsx:10:1 › Positive (344ms)
+  ✓  260 bench/gen/pw/c08/Accordion.spec.tsx:35:1 › Anatomy (314ms)
+  ✓  261 bench/gen/pw/c08/Button.spec.tsx:12:1 › Clear (287ms)
+  ✓  263 bench/gen/pw/c08/Badge.spec.tsx:14:1 › Anatomy (254ms)
+  ✓  265 bench/gen/pw/c08/Button.spec.tsx:16:1 › Large (213ms)
+  ✘  264 bench/gen/pw/c08/QuantityStepper.spec.tsx:5:1 › Default (359ms)
+  ✓  266 bench/gen/pw/c08/Button.spec.tsx:20:1 › WithIcon (214ms)
+  ✓  267 bench/gen/pw/c08/Review.spec.tsx:5:1 › VeryGood (247ms)
+  ✓  268 bench/gen/pw/c08/Button.spec.tsx:24:1 › RoundIconOnly (217ms)
+  ✓  269 bench/gen/pw/c08/Review.spec.tsx:10:1 › Excellent (242ms)
+  ✓  270 bench/gen/pw/c08/Button.spec.tsx:28:1 › Disabled (222ms)
+  ✓  271 bench/gen/pw/c08/Review.spec.tsx:15:1 › Adequate (212ms)
+  ✓  272 bench/gen/pw/c08/Button.spec.tsx:39:1 › TestThemeFillApplied (235ms)
+  ✓  274 bench/gen/pw/c08/Review.spec.tsx:19:1 › VeryPoor (249ms)
+  ✓  275 bench/gen/pw/c08/Button.spec.tsx:47:1 › Anatomy (190ms)
+  ✓  273 bench/gen/pw/c08/QuantityStepper.spec.tsx:14:1 › AtMinimum (334ms)
+  ✓  276 bench/gen/pw/c08/Review.spec.tsx:23:1 › NoReviews (288ms)
+  ✓  277 bench/gen/pw/c08/TopBanner.spec.tsx:6:1 › Default (273ms)
+  ✓  278 bench/gen/pw/c08/QuantityStepper.spec.tsx:20:1 › AtMaximum (255ms)
+  ✓  279 bench/gen/pw/c08/Review.spec.tsx:28:1 › CustomColor (230ms)
+  ✓  281 bench/gen/pw/c08/QuantityStepper.spec.tsx:26:1 › CustomRange (240ms)
+  ✓  280 bench/gen/pw/c08/TopBanner.spec.tsx:11:1 › WithPhoto (287ms)
+  ✓  282 bench/gen/pw/c08/Review.spec.tsx:32:1 › Anatomy (231ms)
+  ✓  283 bench/gen/pw/c08/QuantityStepper.spec.tsx:32:1 › Anatomy (245ms)
+  ✘  262 bench/gen/pw/c08/Input.spec.tsx:12:1 › WithError (2.3s)
+  ✓  284 bench/gen/pw/c08/TopBanner.spec.tsx:18:1 › DeeperLevel (313ms)
+  ✓  285 bench/gen/pw/c09/Accordion.spec.tsx:6:1 › Default (424ms)
+  ✓  286 bench/gen/pw/c09/Badge.spec.tsx:5:1 › Neutral (256ms)
+  ✓  287 bench/gen/pw/c08/TopBanner.spec.tsx:23:1 › WithoutTitle (269ms)
+  ✓  289 bench/gen/pw/c09/Badge.spec.tsx:10:1 › Positive (183ms)
+  ✓  288 bench/gen/pw/c09/Accordion.spec.tsx:19:1 › OpenMultiple (297ms)
+  ✓  290 bench/gen/pw/c08/TopBanner.spec.tsx:28:1 › Anatomy (228ms)
+  ✓  291 bench/gen/pw/c09/Badge.spec.tsx:14:1 › Anatomy (200ms)
+  ✓  292 bench/gen/pw/c09/Accordion.spec.tsx:25:1 › WithDisabledItem (277ms)
+  ✓  293 bench/gen/pw/c09/Button.spec.tsx:5:1 › Primary (419ms)
+  ✓  294 bench/gen/pw/c09/Input.spec.tsx:5:1 › Default (426ms)
+  ✓  296 bench/gen/pw/c09/Accordion.spec.tsx:35:1 › Anatomy (310ms)
+  ✓  295 bench/gen/pw/c08/Input.spec.tsx:21:1 › Disabled (321ms)
+  ✓  297 bench/gen/pw/c09/Button.spec.tsx:12:1 › Clear (243ms)
+  ✓  298 bench/gen/pw/c09/Input.spec.tsx:12:1 › WithError (356ms)
+  ✓  300 bench/gen/pw/c08/Input.spec.tsx:25:1 › Anatomy (269ms)
+  ✓  301 bench/gen/pw/c09/Button.spec.tsx:16:1 › Large (311ms)
+  ✘  299 bench/gen/pw/c09/QuantityStepper.spec.tsx:5:1 › Default (381ms)
+  ✓  304 bench/gen/pw/c09/Button.spec.tsx:20:1 › WithIcon (205ms)
+  ✓  302 bench/gen/pw/c09/Input.spec.tsx:21:1 › Disabled (279ms)
+  ✓  303 bench/gen/pw/c09/Review.spec.tsx:5:1 › VeryGood (279ms)
+  ✓  306 bench/gen/pw/c09/Input.spec.tsx:25:1 › Anatomy (239ms)
+  ✓  305 bench/gen/pw/c09/Button.spec.tsx:24:1 › RoundIconOnly (242ms)
+  ✓  307 bench/gen/pw/c09/Review.spec.tsx:10:1 › Excellent (291ms)
+  ✓  308 bench/gen/pw/c09/Button.spec.tsx:28:1 › Disabled (247ms)
+  ✓  309 bench/gen/pw/c09/TopBanner.spec.tsx:6:1 › Default (236ms)
+  ✓  310 bench/gen/pw/c09/Review.spec.tsx:15:1 › Adequate (164ms)
+  ✓  311 bench/gen/pw/c09/Button.spec.tsx:39:1 › TestThemeFillApplied (268ms)
+  ✓  312 bench/gen/pw/c09/TopBanner.spec.tsx:11:1 › WithPhoto (276ms)
+  ✓  313 bench/gen/pw/c09/Review.spec.tsx:19:1 › VeryPoor (257ms)
+  ✓  314 bench/gen/pw/c09/QuantityStepper.spec.tsx:14:1 › AtMinimum (324ms)
+  ✓  315 bench/gen/pw/c09/Button.spec.tsx:47:1 › Anatomy (227ms)
+  ✓  316 bench/gen/pw/c09/TopBanner.spec.tsx:18:1 › DeeperLevel (247ms)
+  ✓  317 bench/gen/pw/c09/Review.spec.tsx:23:1 › NoReviews (247ms)
+  ✓  318 bench/gen/pw/c09/QuantityStepper.spec.tsx:20:1 › AtMaximum (263ms)
+  ✓  320 bench/gen/pw/c09/TopBanner.spec.tsx:23:1 › WithoutTitle (243ms)
+  ✓  321 bench/gen/pw/c09/Review.spec.tsx:28:1 › CustomColor (246ms)
+  ✓  319 bench/gen/pw/c10/Accordion.spec.tsx:6:1 › Default (339ms)
+  ✓  322 bench/gen/pw/c09/QuantityStepper.spec.tsx:26:1 › CustomRange (228ms)
+  ✓  323 bench/gen/pw/c09/TopBanner.spec.tsx:28:1 › Anatomy (237ms)
+  ✓  324 bench/gen/pw/c09/Review.spec.tsx:32:1 › Anatomy (238ms)
+  ✓  325 bench/gen/pw/c10/Accordion.spec.tsx:19:1 › OpenMultiple (229ms)
+  ✓  326 bench/gen/pw/c09/QuantityStepper.spec.tsx:32:1 › Anatomy (268ms)
+  ✓  327 bench/gen/pw/c10/Badge.spec.tsx:5:1 › Neutral (353ms)
+  ✓  329 bench/gen/pw/c10/Button.spec.tsx:5:1 › Primary (375ms)
+  ✓  328 bench/gen/pw/c10/Accordion.spec.tsx:25:1 › WithDisabledItem (379ms)
+  ✓  331 bench/gen/pw/c10/Badge.spec.tsx:10:1 › Positive (224ms)
+  ✓  330 bench/gen/pw/c10/Input.spec.tsx:5:1 › Default (333ms)
+  ✓  333 bench/gen/pw/c10/Accordion.spec.tsx:35:1 › Anatomy (307ms)
+  ✓  332 bench/gen/pw/c10/Button.spec.tsx:12:1 › Clear (309ms)
+  ✓  334 bench/gen/pw/c10/Badge.spec.tsx:14:1 › Anatomy (228ms)
+  ✓  335 bench/gen/pw/c10/Input.spec.tsx:12:1 › WithError (291ms)
+  ✓  336 bench/gen/pw/c10/Button.spec.tsx:16:1 › Large (249ms)
+  ✓  338 bench/gen/pw/c10/Review.spec.tsx:5:1 › VeryGood (291ms)
+  ✘  337 bench/gen/pw/c10/QuantityStepper.spec.tsx:5:1 › Default (360ms)
+  ✓  339 bench/gen/pw/c10/Input.spec.tsx:21:1 › Disabled (284ms)
+  ✓  340 bench/gen/pw/c10/Button.spec.tsx:20:1 › WithIcon (247ms)
+  ✓  341 bench/gen/pw/c10/Review.spec.tsx:10:1 › Excellent (302ms)
+  ✓  342 bench/gen/pw/c10/Input.spec.tsx:25:1 › Anatomy (205ms)
+  ✓  343 bench/gen/pw/c10/Button.spec.tsx:24:1 › RoundIconOnly (272ms)
+  ✓  344 bench/gen/pw/c10/Review.spec.tsx:15:1 › Adequate (230ms)
+  ✓  345 bench/gen/pw/c10/TopBanner.spec.tsx:6:1 › Default (289ms)
+  ✓  346 bench/gen/pw/c10/Button.spec.tsx:28:1 › Disabled (281ms)
+  ✓  347 bench/gen/pw/c10/Review.spec.tsx:19:1 › VeryPoor (238ms)
+  ✓  348 bench/gen/pw/c10/TopBanner.spec.tsx:11:1 › WithPhoto (271ms)
+  ✓  350 bench/gen/pw/c10/Button.spec.tsx:39:1 › TestThemeFillApplied (323ms)
+  ✓  351 bench/gen/pw/c10/Review.spec.tsx:23:1 › NoReviews (311ms)
+  ✓  352 bench/gen/pw/c10/TopBanner.spec.tsx:18:1 › DeeperLevel (276ms)
+  ✓  349 bench/gen/pw/c10/QuantityStepper.spec.tsx:14:1 › AtMinimum (409ms)
+  ✓  353 bench/gen/pw/c10/Button.spec.tsx:47:1 › Anatomy (234ms)
+  ✓  354 bench/gen/pw/c10/Review.spec.tsx:28:1 › CustomColor (250ms)
+  ✓  355 bench/gen/pw/c10/TopBanner.spec.tsx:23:1 › WithoutTitle (371ms)
+  ✓  358 bench/gen/pw/c10/Review.spec.tsx:32:1 › Anatomy (224ms)
+  ✓  356 bench/gen/pw/c10/QuantityStepper.spec.tsx:20:1 › AtMaximum (363ms)
+  ✓  357 bench/gen/pw/c11/Accordion.spec.tsx:6:1 › Default (443ms)
+  ✓  359 bench/gen/pw/c10/TopBanner.spec.tsx:28:1 › Anatomy (225ms)
+  ✓  360 bench/gen/pw/c11/Badge.spec.tsx:5:1 › Neutral (318ms)
+  ✓  361 bench/gen/pw/c10/QuantityStepper.spec.tsx:26:1 › CustomRange (264ms)
+  ✓  362 bench/gen/pw/c11/Accordion.spec.tsx:19:1 › OpenMultiple (254ms)
+  ✓  363 bench/gen/pw/c11/Button.spec.tsx:5:1 › Primary (363ms)
+  ✓  365 bench/gen/pw/c10/QuantityStepper.spec.tsx:32:1 › Anatomy (247ms)
+  ✓  364 bench/gen/pw/c11/Badge.spec.tsx:10:1 › Positive (308ms)
+  ✓  366 bench/gen/pw/c11/Accordion.spec.tsx:25:1 › WithDisabledItem (240ms)
+  ✓  367 bench/gen/pw/c11/Button.spec.tsx:12:1 › Clear (219ms)
+  ✓  369 bench/gen/pw/c11/Badge.spec.tsx:14:1 › Anatomy (288ms)
+  ✓  370 bench/gen/pw/c11/Accordion.spec.tsx:35:1 › Anatomy (278ms)
+  ✓  368 bench/gen/pw/c11/Input.spec.tsx:5:1 › Default (388ms)
+  ✓  371 bench/gen/pw/c11/Button.spec.tsx:16:1 › Large (272ms)
+  ✓  373 bench/gen/pw/c11/Review.spec.tsx:5:1 › VeryGood (316ms)
+  ✓  375 bench/gen/pw/c11/Button.spec.tsx:20:1 › WithIcon (254ms)
+  ✘  372 bench/gen/pw/c11/QuantityStepper.spec.tsx:5:1 › Default (386ms)
+  ✓  376 bench/gen/pw/c11/Review.spec.tsx:10:1 › Excellent (196ms)
+  ✓  377 bench/gen/pw/c11/Button.spec.tsx:24:1 › RoundIconOnly (186ms)
+  ✓  378 bench/gen/pw/c11/Review.spec.tsx:15:1 › Adequate (219ms)
+  ✓  379 bench/gen/pw/c11/Button.spec.tsx:28:1 › Disabled (224ms)
+  ✓  380 bench/gen/pw/c11/Review.spec.tsx:19:1 › VeryPoor (196ms)
+  ✓  381 bench/gen/pw/c11/Button.spec.tsx:39:1 › TestThemeFillApplied (214ms)
+  ✓  383 bench/gen/pw/c11/Review.spec.tsx:23:1 › NoReviews (195ms)
+  ✓  384 bench/gen/pw/c11/Button.spec.tsx:47:1 › Anatomy (209ms)
+  ✓  385 bench/gen/pw/c11/Review.spec.tsx:28:1 › CustomColor (195ms)
+  ✓  382 bench/gen/pw/c11/QuantityStepper.spec.tsx:14:1 › AtMinimum (320ms)
+  ✓  386 bench/gen/pw/c11/TopBanner.spec.tsx:6:1 › Default (268ms)
+  ✓  387 bench/gen/pw/c11/Review.spec.tsx:32:1 › Anatomy (208ms)
+  ✓  388 bench/gen/pw/c11/QuantityStepper.spec.tsx:20:1 › AtMaximum (347ms)
+  ✓  389 bench/gen/pw/c11/TopBanner.spec.tsx:11:1 › WithPhoto (279ms)
+  ✓  391 bench/gen/pw/c11/QuantityStepper.spec.tsx:26:1 › CustomRange (199ms)
+  ✓  390 bench/gen/pw/c12/Accordion.spec.tsx:6:1 › Default (381ms)
+  ✓  392 bench/gen/pw/c11/TopBanner.spec.tsx:18:1 › DeeperLevel (225ms)
+  ✓  393 bench/gen/pw/c11/QuantityStepper.spec.tsx:32:1 › Anatomy (246ms)
+  ✓  395 bench/gen/pw/c11/TopBanner.spec.tsx:23:1 › WithoutTitle (217ms)
+  ✓  394 bench/gen/pw/c12/Accordion.spec.tsx:19:1 › OpenMultiple (241ms)
+  ✘  374 bench/gen/pw/c11/Input.spec.tsx:12:1 › WithError (2.3s)
+  ✓  397 bench/gen/pw/c11/TopBanner.spec.tsx:28:1 › Anatomy (188ms)
+  ✓  396 bench/gen/pw/c12/Badge.spec.tsx:5:1 › Neutral (235ms)
+  ✓  398 bench/gen/pw/c12/Accordion.spec.tsx:25:1 › WithDisabledItem (270ms)
+  ✓  400 bench/gen/pw/c12/Badge.spec.tsx:10:1 › Positive (184ms)
+  ✓  401 bench/gen/pw/c12/Accordion.spec.tsx:35:1 › Anatomy (242ms)
+  ✓  399 bench/gen/pw/c12/Button.spec.tsx:5:1 › Primary (350ms)
+  ✓  402 bench/gen/pw/c12/Badge.spec.tsx:14:1 › Anatomy (209ms)
+  ✓  404 bench/gen/pw/c12/Button.spec.tsx:12:1 › Clear (267ms)
+  ✓  403 bench/gen/pw/c12/Input.spec.tsx:5:1 › Default (415ms)
+  ✘  405 bench/gen/pw/c12/QuantityStepper.spec.tsx:5:1 › Default (319ms)
+  ✓  407 bench/gen/pw/c12/Button.spec.tsx:16:1 › Large (306ms)
+  ✓  406 bench/gen/pw/c11/Input.spec.tsx:21:1 › Disabled (323ms)
+  ✓  408 bench/gen/pw/c12/Input.spec.tsx:12:1 › WithError (272ms)
+  ✓  409 bench/gen/pw/c12/Button.spec.tsx:20:1 › WithIcon (239ms)
+  ✓  410 bench/gen/pw/c11/Input.spec.tsx:25:1 › Anatomy (265ms)
+  ✓  411 bench/gen/pw/c12/Input.spec.tsx:21:1 › Disabled (231ms)
+  ✓  412 bench/gen/pw/c12/Button.spec.tsx:24:1 › RoundIconOnly (271ms)
+  ✓  413 bench/gen/pw/c12/Review.spec.tsx:5:1 › VeryGood (241ms)
+  ✓  414 bench/gen/pw/c12/Input.spec.tsx:25:1 › Anatomy (260ms)
+  ✓  415 bench/gen/pw/c12/Button.spec.tsx:28:1 › Disabled (314ms)
+  ✓  416 bench/gen/pw/c12/Review.spec.tsx:10:1 › Excellent (246ms)
+  ✓  417 bench/gen/pw/c12/TopBanner.spec.tsx:6:1 › Default (257ms)
+  ✓  420 bench/gen/pw/c12/Review.spec.tsx:15:1 › Adequate (228ms)
+  ✓  418 bench/gen/pw/c12/QuantityStepper.spec.tsx:14:1 › AtMinimum (382ms)
+  ✓  419 bench/gen/pw/c12/Button.spec.tsx:39:1 › TestThemeFillApplied (332ms)
+  ✓  421 bench/gen/pw/c12/TopBanner.spec.tsx:11:1 › WithPhoto (300ms)
+  ✓  422 bench/gen/pw/c12/Review.spec.tsx:19:1 › VeryPoor (256ms)
+  ✓  424 bench/gen/pw/c12/Button.spec.tsx:47:1 › Anatomy (218ms)
+  ✓  423 bench/gen/pw/c12/QuantityStepper.spec.tsx:20:1 › AtMaximum (278ms)
+  ✓  425 bench/gen/pw/c12/TopBanner.spec.tsx:18:1 › DeeperLevel (277ms)
+  ✓  426 bench/gen/pw/c12/Review.spec.tsx:23:1 › NoReviews (229ms)
+  ✓  429 bench/gen/pw/c12/TopBanner.spec.tsx:23:1 › WithoutTitle (213ms)
+  ✓  428 bench/gen/pw/c12/QuantityStepper.spec.tsx:26:1 › CustomRange (240ms)
+  ✓  427 bench/gen/pw/c13/Accordion.spec.tsx:6:1 › Default (371ms)
+  ✓  430 bench/gen/pw/c12/Review.spec.tsx:28:1 › CustomColor (207ms)
+  ✓  431 bench/gen/pw/c12/TopBanner.spec.tsx:28:1 › Anatomy (211ms)
+  ✓  432 bench/gen/pw/c12/QuantityStepper.spec.tsx:32:1 › Anatomy (235ms)
+  ✓  433 bench/gen/pw/c13/Accordion.spec.tsx:19:1 › OpenMultiple (272ms)
+  ✓  434 bench/gen/pw/c12/Review.spec.tsx:32:1 › Anatomy (220ms)
+  ✓  435 bench/gen/pw/c13/Badge.spec.tsx:5:1 › Neutral (246ms)
+  ✓  436 bench/gen/pw/c13/Button.spec.tsx:5:1 › Primary (314ms)
+  ✓  437 bench/gen/pw/c13/Accordion.spec.tsx:25:1 › WithDisabledItem (262ms)
+  ✓  439 bench/gen/pw/c13/Badge.spec.tsx:10:1 › Positive (251ms)
+  ✓  438 bench/gen/pw/c13/Input.spec.tsx:5:1 › Default (407ms)
+  ✓  440 bench/gen/pw/c13/Button.spec.tsx:12:1 › Clear (242ms)
+  ✓  441 bench/gen/pw/c13/Accordion.spec.tsx:35:1 › Anatomy (222ms)
+  ✓  442 bench/gen/pw/c13/Badge.spec.tsx:14:1 › Anatomy (205ms)
+  ✓  444 bench/gen/pw/c13/Button.spec.tsx:16:1 › Large (238ms)
+  ✓  446 bench/gen/pw/c13/Review.spec.tsx:5:1 › VeryGood (287ms)
+  ✓  447 bench/gen/pw/c13/Button.spec.tsx:20:1 › WithIcon (182ms)
+  ✘  445 bench/gen/pw/c13/QuantityStepper.spec.tsx:5:1 › Default (333ms)
+  ✓  449 bench/gen/pw/c13/Button.spec.tsx:24:1 › RoundIconOnly (151ms)
+  ✓  448 bench/gen/pw/c13/Review.spec.tsx:10:1 › Excellent (212ms)
+  ✓  451 bench/gen/pw/c13/Review.spec.tsx:15:1 › Adequate (186ms)
+  ✓  450 bench/gen/pw/c13/Button.spec.tsx:28:1 › Disabled (234ms)
+  ✓  452 bench/gen/pw/c13/Review.spec.tsx:19:1 › VeryPoor (186ms)
+  ✓  453 bench/gen/pw/c13/Button.spec.tsx:39:1 › TestThemeFillApplied (212ms)
+  ✓  455 bench/gen/pw/c13/Review.spec.tsx:23:1 › NoReviews (222ms)
+  ✓  456 bench/gen/pw/c13/Button.spec.tsx:47:1 › Anatomy (220ms)
+  ✓  454 bench/gen/pw/c13/QuantityStepper.spec.tsx:14:1 › AtMinimum (317ms)
+  ✓  457 bench/gen/pw/c13/Review.spec.tsx:28:1 › CustomColor (249ms)
+  ✓  458 bench/gen/pw/c13/TopBanner.spec.tsx:6:1 › Default (209ms)
+  ✓  459 bench/gen/pw/c13/QuantityStepper.spec.tsx:20:1 › AtMaximum (242ms)
+  ✓  460 bench/gen/pw/c13/Review.spec.tsx:32:1 › Anatomy (187ms)
+  ✓  461 bench/gen/pw/c13/TopBanner.spec.tsx:11:1 › WithPhoto (257ms)
+  ✓  462 bench/gen/pw/c13/QuantityStepper.spec.tsx:26:1 › CustomRange (207ms)
+  ✓  464 bench/gen/pw/c13/TopBanner.spec.tsx:18:1 › DeeperLevel (195ms)
+  ✓  463 bench/gen/pw/c14/Accordion.spec.tsx:6:1 › Default (305ms)
+  ✓  465 bench/gen/pw/c13/QuantityStepper.spec.tsx:32:1 › Anatomy (143ms)
+  ✓  466 bench/gen/pw/c13/TopBanner.spec.tsx:23:1 › WithoutTitle (221ms)
+  ✘  443 bench/gen/pw/c13/Input.spec.tsx:12:1 › WithError (2.2s)
+  ✓  467 bench/gen/pw/c14/Accordion.spec.tsx:19:1 › OpenMultiple (206ms)
+  ✓  468 bench/gen/pw/c14/Badge.spec.tsx:5:1 › Neutral (236ms)
+  ✓  469 bench/gen/pw/c13/TopBanner.spec.tsx:28:1 › Anatomy (194ms)
+  ✓  470 bench/gen/pw/c14/Accordion.spec.tsx:25:1 › WithDisabledItem (236ms)
+  ✓  471 bench/gen/pw/c14/Badge.spec.tsx:10:1 › Positive (191ms)
+  ✓  473 bench/gen/pw/c14/Accordion.spec.tsx:35:1 › Anatomy (233ms)
+  ✓  474 bench/gen/pw/c14/Badge.spec.tsx:14:1 › Anatomy (200ms)
+  ✓  472 bench/gen/pw/c14/Button.spec.tsx:5:1 › Primary (369ms)
+  ✓  477 bench/gen/pw/c14/Button.spec.tsx:12:1 › Clear (260ms)
+  ✓  475 bench/gen/pw/c14/Input.spec.tsx:5:1 › Default (358ms)
+  ✘  476 bench/gen/pw/c14/QuantityStepper.spec.tsx:5:1 › Default (383ms)
+  ✓  479 bench/gen/pw/c14/Button.spec.tsx:16:1 › Large (273ms)
+  ✓  478 bench/gen/pw/c13/Input.spec.tsx:21:1 › Disabled (399ms)
+  ✓  480 bench/gen/pw/c14/Input.spec.tsx:12:1 › WithError (303ms)
+  ✓  481 bench/gen/pw/c14/Button.spec.tsx:20:1 › WithIcon (260ms)
+  ✓  483 bench/gen/pw/c14/Input.spec.tsx:21:1 › Disabled (227ms)
+  ✓  482 bench/gen/pw/c13/Input.spec.tsx:25:1 › Anatomy (256ms)
+  ✓  484 bench/gen/pw/c14/Button.spec.tsx:24:1 › RoundIconOnly (260ms)
+  ✓  485 bench/gen/pw/c14/Input.spec.tsx:25:1 › Anatomy (290ms)
+  ✓  486 bench/gen/pw/c14/Review.spec.tsx:5:1 › VeryGood (344ms)
+  ✓  487 bench/gen/pw/c14/Button.spec.tsx:28:1 › Disabled (275ms)
+  ✓  488 bench/gen/pw/c14/TopBanner.spec.tsx:6:1 › Default (280ms)
+  ✓  490 bench/gen/pw/c14/Review.spec.tsx:10:1 › Excellent (242ms)
+  ✓  491 bench/gen/pw/c14/Button.spec.tsx:39:1 › TestThemeFillApplied (269ms)
+  ✓  492 bench/gen/pw/c14/TopBanner.spec.tsx:11:1 › WithPhoto (268ms)
+  ✓  489 bench/gen/pw/c14/QuantityStepper.spec.tsx:14:1 › AtMinimum (388ms)
+  ✓  493 bench/gen/pw/c14/Review.spec.tsx:15:1 › Adequate (204ms)
+  ✓  494 bench/gen/pw/c14/Button.spec.tsx:47:1 › Anatomy (241ms)
+  ✓  497 bench/gen/pw/c14/Review.spec.tsx:19:1 › VeryPoor (227ms)
+  ✓  495 bench/gen/pw/c14/TopBanner.spec.tsx:18:1 › DeeperLevel (306ms)
+  ✓  496 bench/gen/pw/c14/QuantityStepper.spec.tsx:20:1 › AtMaximum (321ms)
+  ✓  499 bench/gen/pw/c14/Review.spec.tsx:23:1 › NoReviews (237ms)
+  ✓  500 bench/gen/pw/c14/TopBanner.spec.tsx:23:1 › WithoutTitle (231ms)
+  ✓  501 bench/gen/pw/c14/QuantityStepper.spec.tsx:26:1 › CustomRange (246ms)
+  ✓  498 bench/gen/pw/c15/Accordion.spec.tsx:6:1 › Default (450ms)
+  ✓  502 bench/gen/pw/c14/Review.spec.tsx:28:1 › CustomColor (243ms)
+  ✓  503 bench/gen/pw/c14/TopBanner.spec.tsx:28:1 › Anatomy (222ms)
+  ✓  504 bench/gen/pw/c14/QuantityStepper.spec.tsx:32:1 › Anatomy (210ms)
+  ✓  505 bench/gen/pw/c15/Accordion.spec.tsx:19:1 › OpenMultiple (228ms)
+  ✓  506 bench/gen/pw/c14/Review.spec.tsx:32:1 › Anatomy (225ms)
+  ✓  507 bench/gen/pw/c15/Badge.spec.tsx:5:1 › Neutral (292ms)
+  ✓  508 bench/gen/pw/c15/Button.spec.tsx:5:1 › Primary (294ms)
+  ✓  509 bench/gen/pw/c15/Accordion.spec.tsx:25:1 › WithDisabledItem (309ms)
+  ✓  511 bench/gen/pw/c15/Badge.spec.tsx:10:1 › Positive (263ms)
+  ✓  512 bench/gen/pw/c15/Button.spec.tsx:12:1 › Clear (263ms)
+  ✓  513 bench/gen/pw/c15/Accordion.spec.tsx:35:1 › Anatomy (285ms)
+  ✓  510 bench/gen/pw/c15/Input.spec.tsx:5:1 › Default (476ms)
+  ✓  514 bench/gen/pw/c15/Badge.spec.tsx:14:1 › Anatomy (238ms)
+  ✓  515 bench/gen/pw/c15/Button.spec.tsx:16:1 › Large (266ms)
+  ✓  518 bench/gen/pw/c15/Review.spec.tsx:5:1 › VeryGood (262ms)
+  ✘  516 bench/gen/pw/c15/QuantityStepper.spec.tsx:5:1 › Default (352ms)
+  ✓  519 bench/gen/pw/c15/Button.spec.tsx:20:1 › WithIcon (238ms)
+  ✓  520 bench/gen/pw/c15/Review.spec.tsx:10:1 › Excellent (221ms)
+  ✓  521 bench/gen/pw/c15/Button.spec.tsx:24:1 › RoundIconOnly (173ms)
+  ✓  522 bench/gen/pw/c15/Review.spec.tsx:15:1 › Adequate (148ms)
+  ✓  523 bench/gen/pw/c15/Button.spec.tsx:28:1 › Disabled (225ms)
+  ✓  524 bench/gen/pw/c15/Review.spec.tsx:19:1 › VeryPoor (192ms)
+  ✓  525 bench/gen/pw/c15/Button.spec.tsx:39:1 › TestThemeFillApplied (235ms)
+  ✓  527 bench/gen/pw/c15/Review.spec.tsx:23:1 › NoReviews (214ms)
+  ✓  528 bench/gen/pw/c15/Button.spec.tsx:47:1 › Anatomy (178ms)
+  ✓  526 bench/gen/pw/c15/QuantityStepper.spec.tsx:14:1 › AtMinimum (322ms)
+  ✓  529 bench/gen/pw/c15/Review.spec.tsx:28:1 › CustomColor (177ms)
+  ✓  530 bench/gen/pw/c15/TopBanner.spec.tsx:6:1 › Default (251ms)
+  ✓  531 bench/gen/pw/c15/QuantityStepper.spec.tsx:20:1 › AtMaximum (281ms)
+  ✓  532 bench/gen/pw/c15/Review.spec.tsx:32:1 › Anatomy (231ms)
+  ✓  533 bench/gen/pw/c15/TopBanner.spec.tsx:11:1 › WithPhoto (255ms)
+  ✓  534 bench/gen/pw/c15/QuantityStepper.spec.tsx:26:1 › CustomRange (171ms)
+  ✓  535 bench/gen/pw/c16/Accordion.spec.tsx:6:1 › Default (314ms)
+  ✓  537 bench/gen/pw/c15/QuantityStepper.spec.tsx:32:1 › Anatomy (220ms)
+  ✓  536 bench/gen/pw/c15/TopBanner.spec.tsx:18:1 › DeeperLevel (253ms)
+  ✓  538 bench/gen/pw/c16/Accordion.spec.tsx:19:1 › OpenMultiple (230ms)
+  ✓  540 bench/gen/pw/c15/TopBanner.spec.tsx:23:1 › WithoutTitle (210ms)
+  ✓  539 bench/gen/pw/c16/Badge.spec.tsx:5:1 › Neutral (218ms)
+  ✘  517 bench/gen/pw/c15/Input.spec.tsx:12:1 › WithError (2.3s)
+  ✓  541 bench/gen/pw/c16/Accordion.spec.tsx:25:1 › WithDisabledItem (213ms)
+  ✓  542 bench/gen/pw/c15/TopBanner.spec.tsx:28:1 › Anatomy (205ms)
+  ✓  543 bench/gen/pw/c16/Badge.spec.tsx:10:1 › Positive (201ms)
+  ✓  544 bench/gen/pw/c16/Accordion.spec.tsx:35:1 › Anatomy (258ms)
+  ✓  545 bench/gen/pw/c16/Badge.spec.tsx:14:1 › Anatomy (250ms)
+  ✓  546 bench/gen/pw/c16/Button.spec.tsx:5:1 › Primary (282ms)
+  ✓  549 bench/gen/pw/c16/Button.spec.tsx:12:1 › Clear (219ms)
+  ✓  547 bench/gen/pw/c16/Input.spec.tsx:5:1 › Default (334ms)
+  ✘  548 bench/gen/pw/c16/QuantityStepper.spec.tsx:5:1 › Default (409ms)
+  ✓  551 bench/gen/pw/c16/Button.spec.tsx:16:1 › Large (245ms)
+  ✓  550 bench/gen/pw/c15/Input.spec.tsx:21:1 › Disabled (294ms)
+  ✓  552 bench/gen/pw/c16/Input.spec.tsx:12:1 › WithError (319ms)
+  ✓  553 bench/gen/pw/c16/Button.spec.tsx:20:1 › WithIcon (200ms)
+  ✓  554 bench/gen/pw/c15/Input.spec.tsx:25:1 › Anatomy (223ms)
+  ✓  555 bench/gen/pw/c16/Input.spec.tsx:21:1 › Disabled (221ms)
+  ✓  556 bench/gen/pw/c16/Button.spec.tsx:24:1 › RoundIconOnly (193ms)
+  ✓  558 bench/gen/pw/c16/Input.spec.tsx:25:1 › Anatomy (194ms)
+  ✓  557 bench/gen/pw/c16/Review.spec.tsx:5:1 › VeryGood (280ms)
+  ✓  559 bench/gen/pw/c16/Button.spec.tsx:28:1 › Disabled (266ms)
+  ✓  560 bench/gen/pw/c16/TopBanner.spec.tsx:6:1 › Default (279ms)
+  ✓  561 bench/gen/pw/c16/Review.spec.tsx:10:1 › Excellent (231ms)
+  ✓  563 bench/gen/pw/c16/Button.spec.tsx:39:1 › TestThemeFillApplied (295ms)
+  ✓  564 bench/gen/pw/c16/TopBanner.spec.tsx:11:1 › WithPhoto (290ms)
+  ✓  565 bench/gen/pw/c16/Review.spec.tsx:15:1 › Adequate (253ms)
+  ✓  562 bench/gen/pw/c16/QuantityStepper.spec.tsx:14:1 › AtMinimum (334ms)
+  ✓  566 bench/gen/pw/c16/Button.spec.tsx:47:1 › Anatomy (216ms)
+  ✓  568 bench/gen/pw/c16/Review.spec.tsx:19:1 › VeryPoor (194ms)
+  ✓  567 bench/gen/pw/c16/TopBanner.spec.tsx:18:1 › DeeperLevel (266ms)
+  ✓  569 bench/gen/pw/c16/QuantityStepper.spec.tsx:20:1 › AtMaximum (333ms)
+  ✓  571 bench/gen/pw/c16/Review.spec.tsx:23:1 › NoReviews (231ms)
+  ✓  570 bench/gen/pw/c17/Accordion.spec.tsx:6:1 › Default (363ms)
+  ✓  572 bench/gen/pw/c16/TopBanner.spec.tsx:23:1 › WithoutTitle (246ms)
+  ✓  573 bench/gen/pw/c16/QuantityStepper.spec.tsx:26:1 › CustomRange (198ms)
+  ✓  574 bench/gen/pw/c16/Review.spec.tsx:28:1 › CustomColor (210ms)
+  ✓  576 bench/gen/pw/c16/TopBanner.spec.tsx:28:1 › Anatomy (231ms)
+  ✓  575 bench/gen/pw/c17/Accordion.spec.tsx:19:1 › OpenMultiple (289ms)
+  ✓  577 bench/gen/pw/c16/QuantityStepper.spec.tsx:32:1 › Anatomy (230ms)
+  ✓  578 bench/gen/pw/c16/Review.spec.tsx:32:1 › Anatomy (202ms)
+  ✓  579 bench/gen/pw/c17/Badge.spec.tsx:5:1 › Neutral (275ms)
+  ✓  580 bench/gen/pw/c17/Accordion.spec.tsx:25:1 › WithDisabledItem (289ms)
+  ✓  581 bench/gen/pw/c17/Button.spec.tsx:5:1 › Primary (348ms)
+  ✓  583 bench/gen/pw/c17/Badge.spec.tsx:10:1 › Positive (198ms)
+  ✓  582 bench/gen/pw/c17/Input.spec.tsx:5:1 › Default (354ms)
+  ✓  584 bench/gen/pw/c17/Accordion.spec.tsx:35:1 › Anatomy (262ms)
+  ✓  585 bench/gen/pw/c17/Button.spec.tsx:12:1 › Clear (186ms)
+  ✓  587 bench/gen/pw/c17/Input.spec.tsx:12:1 › WithError (268ms)
+  ✓  586 bench/gen/pw/c17/Badge.spec.tsx:14:1 › Anatomy (269ms)
+  ✓  589 bench/gen/pw/c17/Button.spec.tsx:16:1 › Large (212ms)
+  ✓  590 bench/gen/pw/c17/Input.spec.tsx:21:1 › Disabled (268ms)
+  ✘  588 bench/gen/pw/c17/QuantityStepper.spec.tsx:5:1 › Default (340ms)
+  ✓  592 bench/gen/pw/c17/Button.spec.tsx:20:1 › WithIcon (230ms)
+  ✓  591 bench/gen/pw/c17/Review.spec.tsx:5:1 › VeryGood (383ms)
+  ✓  593 bench/gen/pw/c17/Input.spec.tsx:25:1 › Anatomy (217ms)
+  ✓  594 bench/gen/pw/c17/Button.spec.tsx:24:1 › RoundIconOnly (209ms)
+  ✓  595 bench/gen/pw/c17/Review.spec.tsx:10:1 › Excellent (223ms)
+  ✓  596 bench/gen/pw/c17/TopBanner.spec.tsx:6:1 › Default (271ms)
+  ✓  597 bench/gen/pw/c17/Button.spec.tsx:28:1 › Disabled (256ms)
+  ✓  598 bench/gen/pw/c17/Review.spec.tsx:15:1 › Adequate (241ms)
+  ✓  599 bench/gen/pw/c17/TopBanner.spec.tsx:11:1 › WithPhoto (259ms)
+  ✓  601 bench/gen/pw/c17/Review.spec.tsx:19:1 › VeryPoor (203ms)
+  ✓  600 bench/gen/pw/c17/Button.spec.tsx:39:1 › TestThemeFillApplied (297ms)
+  ✓  604 bench/gen/pw/c17/Review.spec.tsx:23:1 › NoReviews (226ms)
+  ✓  603 bench/gen/pw/c17/TopBanner.spec.tsx:18:1 › DeeperLevel (266ms)
+  ✓  605 bench/gen/pw/c17/Button.spec.tsx:47:1 › Anatomy (206ms)
+  ✓  602 bench/gen/pw/c17/QuantityStepper.spec.tsx:14:1 › AtMinimum (349ms)
+  ✓  606 bench/gen/pw/c17/Review.spec.tsx:28:1 › CustomColor (248ms)
+  ✓  607 bench/gen/pw/c17/TopBanner.spec.tsx:23:1 › WithoutTitle (251ms)
+  ✓  609 bench/gen/pw/c17/QuantityStepper.spec.tsx:20:1 › AtMaximum (266ms)
+  ✓  611 bench/gen/pw/c17/TopBanner.spec.tsx:28:1 › Anatomy (176ms)
+  ✓  608 bench/gen/pw/c18/Accordion.spec.tsx:6:1 › Default (387ms)
+  ✓  610 bench/gen/pw/c17/Review.spec.tsx:32:1 › Anatomy (203ms)
+  ✓  612 bench/gen/pw/c17/QuantityStepper.spec.tsx:26:1 › CustomRange (259ms)
+  ✓  614 bench/gen/pw/c18/Accordion.spec.tsx:19:1 › OpenMultiple (266ms)
+  ✓  613 bench/gen/pw/c18/Badge.spec.tsx:5:1 › Neutral (285ms)
+  ✓  615 bench/gen/pw/c18/Button.spec.tsx:5:1 › Primary (347ms)
+  ✓  617 bench/gen/pw/c18/Accordion.spec.tsx:25:1 › WithDisabledItem (191ms)
+  ✓  616 bench/gen/pw/c17/QuantityStepper.spec.tsx:32:1 › Anatomy (202ms)
+  ✓  618 bench/gen/pw/c18/Badge.spec.tsx:10:1 › Positive (238ms)
+  ✓  619 bench/gen/pw/c18/Button.spec.tsx:12:1 › Clear (297ms)
+  ✓  620 bench/gen/pw/c18/Accordion.spec.tsx:35:1 › Anatomy (258ms)
+  ✓  622 bench/gen/pw/c18/Badge.spec.tsx:14:1 › Anatomy (211ms)
+  ✓  623 bench/gen/pw/c18/Button.spec.tsx:16:1 › Large (219ms)
+  ✓  621 bench/gen/pw/c18/Input.spec.tsx:5:1 › Default (378ms)
+  ✓  626 bench/gen/pw/c18/Button.spec.tsx:20:1 › WithIcon (198ms)
+  ✓  625 bench/gen/pw/c18/Review.spec.tsx:5:1 › VeryGood (298ms)
+  ✘  624 bench/gen/pw/c18/QuantityStepper.spec.tsx:5:1 › Default (360ms)
+  ✓  629 bench/gen/pw/c18/Button.spec.tsx:24:1 › RoundIconOnly (188ms)
+  ✓  628 bench/gen/pw/c18/Review.spec.tsx:10:1 › Excellent (278ms)
+  ✓  630 bench/gen/pw/c18/Button.spec.tsx:28:1 › Disabled (249ms)
+  ✓  631 bench/gen/pw/c18/Review.spec.tsx:15:1 › Adequate (177ms)
+  ✓  633 bench/gen/pw/c18/Review.spec.tsx:19:1 › VeryPoor (192ms)
+  ✓  632 bench/gen/pw/c18/Button.spec.tsx:39:1 › TestThemeFillApplied (254ms)
+  ✓  636 bench/gen/pw/c18/Button.spec.tsx:47:1 › Anatomy (216ms)
+  ✓  634 bench/gen/pw/c18/Review.spec.tsx:23:1 › NoReviews (285ms)
+  ✓  635 bench/gen/pw/c18/QuantityStepper.spec.tsx:14:1 › AtMinimum (308ms)
+  ✓  637 bench/gen/pw/c18/Review.spec.tsx:28:1 › CustomColor (216ms)
+  ✓  638 bench/gen/pw/c18/TopBanner.spec.tsx:6:1 › Default (262ms)
+  ✓  639 bench/gen/pw/c18/QuantityStepper.spec.tsx:20:1 › AtMaximum (254ms)
+  ✓  640 bench/gen/pw/c18/Review.spec.tsx:32:1 › Anatomy (234ms)
+  ✓  641 bench/gen/pw/c18/TopBanner.spec.tsx:11:1 › WithPhoto (291ms)
+  ✓  642 bench/gen/pw/c18/QuantityStepper.spec.tsx:26:1 › CustomRange (193ms)
+  ✓  644 bench/gen/pw/c18/TopBanner.spec.tsx:18:1 › DeeperLevel (243ms)
+  ✓  645 bench/gen/pw/c18/QuantityStepper.spec.tsx:32:1 › Anatomy (190ms)
+  ✓  643 bench/gen/pw/c19/Accordion.spec.tsx:6:1 › Default (413ms)
+  ✘  627 bench/gen/pw/c18/Input.spec.tsx:12:1 › WithError (2.2s)
+  ✓  646 bench/gen/pw/c18/TopBanner.spec.tsx:23:1 › WithoutTitle (314ms)
+  ✓  647 bench/gen/pw/c19/Badge.spec.tsx:5:1 › Neutral (326ms)
+  ✓  648 bench/gen/pw/c19/Accordion.spec.tsx:19:1 › OpenMultiple (313ms)
+  ✓  649 bench/gen/pw/c18/TopBanner.spec.tsx:28:1 › Anatomy (208ms)
+  ✓  650 bench/gen/pw/c19/Badge.spec.tsx:10:1 › Positive (227ms)
+  ✓  651 bench/gen/pw/c19/Accordion.spec.tsx:25:1 › WithDisabledItem (234ms)
+  ✓  653 bench/gen/pw/c19/Badge.spec.tsx:14:1 › Anatomy (198ms)
+  ✓  652 bench/gen/pw/c19/Button.spec.tsx:5:1 › Primary (357ms)
+  ✓  654 bench/gen/pw/c19/Accordion.spec.tsx:35:1 › Anatomy (262ms)
+  ✓  656 bench/gen/pw/c19/Button.spec.tsx:12:1 › Clear (202ms)
+  ✓  655 bench/gen/pw/c19/Input.spec.tsx:5:1 › Default (410ms)
+  ✓  659 bench/gen/pw/c19/Button.spec.tsx:16:1 › Large (227ms)
+  ✓  658 bench/gen/pw/c18/Input.spec.tsx:21:1 › Disabled (264ms)
+  ✘  657 bench/gen/pw/c19/QuantityStepper.spec.tsx:5:1 › Default (427ms)
+  ✓  660 bench/gen/pw/c19/Input.spec.tsx:12:1 › WithError (290ms)
+  ✓  661 bench/gen/pw/c19/Button.spec.tsx:20:1 › WithIcon (280ms)
+  ✓  662 bench/gen/pw/c18/Input.spec.tsx:25:1 › Anatomy (268ms)
+  ✓  663 bench/gen/pw/c19/Input.spec.tsx:21:1 › Disabled (240ms)
+  ✓  664 bench/gen/pw/c19/Button.spec.tsx:24:1 › RoundIconOnly (261ms)
+  ✓  665 bench/gen/pw/c19/Review.spec.tsx:5:1 › VeryGood (266ms)
+  ✓  666 bench/gen/pw/c19/Input.spec.tsx:25:1 › Anatomy (245ms)
+  ✓  667 bench/gen/pw/c19/Button.spec.tsx:28:1 › Disabled (292ms)
+  ✓  668 bench/gen/pw/c19/Review.spec.tsx:10:1 › Excellent (308ms)
+  ✓  669 bench/gen/pw/c19/TopBanner.spec.tsx:6:1 › Default (248ms)
+  ✓  671 bench/gen/pw/c19/Button.spec.tsx:39:1 › TestThemeFillApplied (265ms)
+  ✓  672 bench/gen/pw/c19/Review.spec.tsx:15:1 › Adequate (201ms)
+  ✓  673 bench/gen/pw/c19/TopBanner.spec.tsx:11:1 › WithPhoto (259ms)
+  ✓  670 bench/gen/pw/c19/QuantityStepper.spec.tsx:14:1 › AtMinimum (416ms)
+  ✓  674 bench/gen/pw/c19/Button.spec.tsx:47:1 › Anatomy (263ms)
+  ✓  675 bench/gen/pw/c19/Review.spec.tsx:19:1 › VeryPoor (243ms)
+  ✓  676 bench/gen/pw/c19/TopBanner.spec.tsx:18:1 › DeeperLevel (254ms)
+  ✓  677 bench/gen/pw/c19/QuantityStepper.spec.tsx:20:1 › AtMaximum (298ms)
+  ✓  679 bench/gen/pw/c19/Review.spec.tsx:23:1 › NoReviews (278ms)
+  ✓  678 bench/gen/pw/c20/Accordion.spec.tsx:6:1 › Default (368ms)
+  ✓  680 bench/gen/pw/c19/TopBanner.spec.tsx:23:1 › WithoutTitle (243ms)
+  ✓  681 bench/gen/pw/c19/QuantityStepper.spec.tsx:26:1 › CustomRange (181ms)
+  ✓  682 bench/gen/pw/c19/Review.spec.tsx:28:1 › CustomColor (252ms)
+  ✓  683 bench/gen/pw/c20/Accordion.spec.tsx:19:1 › OpenMultiple (254ms)
+  ✓  684 bench/gen/pw/c19/TopBanner.spec.tsx:28:1 › Anatomy (252ms)
+  ✓  685 bench/gen/pw/c19/QuantityStepper.spec.tsx:32:1 › Anatomy (241ms)
+  ✓  686 bench/gen/pw/c19/Review.spec.tsx:32:1 › Anatomy (209ms)
+  ✓  687 bench/gen/pw/c20/Accordion.spec.tsx:25:1 › WithDisabledItem (225ms)
+  ✓  688 bench/gen/pw/c20/Badge.spec.tsx:5:1 › Neutral (246ms)
+  ✓  689 bench/gen/pw/c20/Button.spec.tsx:5:1 › Primary (272ms)
+  ✓  690 bench/gen/pw/c20/Accordion.spec.tsx:35:1 › Anatomy (266ms)
+  ✓  692 bench/gen/pw/c20/Badge.spec.tsx:10:1 › Positive (255ms)
+  ✓  691 bench/gen/pw/c20/Input.spec.tsx:5:1 › Default (389ms)
+  ✓  693 bench/gen/pw/c20/Button.spec.tsx:12:1 › Clear (189ms)
+  ✓  695 bench/gen/pw/c20/Badge.spec.tsx:14:1 › Anatomy (200ms)
+  ✓  697 bench/gen/pw/c20/Button.spec.tsx:16:1 › Large (225ms)
+  ✘  694 bench/gen/pw/c20/QuantityStepper.spec.tsx:5:1 › Default (370ms)
+  ✓  698 bench/gen/pw/c20/Review.spec.tsx:5:1 › VeryGood (243ms)
+  ✓  699 bench/gen/pw/c20/Button.spec.tsx:20:1 › WithIcon (168ms)
+  ✓  701 bench/gen/pw/c20/Button.spec.tsx:24:1 › RoundIconOnly (150ms)
+  ✓  700 bench/gen/pw/c20/Review.spec.tsx:10:1 › Excellent (204ms)
+  ✓  703 bench/gen/pw/c20/Review.spec.tsx:15:1 › Adequate (164ms)
+  ✓  702 bench/gen/pw/c20/Button.spec.tsx:28:1 › Disabled (211ms)
+  ✓  705 bench/gen/pw/c20/Review.spec.tsx:19:1 › VeryPoor (207ms)
+  ✓  706 bench/gen/pw/c20/Button.spec.tsx:39:1 › TestThemeFillApplied (272ms)
+  ✓  704 bench/gen/pw/c20/QuantityStepper.spec.tsx:14:1 › AtMinimum (315ms)
+  ✓  707 bench/gen/pw/c20/Review.spec.tsx:23:1 › NoReviews (234ms)
+  ✓  708 bench/gen/pw/c20/Button.spec.tsx:47:1 › Anatomy (171ms)
+  ✓  710 bench/gen/pw/c20/Review.spec.tsx:28:1 › CustomColor (165ms)
+  ✓  709 bench/gen/pw/c20/QuantityStepper.spec.tsx:20:1 › AtMaximum (246ms)
+  ✓  711 bench/gen/pw/c20/TopBanner.spec.tsx:6:1 › Default (201ms)
+  ✓  712 bench/gen/pw/c20/Review.spec.tsx:32:1 › Anatomy (186ms)
+  ✓  713 bench/gen/pw/c20/QuantityStepper.spec.tsx:26:1 › CustomRange (238ms)
+  ✓  714 bench/gen/pw/c20/TopBanner.spec.tsx:11:1 › WithPhoto (223ms)
+  ✓  715 bench/gen/pw/c20/QuantityStepper.spec.tsx:32:1 › Anatomy (142ms)
+  ✓  716 bench/gen/pw/c20/TopBanner.spec.tsx:18:1 › DeeperLevel (149ms)
+  ✓  717 bench/gen/pw/c20/TopBanner.spec.tsx:23:1 › WithoutTitle (138ms)
+  ✓  718 bench/gen/pw/c20/TopBanner.spec.tsx:28:1 › Anatomy (106ms)
+  ✘  696 bench/gen/pw/c20/Input.spec.tsx:12:1 › WithError (2.3s)
+  ✓  719 bench/gen/pw/c20/Input.spec.tsx:21:1 › Disabled (137ms)
+  ✓  720 bench/gen/pw/c20/Input.spec.tsx:25:1 › Anatomy (126ms)
+
+
+  1) bench/gen/pw/c01/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c01/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c01-QuantityStepper-Default/error-context.md
+
+  2) bench/gen/pw/c02/Input.spec.tsx:12:1 › WithError ──────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        20 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      14 |     <Input label="Email" type="email" defaultValue="jane@" error="Enter a valid email address" />
+      15 |   )
+    > 16 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      17 |     'Enter your email address'
+      18 |   )
+      19 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c02/Input.spec.tsx:16:42
+
+    Error Context: test-results/c02-Input-WithError/error-context.md
+
+  3) bench/gen/pw/c02/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c02/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c02-QuantityStepper-Default/error-context.md
+
+  4) bench/gen/pw/c03/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c03/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c03-QuantityStepper-Default/error-context.md
+
+  5) bench/gen/pw/c04/Input.spec.tsx:12:1 › WithError ──────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        20 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      14 |     <Input label="Email" type="email" defaultValue="jane@" error="Enter a valid email address" />
+      15 |   )
+    > 16 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      17 |     'Enter your email address'
+      18 |   )
+      19 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c04/Input.spec.tsx:16:42
+
+    Error Context: test-results/c04-Input-WithError/error-context.md
+
+  6) bench/gen/pw/c04/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c04/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c04-QuantityStepper-Default/error-context.md
+
+  7) bench/gen/pw/c05/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c05/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c05-QuantityStepper-Default/error-context.md
+
+  8) bench/gen/pw/c06/Input.spec.tsx:12:1 › WithError ──────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        20 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      14 |     <Input label="Email" type="email" defaultValue="jane@" error="Enter a valid email address" />
+      15 |   )
+    > 16 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      17 |     'Enter your email address'
+      18 |   )
+      19 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c06/Input.spec.tsx:16:42
+
+    Error Context: test-results/c06-Input-WithError/error-context.md
+
+  9) bench/gen/pw/c06/QuantityStepper.spec.tsx:5:1 › Default ───────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c06/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c06-QuantityStepper-Default/error-context.md
+
+  10) bench/gen/pw/c07/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c07/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c07-QuantityStepper-Default/error-context.md
+
+  11) bench/gen/pw/c08/Input.spec.tsx:12:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        20 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      14 |     <Input label="Email" type="email" defaultValue="jane@" error="Enter a valid email address" />
+      15 |   )
+    > 16 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      17 |     'Enter your email address'
+      18 |   )
+      19 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c08/Input.spec.tsx:16:42
+
+    Error Context: test-results/c08-Input-WithError/error-context.md
+
+  12) bench/gen/pw/c08/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c08/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c08-QuantityStepper-Default/error-context.md
+
+  13) bench/gen/pw/c09/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c09/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c09-QuantityStepper-Default/error-context.md
+
+  14) bench/gen/pw/c10/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c10/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c10-QuantityStepper-Default/error-context.md
+
+  15) bench/gen/pw/c11/Input.spec.tsx:12:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        20 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      14 |     <Input label="Email" type="email" defaultValue="jane@" error="Enter a valid email address" />
+      15 |   )
+    > 16 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      17 |     'Enter your email address'
+      18 |   )
+      19 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c11/Input.spec.tsx:16:42
+
+    Error Context: test-results/c11-Input-WithError/error-context.md
+
+  16) bench/gen/pw/c11/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c11/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c11-QuantityStepper-Default/error-context.md
+
+  17) bench/gen/pw/c12/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c12/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c12-QuantityStepper-Default/error-context.md
+
+  18) bench/gen/pw/c13/Input.spec.tsx:12:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        20 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      14 |     <Input label="Email" type="email" defaultValue="jane@" error="Enter a valid email address" />
+      15 |   )
+    > 16 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      17 |     'Enter your email address'
+      18 |   )
+      19 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c13/Input.spec.tsx:16:42
+
+    Error Context: test-results/c13-Input-WithError/error-context.md
+
+  19) bench/gen/pw/c13/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c13/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c13-QuantityStepper-Default/error-context.md
+
+  20) bench/gen/pw/c14/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c14/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c14-QuantityStepper-Default/error-context.md
+
+  21) bench/gen/pw/c15/Input.spec.tsx:12:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        20 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      14 |     <Input label="Email" type="email" defaultValue="jane@" error="Enter a valid email address" />
+      15 |   )
+    > 16 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      17 |     'Enter your email address'
+      18 |   )
+      19 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c15/Input.spec.tsx:16:42
+
+    Error Context: test-results/c15-Input-WithError/error-context.md
+
+  22) bench/gen/pw/c15/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c15/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c15-QuantityStepper-Default/error-context.md
+
+  23) bench/gen/pw/c16/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c16/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c16-QuantityStepper-Default/error-context.md
+
+  24) bench/gen/pw/c17/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c17/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c17-QuantityStepper-Default/error-context.md
+
+  25) bench/gen/pw/c18/Input.spec.tsx:12:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        20 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      14 |     <Input label="Email" type="email" defaultValue="jane@" error="Enter a valid email address" />
+      15 |   )
+    > 16 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      17 |     'Enter your email address'
+      18 |   )
+      19 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c18/Input.spec.tsx:16:42
+
+    Error Context: test-results/c18-Input-WithError/error-context.md
+
+  26) bench/gen/pw/c18/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c18/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c18-QuantityStepper-Default/error-context.md
+
+  27) bench/gen/pw/c19/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c19/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c19-QuantityStepper-Default/error-context.md
+
+  28) bench/gen/pw/c20/Input.spec.tsx:12:1 › WithError ─────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        20 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      14 |     <Input label="Email" type="email" defaultValue="jane@" error="Enter a valid email address" />
+      15 |   )
+    > 16 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      17 |     'Enter your email address'
+      18 |   )
+      19 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c20/Input.spec.tsx:16:42
+
+    Error Context: test-results/c20-Input-WithError/error-context.md
+
+  29) bench/gen/pw/c20/QuantityStepper.spec.tsx:5:1 › Default ──────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 4
+    Received: 3
+
+       7 |   await mount(<QuantityStepper value={2} onChange={(value) => calls.push(value)} />)
+       8 |   await page.getByRole('button', { name: 'increase quantity by one' }).click()
+    >  9 |   expect(calls.at(-1)).toBe(4)
+         |                        ^
+      10 |   await page.getByRole('button', { name: 'decrease quantity by one' }).click()
+      11 |   expect(calls.at(-1)).toBe(1)
+      12 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c20/QuantityStepper.spec.tsx:9:24
+
+    Error Context: test-results/c20-QuantityStepper-Default/error-context.md
+
+  29 failed
+    bench/gen/pw/c01/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c02/Input.spec.tsx:12:1 › WithError ───────────────────────────────────────────────
+    bench/gen/pw/c02/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c03/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c04/Input.spec.tsx:12:1 › WithError ───────────────────────────────────────────────
+    bench/gen/pw/c04/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c05/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c06/Input.spec.tsx:12:1 › WithError ───────────────────────────────────────────────
+    bench/gen/pw/c06/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c07/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c08/Input.spec.tsx:12:1 › WithError ───────────────────────────────────────────────
+    bench/gen/pw/c08/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c09/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c10/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c11/Input.spec.tsx:12:1 › WithError ───────────────────────────────────────────────
+    bench/gen/pw/c11/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c12/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c13/Input.spec.tsx:12:1 › WithError ───────────────────────────────────────────────
+    bench/gen/pw/c13/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c14/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c15/Input.spec.tsx:12:1 › WithError ───────────────────────────────────────────────
+    bench/gen/pw/c15/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c16/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c17/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c18/Input.spec.tsx:12:1 › WithError ───────────────────────────────────────────────
+    bench/gen/pw/c18/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c19/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+    bench/gen/pw/c20/Input.spec.tsx:12:1 › WithError ───────────────────────────────────────────────
+    bench/gen/pw/c20/QuantityStepper.spec.tsx:5:1 › Default ────────────────────────────────────────
+  691 passed (1.1m)

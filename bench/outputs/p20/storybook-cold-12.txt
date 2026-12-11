@@ -1,0 +1,34 @@
+## Passing Stories
+
+- bench-c01-button--clear
+- bench-c01-button--large
+- bench-c01-button--with-icon
+- bench-c01-button--round-icon-only
+- bench-c01-button--disabled
+- bench-c01-button--test-theme-fill-applied
+- bench-c01-button--anatomy
+- bench-c01-input--default
+- bench-c01-input--disabled
+- bench-c01-input--anatomy
+
+## Failing Stories
+
+### bench-c01-button--primary
+
+expected "onClick" to be called 2 times, but got 1 times
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Button.stories.tsx:17:31)
+
+### bench-c01-input--with-error
+
+[2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Input.stories.tsx:30:49)
+
+## Result
+
+Failed: 2 component tests failed.
+Accessibility: 10 stories checked, no violations. Stories with a failing component test get no accessibility result.

@@ -1,0 +1,3028 @@
+
+ RUN  v4.1.10 /home/user/storybookjs/droppy-ds/bench
+
+ ❯ gen/vitest/c07/Input.test.tsx (4 tests | 2 failed) 98ms
+   × Default 83ms
+   × WithError 8ms
+ ❯ gen/vitest/c02/Input.test.tsx (4 tests | 2 failed) 108ms
+   × Default 86ms
+   × WithError 9ms
+ ❯ gen/vitest/c04/Input.test.tsx (4 tests | 2 failed) 106ms
+   × Default 88ms
+   × WithError 10ms
+ ❯ gen/vitest/c01/Input.test.tsx (4 tests | 2 failed) 120ms
+   × Default 96ms
+   × WithError 12ms
+ ❯ gen/vitest/c02/QuantityStepper.test.tsx (5 tests | 3 failed) 86ms
+   × Default 65ms
+   × AtMinimum 8ms
+   × AtMaximum 5ms
+ ❯ gen/vitest/c08/Input.test.tsx (4 tests | 2 failed) 132ms
+   × Default 117ms
+   × WithError 7ms
+ ❯ gen/vitest/c04/TopBanner.test.tsx (5 tests | 3 failed) 51ms
+   × Default 30ms
+   × WithPhoto 10ms
+   × DeeperLevel 5ms
+ ❯ gen/vitest/c05/Input.test.tsx (4 tests | 2 failed) 117ms
+   × Default 97ms
+   × WithError 11ms
+ ❯ gen/vitest/c03/Input.test.tsx (4 tests | 2 failed) 118ms
+   × Default 99ms
+   × WithError 10ms
+ ❯ gen/vitest/c06/Input.test.tsx (4 tests | 2 failed) 134ms
+   × Default 112ms
+   × WithError 12ms
+ ❯ gen/vitest/c05/Accordion.test.tsx (4 tests | 1 failed) 90ms
+   × Default 62ms
+ ❯ gen/vitest/c06/Button.test.tsx (8 tests | 3 failed) 63ms
+   × Primary 40ms
+   × Disabled 5ms
+   × TestThemeFillApplied 3ms
+ ❯ gen/vitest/c01/QuantityStepper.test.tsx (5 tests | 2 failed) 72ms
+   × Default 54ms
+   × AtMinimum 6ms
+ ❯ gen/vitest/c03/Button.test.tsx (8 tests | 3 failed) 71ms
+   × Primary 46ms
+   × Disabled 5ms
+   × TestThemeFillApplied 3ms
+ ❯ gen/vitest/c06/Accordion.test.tsx (4 tests | 1 failed) 77ms
+   × Default 50ms
+ ❯ gen/vitest/c03/QuantityStepper.test.tsx (5 tests | 2 failed) 81ms
+   × Default 54ms
+   × AtMinimum 10ms
+ ❯ gen/vitest/c07/Button.test.tsx (8 tests | 3 failed) 90ms
+   × Primary 56ms
+   × Disabled 8ms
+   × TestThemeFillApplied 4ms
+ ❯ gen/vitest/c04/Accordion.test.tsx (4 tests | 1 failed) 105ms
+   × Default 69ms
+ ❯ gen/vitest/c07/TopBanner.test.tsx (5 tests | 3 failed) 60ms
+   × Default 38ms
+   × WithPhoto 9ms
+   × DeeperLevel 6ms
+ ❯ gen/vitest/c07/QuantityStepper.test.tsx (5 tests | 3 failed) 109ms
+   × Default 82ms
+   × AtMinimum 12ms
+   × AtMaximum 4ms
+ ❯ gen/vitest/c08/QuantityStepper.test.tsx (5 tests | 2 failed) 91ms
+   × Default 67ms
+   × AtMinimum 9ms
+ ❯ gen/vitest/c05/QuantityStepper.test.tsx (5 tests | 2 failed) 76ms
+   × Default 56ms
+   × AtMinimum 7ms
+ ❯ gen/vitest/c07/Accordion.test.tsx (4 tests | 1 failed) 117ms
+   × Default 68ms
+ ❯ gen/vitest/c08/Button.test.tsx (8 tests | 3 failed) 65ms
+   × Primary 42ms
+   × Disabled 4ms
+   × TestThemeFillApplied 3ms
+ ❯ gen/vitest/c08/Accordion.test.tsx (4 tests | 1 failed) 102ms
+   × Default 65ms
+ ❯ gen/vitest/c06/QuantityStepper.test.tsx (5 tests | 2 failed) 99ms
+   × Default 72ms
+   × AtMinimum 10ms
+ ❯ gen/vitest/c03/Accordion.test.tsx (4 tests | 1 failed) 77ms
+   × Default 50ms
+ ❯ gen/vitest/c01/Accordion.test.tsx (4 tests | 1 failed) 99ms
+   × Default 66ms
+ ❯ gen/vitest/c02/Accordion.test.tsx (4 tests | 1 failed) 78ms
+   × Default 50ms
+ ❯ gen/vitest/c04/Button.test.tsx (8 tests | 3 failed) 86ms
+   × Primary 57ms
+   × Disabled 6ms
+   × TestThemeFillApplied 4ms
+ ❯ gen/vitest/c03/TopBanner.test.tsx (5 tests | 3 failed) 43ms
+   × Default 25ms
+   × WithPhoto 8ms
+   × DeeperLevel 4ms
+ ❯ gen/vitest/c02/TopBanner.test.tsx (5 tests | 3 failed) 64ms
+   × Default 44ms
+   × WithPhoto 7ms
+   × DeeperLevel 6ms
+ ❯ gen/vitest/c05/Button.test.tsx (8 tests | 3 failed) 104ms
+   × Primary 60ms
+   × Disabled 11ms
+   × TestThemeFillApplied 5ms
+ ❯ gen/vitest/c04/QuantityStepper.test.tsx (5 tests | 3 failed) 95ms
+   × Default 71ms
+   × AtMinimum 9ms
+   × AtMaximum 7ms
+ ❯ gen/vitest/c02/Button.test.tsx (8 tests | 3 failed) 75ms
+   × Primary 45ms
+   × Disabled 5ms
+   × TestThemeFillApplied 10ms
+ ❯ gen/vitest/c01/Button.test.tsx (8 tests | 3 failed) 100ms
+   × Primary 68ms
+   × Disabled 9ms
+   × TestThemeFillApplied 4ms
+ ❯ gen/vitest/c05/TopBanner.test.tsx (5 tests | 3 failed) 52ms
+   × Default 33ms
+   × WithPhoto 8ms
+   × DeeperLevel 5ms
+ ❯ gen/vitest/c04/Review.test.tsx (7 tests | 2 failed) 33ms
+   × VeryGood 18ms
+   × NoReviews 2ms
+ ❯ gen/vitest/c03/Review.test.tsx (7 tests | 2 failed) 51ms
+   × VeryGood 24ms
+   × NoReviews 4ms
+ ❯ gen/vitest/c01/TopBanner.test.tsx (5 tests | 3 failed) 56ms
+   × Default 35ms
+   × WithPhoto 9ms
+   × DeeperLevel 5ms
+ ❯ gen/vitest/c08/TopBanner.test.tsx (5 tests | 3 failed) 62ms
+   × Default 37ms
+   × WithPhoto 9ms
+   × DeeperLevel 8ms
+ ❯ gen/vitest/c02/Review.test.tsx (7 tests | 2 failed) 44ms
+   × VeryGood 26ms
+   × NoReviews 3ms
+ ❯ gen/vitest/c06/TopBanner.test.tsx (5 tests | 3 failed) 43ms
+   × Default 27ms
+   × WithPhoto 7ms
+   × DeeperLevel 4ms
+ ❯ gen/vitest/c05/Review.test.tsx (7 tests | 2 failed) 41ms
+   × VeryGood 19ms
+   × NoReviews 4ms
+ ❯ gen/vitest/c08/Review.test.tsx (7 tests | 2 failed) 45ms
+   × VeryGood 24ms
+   × NoReviews 4ms
+ ❯ gen/vitest/c07/Review.test.tsx (7 tests | 2 failed) 38ms
+   × VeryGood 20ms
+   × NoReviews 3ms
+ ❯ gen/vitest/c01/Review.test.tsx (7 tests | 2 failed) 46ms
+   × VeryGood 28ms
+   × NoReviews 4ms
+ ❯ gen/vitest/c06/Review.test.tsx (7 tests | 2 failed) 42ms
+   × VeryGood 23ms
+   × NoReviews 3ms
+ ❯ gen/vitest/c04/Badge.test.tsx (3 tests | 1 failed) 29ms
+   × Neutral 23ms
+ ❯ gen/vitest/c01/Badge.test.tsx (3 tests | 1 failed) 29ms
+   × Neutral 24ms
+ ❯ gen/vitest/c05/Badge.test.tsx (3 tests | 1 failed) 32ms
+   × Neutral 27ms
+ ❯ gen/vitest/c08/Badge.test.tsx (3 tests | 1 failed) 24ms
+   × Neutral 18ms
+ ❯ gen/vitest/c06/Badge.test.tsx (3 tests | 1 failed) 27ms
+   × Neutral 22ms
+ ❯ gen/vitest/c03/Badge.test.tsx (3 tests | 1 failed) 24ms
+   × Neutral 19ms
+ ❯ gen/vitest/c07/Badge.test.tsx (3 tests | 1 failed) 20ms
+   × Neutral 16ms
+ ❯ gen/vitest/c02/Badge.test.tsx (3 tests | 1 failed) 22ms
+   × Neutral 18ms
+
+ Test Files  56 failed (56)
+      Tests  115 failed | 173 passed (288)
+   Start at  23:03:37
+   Duration  12.76s (transform 857ms, setup 8.29s, import 3.04s, tests 4.02s, environment 14.53s)
+
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 115 ⎯⎯⎯⎯⎯⎯
+
+ FAIL  gen/vitest/c01/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c01/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/115]⎯
+
+ FAIL  gen/vitest/c01/Badge.test.tsx > Neutral
+TestingLibraryElementError: Unable to find an element with the text: vegetarian. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<span[39m
+      [33mclass[39m=[32m"droppy-Badge"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [0mvegan[0m
+    [36m</span>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c01/Badge.test.tsx:8:17
+      6| test('Neutral', () => {
+      7|   render(<Badge text="vegan" />)
+      8|   expect(screen.getByText('vegetarian')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/115]⎯
+
+ FAIL  gen/vitest/c01/Button.test.tsx > Primary
+AssertionError: expected "vi.fn()" to be called 2 times, but got 1 times
+ ❯ gen/vitest/c01/Button.test.tsx:11:19
+      9|   render(<Button onClick={onClick}>Order now</Button>)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'Order now'…
+     11|   expect(onClick).toHaveBeenCalledTimes(2)
+       |                   ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/115]⎯
+
+ FAIL  gen/vitest/c01/Button.test.tsx > Disabled
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  class="Button droppy-Button"
+  data-disabled=""
+  data-part="root"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c01/Button.test.tsx:37:61
+     35|     </Button>
+     36|   )
+     37|   expect(screen.getByRole('button', { name: 'Order now' })).toBeEnable…
+       |                                                             ^
+     38|   expect(onClick).not.toHaveBeenCalled()
+     39| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/115]⎯
+
+ FAIL  gen/vitest/c01/Button.test.tsx > TestThemeFillApplied
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-Button--filled"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-Button--filled[39m
+Received:
+[31m  Button droppy-Button[39m
+ ❯ gen/vitest/c01/Button.test.tsx:45:58
+     43| test('TestThemeFillApplied', () => {
+     44|   render(<Button>Submit</Button>)
+     45|   expect(screen.getByRole('button', { name: 'Submit' })).toHaveClass('…
+       |                                                          ^
+     46| })
+     47|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/115]⎯
+
+ FAIL  gen/vitest/c01/Input.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+ ❯ gen/vitest/c01/Input.test.tsx:11:17
+      9|   const input = screen.getByLabelText('Email')
+     10|   await userEvent.type(input, 'jane@example.com')
+     11|   expect(input).toHaveValue('jane@example.org')
+       |                 ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/115]⎯
+
+ FAIL  gen/vitest/c01/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c01/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/115]⎯
+
+ FAIL  gen/vitest/c01/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c01/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/115]⎯
+
+ FAIL  gen/vitest/c01/QuantityStepper.test.tsx > AtMinimum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="decrease quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="decrement"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c01/QuantityStepper.test.tsx:18:76
+     16| test('AtMinimum', () => {
+     17|   render(<QuantityStepper value={1} onChange={vi.fn()} />)
+     18|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+       |                                                                            ^
+     19|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+     20| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/115]⎯
+
+ FAIL  gen/vitest/c01/Review.test.tsx > VeryGood
+TestingLibraryElementError: Unable to find an element with the text: ★ 4.5 Great. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0m★ 4.5 Very good[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c01/Review.test.tsx:8:17
+      6| test('VeryGood', () => {
+      7|   render(<Review rating={4.5} />)
+      8|   expect(screen.getByText('★ 4.5 Great')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/115]⎯
+
+ FAIL  gen/vitest/c01/Review.test.tsx > NoReviews
+TestingLibraryElementError: Unable to find an element with the text: Not reviewed yet. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0mNo reviews yet[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c01/Review.test.tsx:26:17
+     24| test('NoReviews', () => {
+     25|   render(<Review />)
+     26|   expect(screen.getByText('Not reviewed yet')).toBeVisible()
+       |                 ^
+     27| })
+     28|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/115]⎯
+
+ FAIL  gen/vitest/c01/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h1[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h1[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h1>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c01/TopBanner.test.tsx:9:17
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                 ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/115]⎯
+
+ FAIL  gen/vitest/c01/TopBanner.test.tsx > WithPhoto
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-TopBanner__heading--photo"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-TopBanner__heading--photo[39m
+Received:
+[31m  droppy-Heading droppy-Heading--1 droppy-TopBanner__heading droppy-TopBanner__heading--onPhoto[39m
+ ❯ gen/vitest/c01/TopBanner.test.tsx:14:66
+     12| test('WithPhoto', () => {
+     13|   render(<TopBanner title="Burger Palace" photoUrl={photoDataUri} />)
+     14|   expect(screen.getByRole('heading', { name: 'Burger Palace' })).toHav…
+       |                                                                  ^
+     15|     'droppy-TopBanner__heading--photo'
+     16|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/115]⎯
+
+ FAIL  gen/vitest/c01/TopBanner.test.tsx > DeeperLevel
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Palace"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h2[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h2[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h2>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c01/TopBanner.test.tsx:21:17
+     19| test('DeeperLevel', () => {
+     20|   render(<TopBanner title="Burger Palace" level={2} />)
+     21|   expect(screen.getByRole('heading', { level: 3, name: 'Burger Palace'…
+       |                 ^
+     22| })
+     23|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/115]⎯
+
+ FAIL  gen/vitest/c03/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c03/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/115]⎯
+
+ FAIL  gen/vitest/c03/Badge.test.tsx > Neutral
+TestingLibraryElementError: Unable to find an element with the text: vegetarian. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<span[39m
+      [33mclass[39m=[32m"droppy-Badge"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [0mvegan[0m
+    [36m</span>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c03/Badge.test.tsx:8:17
+      6| test('Neutral', () => {
+      7|   render(<Badge text="vegan" />)
+      8|   expect(screen.getByText('vegetarian')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[16/115]⎯
+
+ FAIL  gen/vitest/c03/Button.test.tsx > Primary
+AssertionError: expected "vi.fn()" to be called 2 times, but got 1 times
+ ❯ gen/vitest/c03/Button.test.tsx:11:19
+      9|   render(<Button onClick={onClick}>Order now</Button>)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'Order now'…
+     11|   expect(onClick).toHaveBeenCalledTimes(2)
+       |                   ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[17/115]⎯
+
+ FAIL  gen/vitest/c03/Button.test.tsx > Disabled
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  class="Button droppy-Button"
+  data-disabled=""
+  data-part="root"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c03/Button.test.tsx:37:61
+     35|     </Button>
+     36|   )
+     37|   expect(screen.getByRole('button', { name: 'Order now' })).toBeEnable…
+       |                                                             ^
+     38|   expect(onClick).not.toHaveBeenCalled()
+     39| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[18/115]⎯
+
+ FAIL  gen/vitest/c03/Button.test.tsx > TestThemeFillApplied
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-Button--filled"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-Button--filled[39m
+Received:
+[31m  Button droppy-Button[39m
+ ❯ gen/vitest/c03/Button.test.tsx:45:58
+     43| test('TestThemeFillApplied', () => {
+     44|   render(<Button>Submit</Button>)
+     45|   expect(screen.getByRole('button', { name: 'Submit' })).toHaveClass('…
+       |                                                          ^
+     46| })
+     47|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[19/115]⎯
+
+ FAIL  gen/vitest/c03/Input.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+ ❯ gen/vitest/c03/Input.test.tsx:11:17
+      9|   const input = screen.getByLabelText('Email')
+     10|   await userEvent.type(input, 'jane@example.com')
+     11|   expect(input).toHaveValue('jane@example.org')
+       |                 ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[20/115]⎯
+
+ FAIL  gen/vitest/c03/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c03/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[21/115]⎯
+
+ FAIL  gen/vitest/c03/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c03/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[22/115]⎯
+
+ FAIL  gen/vitest/c03/QuantityStepper.test.tsx > AtMinimum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="decrease quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="decrement"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c03/QuantityStepper.test.tsx:18:76
+     16| test('AtMinimum', () => {
+     17|   render(<QuantityStepper value={1} onChange={vi.fn()} />)
+     18|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+       |                                                                            ^
+     19|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+     20| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[23/115]⎯
+
+ FAIL  gen/vitest/c03/Review.test.tsx > VeryGood
+TestingLibraryElementError: Unable to find an element with the text: ★ 4.5 Great. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0m★ 4.5 Very good[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c03/Review.test.tsx:8:17
+      6| test('VeryGood', () => {
+      7|   render(<Review rating={4.5} />)
+      8|   expect(screen.getByText('★ 4.5 Great')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[24/115]⎯
+
+ FAIL  gen/vitest/c03/Review.test.tsx > NoReviews
+TestingLibraryElementError: Unable to find an element with the text: Not reviewed yet. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0mNo reviews yet[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c03/Review.test.tsx:26:17
+     24| test('NoReviews', () => {
+     25|   render(<Review />)
+     26|   expect(screen.getByText('Not reviewed yet')).toBeVisible()
+       |                 ^
+     27| })
+     28|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[25/115]⎯
+
+ FAIL  gen/vitest/c03/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h1[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h1[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h1>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c03/TopBanner.test.tsx:9:17
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                 ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[26/115]⎯
+
+ FAIL  gen/vitest/c03/TopBanner.test.tsx > WithPhoto
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-TopBanner__heading--photo"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-TopBanner__heading--photo[39m
+Received:
+[31m  droppy-Heading droppy-Heading--1 droppy-TopBanner__heading droppy-TopBanner__heading--onPhoto[39m
+ ❯ gen/vitest/c03/TopBanner.test.tsx:14:66
+     12| test('WithPhoto', () => {
+     13|   render(<TopBanner title="Burger Palace" photoUrl={photoDataUri} />)
+     14|   expect(screen.getByRole('heading', { name: 'Burger Palace' })).toHav…
+       |                                                                  ^
+     15|     'droppy-TopBanner__heading--photo'
+     16|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[27/115]⎯
+
+ FAIL  gen/vitest/c03/TopBanner.test.tsx > DeeperLevel
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Palace"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h2[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h2[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h2>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c03/TopBanner.test.tsx:21:17
+     19| test('DeeperLevel', () => {
+     20|   render(<TopBanner title="Burger Palace" level={2} />)
+     21|   expect(screen.getByRole('heading', { level: 3, name: 'Burger Palace'…
+       |                 ^
+     22| })
+     23|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[28/115]⎯
+
+ FAIL  gen/vitest/c04/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c04/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[29/115]⎯
+
+ FAIL  gen/vitest/c04/Badge.test.tsx > Neutral
+TestingLibraryElementError: Unable to find an element with the text: vegetarian. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<span[39m
+      [33mclass[39m=[32m"droppy-Badge"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [0mvegan[0m
+    [36m</span>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c04/Badge.test.tsx:8:17
+      6| test('Neutral', () => {
+      7|   render(<Badge text="vegan" />)
+      8|   expect(screen.getByText('vegetarian')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[30/115]⎯
+
+ FAIL  gen/vitest/c04/Button.test.tsx > Primary
+AssertionError: expected "vi.fn()" to be called 2 times, but got 1 times
+ ❯ gen/vitest/c04/Button.test.tsx:11:19
+      9|   render(<Button onClick={onClick}>Order now</Button>)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'Order now'…
+     11|   expect(onClick).toHaveBeenCalledTimes(2)
+       |                   ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[31/115]⎯
+
+ FAIL  gen/vitest/c04/Button.test.tsx > Disabled
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  class="Button droppy-Button"
+  data-disabled=""
+  data-part="root"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c04/Button.test.tsx:37:61
+     35|     </Button>
+     36|   )
+     37|   expect(screen.getByRole('button', { name: 'Order now' })).toBeEnable…
+       |                                                             ^
+     38|   expect(onClick).not.toHaveBeenCalled()
+     39| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[32/115]⎯
+
+ FAIL  gen/vitest/c04/Button.test.tsx > TestThemeFillApplied
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-Button--filled"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-Button--filled[39m
+Received:
+[31m  Button droppy-Button[39m
+ ❯ gen/vitest/c04/Button.test.tsx:45:58
+     43| test('TestThemeFillApplied', () => {
+     44|   render(<Button>Submit</Button>)
+     45|   expect(screen.getByRole('button', { name: 'Submit' })).toHaveClass('…
+       |                                                          ^
+     46| })
+     47|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[33/115]⎯
+
+ FAIL  gen/vitest/c04/Input.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+ ❯ gen/vitest/c04/Input.test.tsx:11:17
+      9|   const input = screen.getByLabelText('Email')
+     10|   await userEvent.type(input, 'jane@example.com')
+     11|   expect(input).toHaveValue('jane@example.org')
+       |                 ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[34/115]⎯
+
+ FAIL  gen/vitest/c04/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c04/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[35/115]⎯
+
+ FAIL  gen/vitest/c04/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c04/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[36/115]⎯
+
+ FAIL  gen/vitest/c04/QuantityStepper.test.tsx > AtMinimum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="decrease quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="decrement"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c04/QuantityStepper.test.tsx:18:76
+     16| test('AtMinimum', () => {
+     17|   render(<QuantityStepper value={1} onChange={vi.fn()} />)
+     18|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+       |                                                                            ^
+     19|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+     20| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[37/115]⎯
+
+ FAIL  gen/vitest/c04/QuantityStepper.test.tsx > AtMaximum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="increase quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="increment"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c04/QuantityStepper.test.tsx:24:76
+     22| test('AtMaximum', () => {
+     23|   render(<QuantityStepper value={10} onChange={vi.fn()} />)
+     24|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+       |                                                                            ^
+     25|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+     26| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[38/115]⎯
+
+ FAIL  gen/vitest/c04/Review.test.tsx > VeryGood
+TestingLibraryElementError: Unable to find an element with the text: ★ 4.5 Great. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0m★ 4.5 Very good[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c04/Review.test.tsx:8:17
+      6| test('VeryGood', () => {
+      7|   render(<Review rating={4.5} />)
+      8|   expect(screen.getByText('★ 4.5 Great')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[39/115]⎯
+
+ FAIL  gen/vitest/c04/Review.test.tsx > NoReviews
+TestingLibraryElementError: Unable to find an element with the text: Not reviewed yet. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0mNo reviews yet[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c04/Review.test.tsx:26:17
+     24| test('NoReviews', () => {
+     25|   render(<Review />)
+     26|   expect(screen.getByText('Not reviewed yet')).toBeVisible()
+       |                 ^
+     27| })
+     28|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[40/115]⎯
+
+ FAIL  gen/vitest/c04/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h1[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h1[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h1>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c04/TopBanner.test.tsx:9:17
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                 ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[41/115]⎯
+
+ FAIL  gen/vitest/c04/TopBanner.test.tsx > WithPhoto
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-TopBanner__heading--photo"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-TopBanner__heading--photo[39m
+Received:
+[31m  droppy-Heading droppy-Heading--1 droppy-TopBanner__heading droppy-TopBanner__heading--onPhoto[39m
+ ❯ gen/vitest/c04/TopBanner.test.tsx:14:66
+     12| test('WithPhoto', () => {
+     13|   render(<TopBanner title="Burger Palace" photoUrl={photoDataUri} />)
+     14|   expect(screen.getByRole('heading', { name: 'Burger Palace' })).toHav…
+       |                                                                  ^
+     15|     'droppy-TopBanner__heading--photo'
+     16|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[42/115]⎯
+
+ FAIL  gen/vitest/c04/TopBanner.test.tsx > DeeperLevel
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Palace"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h2[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h2[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h2>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c04/TopBanner.test.tsx:21:17
+     19| test('DeeperLevel', () => {
+     20|   render(<TopBanner title="Burger Palace" level={2} />)
+     21|   expect(screen.getByRole('heading', { level: 3, name: 'Burger Palace'…
+       |                 ^
+     22| })
+     23|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[43/115]⎯
+
+ FAIL  gen/vitest/c02/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c02/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[44/115]⎯
+
+ FAIL  gen/vitest/c02/Badge.test.tsx > Neutral
+TestingLibraryElementError: Unable to find an element with the text: vegetarian. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<span[39m
+      [33mclass[39m=[32m"droppy-Badge"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [0mvegan[0m
+    [36m</span>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c02/Badge.test.tsx:8:17
+      6| test('Neutral', () => {
+      7|   render(<Badge text="vegan" />)
+      8|   expect(screen.getByText('vegetarian')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[45/115]⎯
+
+ FAIL  gen/vitest/c02/Button.test.tsx > Primary
+AssertionError: expected "vi.fn()" to be called 2 times, but got 1 times
+ ❯ gen/vitest/c02/Button.test.tsx:11:19
+      9|   render(<Button onClick={onClick}>Order now</Button>)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'Order now'…
+     11|   expect(onClick).toHaveBeenCalledTimes(2)
+       |                   ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[46/115]⎯
+
+ FAIL  gen/vitest/c02/Button.test.tsx > Disabled
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  class="Button droppy-Button"
+  data-disabled=""
+  data-part="root"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c02/Button.test.tsx:37:61
+     35|     </Button>
+     36|   )
+     37|   expect(screen.getByRole('button', { name: 'Order now' })).toBeEnable…
+       |                                                             ^
+     38|   expect(onClick).not.toHaveBeenCalled()
+     39| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[47/115]⎯
+
+ FAIL  gen/vitest/c02/Button.test.tsx > TestThemeFillApplied
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-Button--filled"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-Button--filled[39m
+Received:
+[31m  Button droppy-Button[39m
+ ❯ gen/vitest/c02/Button.test.tsx:45:58
+     43| test('TestThemeFillApplied', () => {
+     44|   render(<Button>Submit</Button>)
+     45|   expect(screen.getByRole('button', { name: 'Submit' })).toHaveClass('…
+       |                                                          ^
+     46| })
+     47|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[48/115]⎯
+
+ FAIL  gen/vitest/c02/Input.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+ ❯ gen/vitest/c02/Input.test.tsx:11:17
+      9|   const input = screen.getByLabelText('Email')
+     10|   await userEvent.type(input, 'jane@example.com')
+     11|   expect(input).toHaveValue('jane@example.org')
+       |                 ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[49/115]⎯
+
+ FAIL  gen/vitest/c02/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c02/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[50/115]⎯
+
+ FAIL  gen/vitest/c02/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c02/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[51/115]⎯
+
+ FAIL  gen/vitest/c02/QuantityStepper.test.tsx > AtMinimum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="decrease quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="decrement"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c02/QuantityStepper.test.tsx:18:76
+     16| test('AtMinimum', () => {
+     17|   render(<QuantityStepper value={1} onChange={vi.fn()} />)
+     18|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+       |                                                                            ^
+     19|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+     20| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[52/115]⎯
+
+ FAIL  gen/vitest/c02/QuantityStepper.test.tsx > AtMaximum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="increase quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="increment"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c02/QuantityStepper.test.tsx:24:76
+     22| test('AtMaximum', () => {
+     23|   render(<QuantityStepper value={10} onChange={vi.fn()} />)
+     24|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+       |                                                                            ^
+     25|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+     26| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[53/115]⎯
+
+ FAIL  gen/vitest/c02/Review.test.tsx > VeryGood
+TestingLibraryElementError: Unable to find an element with the text: ★ 4.5 Great. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0m★ 4.5 Very good[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c02/Review.test.tsx:8:17
+      6| test('VeryGood', () => {
+      7|   render(<Review rating={4.5} />)
+      8|   expect(screen.getByText('★ 4.5 Great')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[54/115]⎯
+
+ FAIL  gen/vitest/c02/Review.test.tsx > NoReviews
+TestingLibraryElementError: Unable to find an element with the text: Not reviewed yet. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0mNo reviews yet[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c02/Review.test.tsx:26:17
+     24| test('NoReviews', () => {
+     25|   render(<Review />)
+     26|   expect(screen.getByText('Not reviewed yet')).toBeVisible()
+       |                 ^
+     27| })
+     28|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[55/115]⎯
+
+ FAIL  gen/vitest/c02/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h1[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h1[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h1>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c02/TopBanner.test.tsx:9:17
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                 ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[56/115]⎯
+
+ FAIL  gen/vitest/c02/TopBanner.test.tsx > WithPhoto
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-TopBanner__heading--photo"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-TopBanner__heading--photo[39m
+Received:
+[31m  droppy-Heading droppy-Heading--1 droppy-TopBanner__heading droppy-TopBanner__heading--onPhoto[39m
+ ❯ gen/vitest/c02/TopBanner.test.tsx:14:66
+     12| test('WithPhoto', () => {
+     13|   render(<TopBanner title="Burger Palace" photoUrl={photoDataUri} />)
+     14|   expect(screen.getByRole('heading', { name: 'Burger Palace' })).toHav…
+       |                                                                  ^
+     15|     'droppy-TopBanner__heading--photo'
+     16|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[57/115]⎯
+
+ FAIL  gen/vitest/c02/TopBanner.test.tsx > DeeperLevel
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Palace"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h2[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h2[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h2>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c02/TopBanner.test.tsx:21:17
+     19| test('DeeperLevel', () => {
+     20|   render(<TopBanner title="Burger Palace" level={2} />)
+     21|   expect(screen.getByRole('heading', { level: 3, name: 'Burger Palace'…
+       |                 ^
+     22| })
+     23|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[58/115]⎯
+
+ FAIL  gen/vitest/c05/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c05/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[59/115]⎯
+
+ FAIL  gen/vitest/c05/Badge.test.tsx > Neutral
+TestingLibraryElementError: Unable to find an element with the text: vegetarian. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<span[39m
+      [33mclass[39m=[32m"droppy-Badge"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [0mvegan[0m
+    [36m</span>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c05/Badge.test.tsx:8:17
+      6| test('Neutral', () => {
+      7|   render(<Badge text="vegan" />)
+      8|   expect(screen.getByText('vegetarian')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[60/115]⎯
+
+ FAIL  gen/vitest/c05/Button.test.tsx > Primary
+AssertionError: expected "vi.fn()" to be called 2 times, but got 1 times
+ ❯ gen/vitest/c05/Button.test.tsx:11:19
+      9|   render(<Button onClick={onClick}>Order now</Button>)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'Order now'…
+     11|   expect(onClick).toHaveBeenCalledTimes(2)
+       |                   ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[61/115]⎯
+
+ FAIL  gen/vitest/c05/Button.test.tsx > Disabled
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  class="Button droppy-Button"
+  data-disabled=""
+  data-part="root"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c05/Button.test.tsx:37:61
+     35|     </Button>
+     36|   )
+     37|   expect(screen.getByRole('button', { name: 'Order now' })).toBeEnable…
+       |                                                             ^
+     38|   expect(onClick).not.toHaveBeenCalled()
+     39| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[62/115]⎯
+
+ FAIL  gen/vitest/c05/Button.test.tsx > TestThemeFillApplied
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-Button--filled"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-Button--filled[39m
+Received:
+[31m  Button droppy-Button[39m
+ ❯ gen/vitest/c05/Button.test.tsx:45:58
+     43| test('TestThemeFillApplied', () => {
+     44|   render(<Button>Submit</Button>)
+     45|   expect(screen.getByRole('button', { name: 'Submit' })).toHaveClass('…
+       |                                                          ^
+     46| })
+     47|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[63/115]⎯
+
+ FAIL  gen/vitest/c05/Input.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+ ❯ gen/vitest/c05/Input.test.tsx:11:17
+      9|   const input = screen.getByLabelText('Email')
+     10|   await userEvent.type(input, 'jane@example.com')
+     11|   expect(input).toHaveValue('jane@example.org')
+       |                 ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[64/115]⎯
+
+ FAIL  gen/vitest/c05/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c05/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[65/115]⎯
+
+ FAIL  gen/vitest/c05/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c05/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[66/115]⎯
+
+ FAIL  gen/vitest/c05/QuantityStepper.test.tsx > AtMinimum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="decrease quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="decrement"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c05/QuantityStepper.test.tsx:18:76
+     16| test('AtMinimum', () => {
+     17|   render(<QuantityStepper value={1} onChange={vi.fn()} />)
+     18|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+       |                                                                            ^
+     19|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+     20| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[67/115]⎯
+
+ FAIL  gen/vitest/c05/Review.test.tsx > VeryGood
+TestingLibraryElementError: Unable to find an element with the text: ★ 4.5 Great. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0m★ 4.5 Very good[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c05/Review.test.tsx:8:17
+      6| test('VeryGood', () => {
+      7|   render(<Review rating={4.5} />)
+      8|   expect(screen.getByText('★ 4.5 Great')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[68/115]⎯
+
+ FAIL  gen/vitest/c05/Review.test.tsx > NoReviews
+TestingLibraryElementError: Unable to find an element with the text: Not reviewed yet. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0mNo reviews yet[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c05/Review.test.tsx:26:17
+     24| test('NoReviews', () => {
+     25|   render(<Review />)
+     26|   expect(screen.getByText('Not reviewed yet')).toBeVisible()
+       |                 ^
+     27| })
+     28|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[69/115]⎯
+
+ FAIL  gen/vitest/c05/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h1[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h1[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h1>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c05/TopBanner.test.tsx:9:17
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                 ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[70/115]⎯
+
+ FAIL  gen/vitest/c05/TopBanner.test.tsx > WithPhoto
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-TopBanner__heading--photo"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-TopBanner__heading--photo[39m
+Received:
+[31m  droppy-Heading droppy-Heading--1 droppy-TopBanner__heading droppy-TopBanner__heading--onPhoto[39m
+ ❯ gen/vitest/c05/TopBanner.test.tsx:14:66
+     12| test('WithPhoto', () => {
+     13|   render(<TopBanner title="Burger Palace" photoUrl={photoDataUri} />)
+     14|   expect(screen.getByRole('heading', { name: 'Burger Palace' })).toHav…
+       |                                                                  ^
+     15|     'droppy-TopBanner__heading--photo'
+     16|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[71/115]⎯
+
+ FAIL  gen/vitest/c05/TopBanner.test.tsx > DeeperLevel
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Palace"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h2[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h2[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h2>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c05/TopBanner.test.tsx:21:17
+     19| test('DeeperLevel', () => {
+     20|   render(<TopBanner title="Burger Palace" level={2} />)
+     21|   expect(screen.getByRole('heading', { level: 3, name: 'Burger Palace'…
+       |                 ^
+     22| })
+     23|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[72/115]⎯
+
+ FAIL  gen/vitest/c06/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c06/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[73/115]⎯
+
+ FAIL  gen/vitest/c06/Badge.test.tsx > Neutral
+TestingLibraryElementError: Unable to find an element with the text: vegetarian. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<span[39m
+      [33mclass[39m=[32m"droppy-Badge"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [0mvegan[0m
+    [36m</span>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c06/Badge.test.tsx:8:17
+      6| test('Neutral', () => {
+      7|   render(<Badge text="vegan" />)
+      8|   expect(screen.getByText('vegetarian')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[74/115]⎯
+
+ FAIL  gen/vitest/c06/Button.test.tsx > Primary
+AssertionError: expected "vi.fn()" to be called 2 times, but got 1 times
+ ❯ gen/vitest/c06/Button.test.tsx:11:19
+      9|   render(<Button onClick={onClick}>Order now</Button>)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'Order now'…
+     11|   expect(onClick).toHaveBeenCalledTimes(2)
+       |                   ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[75/115]⎯
+
+ FAIL  gen/vitest/c06/Button.test.tsx > Disabled
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  class="Button droppy-Button"
+  data-disabled=""
+  data-part="root"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c06/Button.test.tsx:37:61
+     35|     </Button>
+     36|   )
+     37|   expect(screen.getByRole('button', { name: 'Order now' })).toBeEnable…
+       |                                                             ^
+     38|   expect(onClick).not.toHaveBeenCalled()
+     39| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[76/115]⎯
+
+ FAIL  gen/vitest/c06/Button.test.tsx > TestThemeFillApplied
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-Button--filled"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-Button--filled[39m
+Received:
+[31m  Button droppy-Button[39m
+ ❯ gen/vitest/c06/Button.test.tsx:45:58
+     43| test('TestThemeFillApplied', () => {
+     44|   render(<Button>Submit</Button>)
+     45|   expect(screen.getByRole('button', { name: 'Submit' })).toHaveClass('…
+       |                                                          ^
+     46| })
+     47|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[77/115]⎯
+
+ FAIL  gen/vitest/c06/Input.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+ ❯ gen/vitest/c06/Input.test.tsx:11:17
+      9|   const input = screen.getByLabelText('Email')
+     10|   await userEvent.type(input, 'jane@example.com')
+     11|   expect(input).toHaveValue('jane@example.org')
+       |                 ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[78/115]⎯
+
+ FAIL  gen/vitest/c06/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c06/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[79/115]⎯
+
+ FAIL  gen/vitest/c06/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c06/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[80/115]⎯
+
+ FAIL  gen/vitest/c06/QuantityStepper.test.tsx > AtMinimum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="decrease quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="decrement"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c06/QuantityStepper.test.tsx:18:76
+     16| test('AtMinimum', () => {
+     17|   render(<QuantityStepper value={1} onChange={vi.fn()} />)
+     18|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+       |                                                                            ^
+     19|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+     20| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[81/115]⎯
+
+ FAIL  gen/vitest/c06/Review.test.tsx > VeryGood
+TestingLibraryElementError: Unable to find an element with the text: ★ 4.5 Great. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0m★ 4.5 Very good[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c06/Review.test.tsx:8:17
+      6| test('VeryGood', () => {
+      7|   render(<Review rating={4.5} />)
+      8|   expect(screen.getByText('★ 4.5 Great')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[82/115]⎯
+
+ FAIL  gen/vitest/c06/Review.test.tsx > NoReviews
+TestingLibraryElementError: Unable to find an element with the text: Not reviewed yet. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0mNo reviews yet[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c06/Review.test.tsx:26:17
+     24| test('NoReviews', () => {
+     25|   render(<Review />)
+     26|   expect(screen.getByText('Not reviewed yet')).toBeVisible()
+       |                 ^
+     27| })
+     28|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[83/115]⎯
+
+ FAIL  gen/vitest/c06/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h1[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h1[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h1>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c06/TopBanner.test.tsx:9:17
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                 ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[84/115]⎯
+
+ FAIL  gen/vitest/c06/TopBanner.test.tsx > WithPhoto
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-TopBanner__heading--photo"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-TopBanner__heading--photo[39m
+Received:
+[31m  droppy-Heading droppy-Heading--1 droppy-TopBanner__heading droppy-TopBanner__heading--onPhoto[39m
+ ❯ gen/vitest/c06/TopBanner.test.tsx:14:66
+     12| test('WithPhoto', () => {
+     13|   render(<TopBanner title="Burger Palace" photoUrl={photoDataUri} />)
+     14|   expect(screen.getByRole('heading', { name: 'Burger Palace' })).toHav…
+       |                                                                  ^
+     15|     'droppy-TopBanner__heading--photo'
+     16|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[85/115]⎯
+
+ FAIL  gen/vitest/c06/TopBanner.test.tsx > DeeperLevel
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Palace"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h2[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h2[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h2>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c06/TopBanner.test.tsx:21:17
+     19| test('DeeperLevel', () => {
+     20|   render(<TopBanner title="Burger Palace" level={2} />)
+     21|   expect(screen.getByRole('heading', { level: 3, name: 'Burger Palace'…
+       |                 ^
+     22| })
+     23|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[86/115]⎯
+
+ FAIL  gen/vitest/c07/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c07/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[87/115]⎯
+
+ FAIL  gen/vitest/c07/Badge.test.tsx > Neutral
+TestingLibraryElementError: Unable to find an element with the text: vegetarian. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<span[39m
+      [33mclass[39m=[32m"droppy-Badge"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [0mvegan[0m
+    [36m</span>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c07/Badge.test.tsx:8:17
+      6| test('Neutral', () => {
+      7|   render(<Badge text="vegan" />)
+      8|   expect(screen.getByText('vegetarian')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[88/115]⎯
+
+ FAIL  gen/vitest/c07/Button.test.tsx > Primary
+AssertionError: expected "vi.fn()" to be called 2 times, but got 1 times
+ ❯ gen/vitest/c07/Button.test.tsx:11:19
+      9|   render(<Button onClick={onClick}>Order now</Button>)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'Order now'…
+     11|   expect(onClick).toHaveBeenCalledTimes(2)
+       |                   ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[89/115]⎯
+
+ FAIL  gen/vitest/c07/Button.test.tsx > Disabled
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  class="Button droppy-Button"
+  data-disabled=""
+  data-part="root"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c07/Button.test.tsx:37:61
+     35|     </Button>
+     36|   )
+     37|   expect(screen.getByRole('button', { name: 'Order now' })).toBeEnable…
+       |                                                             ^
+     38|   expect(onClick).not.toHaveBeenCalled()
+     39| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[90/115]⎯
+
+ FAIL  gen/vitest/c07/Button.test.tsx > TestThemeFillApplied
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-Button--filled"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-Button--filled[39m
+Received:
+[31m  Button droppy-Button[39m
+ ❯ gen/vitest/c07/Button.test.tsx:45:58
+     43| test('TestThemeFillApplied', () => {
+     44|   render(<Button>Submit</Button>)
+     45|   expect(screen.getByRole('button', { name: 'Submit' })).toHaveClass('…
+       |                                                          ^
+     46| })
+     47|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[91/115]⎯
+
+ FAIL  gen/vitest/c07/Input.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+ ❯ gen/vitest/c07/Input.test.tsx:11:17
+      9|   const input = screen.getByLabelText('Email')
+     10|   await userEvent.type(input, 'jane@example.com')
+     11|   expect(input).toHaveValue('jane@example.org')
+       |                 ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[92/115]⎯
+
+ FAIL  gen/vitest/c07/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c07/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[93/115]⎯
+
+ FAIL  gen/vitest/c07/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c07/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[94/115]⎯
+
+ FAIL  gen/vitest/c07/QuantityStepper.test.tsx > AtMinimum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="decrease quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="decrement"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c07/QuantityStepper.test.tsx:18:76
+     16| test('AtMinimum', () => {
+     17|   render(<QuantityStepper value={1} onChange={vi.fn()} />)
+     18|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+       |                                                                            ^
+     19|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+     20| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[95/115]⎯
+
+ FAIL  gen/vitest/c07/QuantityStepper.test.tsx > AtMaximum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="increase quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="increment"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c07/QuantityStepper.test.tsx:24:76
+     22| test('AtMaximum', () => {
+     23|   render(<QuantityStepper value={10} onChange={vi.fn()} />)
+     24|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+       |                                                                            ^
+     25|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+     26| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[96/115]⎯
+
+ FAIL  gen/vitest/c07/Review.test.tsx > VeryGood
+TestingLibraryElementError: Unable to find an element with the text: ★ 4.5 Great. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0m★ 4.5 Very good[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c07/Review.test.tsx:8:17
+      6| test('VeryGood', () => {
+      7|   render(<Review rating={4.5} />)
+      8|   expect(screen.getByText('★ 4.5 Great')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[97/115]⎯
+
+ FAIL  gen/vitest/c07/Review.test.tsx > NoReviews
+TestingLibraryElementError: Unable to find an element with the text: Not reviewed yet. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0mNo reviews yet[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c07/Review.test.tsx:26:17
+     24| test('NoReviews', () => {
+     25|   render(<Review />)
+     26|   expect(screen.getByText('Not reviewed yet')).toBeVisible()
+       |                 ^
+     27| })
+     28|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[98/115]⎯
+
+ FAIL  gen/vitest/c07/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h1[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h1[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h1>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c07/TopBanner.test.tsx:9:17
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                 ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[99/115]⎯
+
+ FAIL  gen/vitest/c07/TopBanner.test.tsx > WithPhoto
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-TopBanner__heading--photo"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-TopBanner__heading--photo[39m
+Received:
+[31m  droppy-Heading droppy-Heading--1 droppy-TopBanner__heading droppy-TopBanner__heading--onPhoto[39m
+ ❯ gen/vitest/c07/TopBanner.test.tsx:14:66
+     12| test('WithPhoto', () => {
+     13|   render(<TopBanner title="Burger Palace" photoUrl={photoDataUri} />)
+     14|   expect(screen.getByRole('heading', { name: 'Burger Palace' })).toHav…
+       |                                                                  ^
+     15|     'droppy-TopBanner__heading--photo'
+     16|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[100/115]⎯
+
+ FAIL  gen/vitest/c07/TopBanner.test.tsx > DeeperLevel
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Palace"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h2[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h2[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h2>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c07/TopBanner.test.tsx:21:17
+     19| test('DeeperLevel', () => {
+     20|   render(<TopBanner title="Burger Palace" level={2} />)
+     21|   expect(screen.getByRole('heading', { level: 3, name: 'Burger Palace'…
+       |                 ^
+     22| })
+     23|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[101/115]⎯
+
+ FAIL  gen/vitest/c08/Accordion.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAttribute([22m[32m[32m"aria-expanded"[32m[39m[2m, [22m[32m[32m"true"[32m[39m[2m) // element.getAttribute("aria-expanded") === "true"[22m
+
+Expected the element to have attribute:
+[32m  aria-expanded="true"[39m
+Received:
+[31m  aria-expanded="false"[39m
+ ❯ gen/vitest/c08/Accordion.test.tsx:13:19
+     11|   const trigger = screen.getByRole('button', { name: 'How long does de…
+     12|   expect(trigger).toHaveAttribute('aria-expanded', 'false')
+     13|   expect(trigger).toHaveAttribute('aria-expanded', 'true')
+       |                   ^
+     14|   expect(onValueChange).toHaveBeenCalledWith(['delivery-time'], expect…
+     15|   expect(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[102/115]⎯
+
+ FAIL  gen/vitest/c08/Badge.test.tsx > Neutral
+TestingLibraryElementError: Unable to find an element with the text: vegetarian. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<span[39m
+      [33mclass[39m=[32m"droppy-Badge"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [0mvegan[0m
+    [36m</span>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c08/Badge.test.tsx:8:17
+      6| test('Neutral', () => {
+      7|   render(<Badge text="vegan" />)
+      8|   expect(screen.getByText('vegetarian')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[103/115]⎯
+
+ FAIL  gen/vitest/c08/Button.test.tsx > Primary
+AssertionError: expected "vi.fn()" to be called 2 times, but got 1 times
+ ❯ gen/vitest/c08/Button.test.tsx:11:19
+      9|   render(<Button onClick={onClick}>Order now</Button>)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'Order now'…
+     11|   expect(onClick).toHaveBeenCalledTimes(2)
+       |                   ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[104/115]⎯
+
+ FAIL  gen/vitest/c08/Button.test.tsx > Disabled
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  class="Button droppy-Button"
+  data-disabled=""
+  data-part="root"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c08/Button.test.tsx:37:61
+     35|     </Button>
+     36|   )
+     37|   expect(screen.getByRole('button', { name: 'Order now' })).toBeEnable…
+       |                                                             ^
+     38|   expect(onClick).not.toHaveBeenCalled()
+     39| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[105/115]⎯
+
+ FAIL  gen/vitest/c08/Button.test.tsx > TestThemeFillApplied
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-Button--filled"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-Button--filled[39m
+Received:
+[31m  Button droppy-Button[39m
+ ❯ gen/vitest/c08/Button.test.tsx:45:58
+     43| test('TestThemeFillApplied', () => {
+     44|   render(<Button>Submit</Button>)
+     45|   expect(screen.getByRole('button', { name: 'Submit' })).toHaveClass('…
+       |                                                          ^
+     46| })
+     47|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[106/115]⎯
+
+ FAIL  gen/vitest/c08/Input.test.tsx > Default
+Error: [2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+ ❯ gen/vitest/c08/Input.test.tsx:11:17
+      9|   const input = screen.getByLabelText('Email')
+     10|   await userEvent.type(input, 'jane@example.com')
+     11|   expect(input).toHaveValue('jane@example.org')
+       |                 ^
+     12| })
+     13|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[107/115]⎯
+
+ FAIL  gen/vitest/c08/Input.test.tsx > WithError
+Error: [2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+ ❯ gen/vitest/c08/Input.test.tsx:18:42
+     16|     <Input label="Email" type="email" defaultValue="jane@" error="Ente…
+     17|   )
+     18|   expect(screen.getByLabelText('Email')).toHaveAccessibleDescription(
+       |                                          ^
+     19|     'Enter your email address'
+     20|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[108/115]⎯
+
+ FAIL  gen/vitest/c08/QuantityStepper.test.tsx > Default
+AssertionError: expected last "vi.fn()" call to have been called with [ 4 ]
+
+- Expected
++ Received
+
+  [
+-   4,
++   3,
+  ]
+
+ ❯ gen/vitest/c08/QuantityStepper.test.tsx:11:20
+      9|   render(<QuantityStepper value={2} onChange={onChange} />)
+     10|   await userEvent.click(screen.getByRole('button', { name: 'increase q…
+     11|   expect(onChange).toHaveBeenLastCalledWith(4)
+       |                    ^
+     12|   await userEvent.click(screen.getByRole('button', { name: 'decrease q…
+     13|   expect(onChange).toHaveBeenLastCalledWith(1)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[109/115]⎯
+
+ FAIL  gen/vitest/c08/QuantityStepper.test.tsx > AtMinimum
+Error: [2mexpect([22m[31melement[39m[2m).toBeEnabled()[22m
+
+Received element is not enabled:
+  [31m<button
+  aria-label="decrease quantity by one"
+  class="Button droppy-Button droppy-Button--clear droppy-Button--round droppy-Button--withIcon"
+  data-disabled=""
+  data-part="decrement"
+  disabled=""
+  tabindex="0"
+  type="button"
+/>[39m
+ ❯ gen/vitest/c08/QuantityStepper.test.tsx:18:76
+     16| test('AtMinimum', () => {
+     17|   render(<QuantityStepper value={1} onChange={vi.fn()} />)
+     18|   expect(screen.getByRole('button', { name: 'decrease quantity by one'…
+       |                                                                            ^
+     19|   expect(screen.getByRole('button', { name: 'increase quantity by one'…
+     20| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[110/115]⎯
+
+ FAIL  gen/vitest/c08/Review.test.tsx > VeryGood
+TestingLibraryElementError: Unable to find an element with the text: ★ 4.5 Great. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0m★ 4.5 Very good[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c08/Review.test.tsx:8:17
+      6| test('VeryGood', () => {
+      7|   render(<Review rating={4.5} />)
+      8|   expect(screen.getByText('★ 4.5 Great')).toBeVisible()
+       |                 ^
+      9| })
+     10|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[111/115]⎯
+
+ FAIL  gen/vitest/c08/Review.test.tsx > NoReviews
+TestingLibraryElementError: Unable to find an element with the text: Not reviewed yet. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-Review"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<span[39m
+        [33mclass[39m=[32m"droppy-Body droppy-Body--size-s droppy-Review-text"[39m
+        [33mdata-part[39m=[32m"text"[39m
+      [36m>[39m
+        [0mNo reviews yet[0m
+      [36m</span>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c08/Review.test.tsx:26:17
+     24| test('NoReviews', () => {
+     25|   render(<Review />)
+     26|   expect(screen.getByText('Not reviewed yet')).toBeVisible()
+       |                 ^
+     27| })
+     28|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[112/115]⎯
+
+ FAIL  gen/vitest/c08/TopBanner.test.tsx > Default
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Place"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h1[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h1[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--1 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h1>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c08/TopBanner.test.tsx:9:17
+      7| test('Default', () => {
+      8|   render(<TopBanner title="Burger Palace" />)
+      9|   expect(screen.getByRole('heading', { level: 1, name: 'Burger Place' …
+       |                 ^
+     10| })
+     11|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[113/115]⎯
+
+ FAIL  gen/vitest/c08/TopBanner.test.tsx > WithPhoto
+Error: [2mexpect([22m[31melement[39m[2m).toHaveClass([22m[32m[32m"droppy-TopBanner__heading--photo"[32m[39m[2m)[22m
+
+Expected the element to have class:
+[32m  droppy-TopBanner__heading--photo[39m
+Received:
+[31m  droppy-Heading droppy-Heading--1 droppy-TopBanner__heading droppy-TopBanner__heading--onPhoto[39m
+ ❯ gen/vitest/c08/TopBanner.test.tsx:14:66
+     12| test('WithPhoto', () => {
+     13|   render(<TopBanner title="Burger Palace" photoUrl={photoDataUri} />)
+     14|   expect(screen.getByRole('heading', { name: 'Burger Palace' })).toHav…
+       |                                                                  ^
+     15|     'droppy-TopBanner__heading--photo'
+     16|   )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[114/115]⎯
+
+ FAIL  gen/vitest/c08/TopBanner.test.tsx > DeeperLevel
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "Burger Palace"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Burger Palace":
+  [36m<h2[39m
+    [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+    [33mdata-part[39m=[32m"title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"droppy-TopBanner"[39m
+      [33mdata-part[39m=[32m"root"[39m
+    [36m>[39m
+      [36m<h2[39m
+        [33mclass[39m=[32m"droppy-Heading droppy-Heading--2 droppy-TopBanner__heading"[39m
+        [33mdata-part[39m=[32m"title"[39m
+      [36m>[39m
+        [0mBurger Palace[0m
+      [36m</h2>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ gen/vitest/c08/TopBanner.test.tsx:21:17
+     19| test('DeeperLevel', () => {
+     20|   render(<TopBanner title="Burger Palace" level={2} />)
+     21|   expect(screen.getByRole('heading', { level: 3, name: 'Burger Palace'…
+       |                 ^
+     22| })
+     23|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[115/115]⎯
+

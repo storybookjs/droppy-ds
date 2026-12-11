@@ -1,0 +1,9 @@
+
+ RUN  v4.1.10 /home/user/storybookjs/droppy-ds/bench
+
+
+ Test Files  56 passed (56)
+      Tests  288 passed (288)
+   Start at  21:09:40
+   Duration  12.61s (transform 826ms, setup 8.18s, import 3.06s, tests 3.71s, environment 15.22s)
+

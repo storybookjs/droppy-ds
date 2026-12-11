@@ -1,0 +1,150 @@
+
+Running 12 tests using 2 workers
+
+  ✘   1 bench/gen/pw/c01/Button.spec.tsx:5:1 › Primary (273ms)
+  ✓   3 bench/gen/pw/c01/Button.spec.tsx:12:1 › Clear (130ms)
+  ✓   4 bench/gen/pw/c01/Button.spec.tsx:16:1 › Large (111ms)
+  ✓   5 bench/gen/pw/c01/Button.spec.tsx:20:1 › WithIcon (100ms)
+  ✓   6 bench/gen/pw/c01/Button.spec.tsx:24:1 › RoundIconOnly (100ms)
+  ✘   2 bench/gen/pw/c01/Input.spec.tsx:5:1 › Default (2.3s)
+  ✘   7 bench/gen/pw/c01/Button.spec.tsx:28:1 › Disabled (2.1s)
+  ✘   8 bench/gen/pw/c01/Input.spec.tsx:12:1 › WithError (2.2s)
+  ✓  10 bench/gen/pw/c01/Input.spec.tsx:21:1 › Disabled (176ms)
+  ✓  11 bench/gen/pw/c01/Input.spec.tsx:25:1 › Anatomy (123ms)
+  ✘   9 bench/gen/pw/c01/Button.spec.tsx:39:1 › TestThemeFillApplied (2.2s)
+  ✓  12 bench/gen/pw/c01/Button.spec.tsx:47:1 › Anatomy (157ms)
+
+
+  1) bench/gen/pw/c01/Button.spec.tsx:5:1 › Primary ────────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 2
+    Received: 1
+
+       7 |   await mount(<Button onClick={() => clicks++}>Order now</Button>)
+       8 |   await page.getByRole('button', { name: 'Order now' }).click()
+    >  9 |   expect(clicks).toBe(2)
+         |                  ^
+      10 | })
+      11 |
+      12 | test('Clear', async ({ mount }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c01/Button.spec.tsx:9:18
+
+    Error Context: test-results/c01-Button-Primary/error-context.md
+
+  2) bench/gen/pw/c01/Button.spec.tsx:28:1 › Disabled ──────────────────────────────────────────────
+
+    Error: expect(locator).toBeEnabled() failed
+
+    Locator:  getByRole('button', { name: 'Order now' })
+    Expected: enabled
+    Received: disabled
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toBeEnabled" with timeout 2000ms
+      - waiting for getByRole('button', { name: 'Order now' })
+        21 × locator resolved to <button disabled tabindex="0" type="button" data-disabled="" data-part="root" class="Button droppy-Button">Order now</button>
+           - unexpected value "disabled"
+
+
+      33 |     </Button>
+      34 |   )
+    > 35 |   await expect(page.getByRole('button', { name: 'Order now' })).toBeEnabled()
+         |                                                                 ^
+      36 |   expect(clicks).toBe(0)
+      37 | })
+      38 |
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c01/Button.spec.tsx:35:65
+
+    Error Context: test-results/c01-Button-Disabled/error-context.md
+
+  3) bench/gen/pw/c01/Button.spec.tsx:39:1 › TestThemeFillApplied ──────────────────────────────────
+
+    Error: expect(locator).toHaveCSS(expected) failed
+
+    Locator:  getByRole('button', { name: 'Submit' })
+    Expected: "rgb(0, 0, 0)"
+    Received: "rgb(32, 32, 32)"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveCSS" with timeout 2000ms
+      - waiting for getByRole('button', { name: 'Submit' })
+        21 × locator resolved to <button tabindex="0" type="button" data-part="root" class="Button droppy-Button">Submit</button>
+           - unexpected value "rgb(32, 32, 32)"
+
+
+      39 | test('TestThemeFillApplied', async ({ mount, page }) => {
+      40 |   await mount(<Button>Submit</Button>)
+    > 41 |   await expect(page.getByRole('button', { name: 'Submit' })).toHaveCSS(
+         |                                                              ^
+      42 |     'background-color',
+      43 |     'rgb(0, 0, 0)'
+      44 |   )
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c01/Button.spec.tsx:41:62
+
+    Error Context: test-results/c01-Button-TestThemeFillApplied/error-context.md
+
+  4) bench/gen/pw/c01/Input.spec.tsx:5:1 › Default ─────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "jane@example.org"
+    Received: "jane@example.com"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveValue" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        21 × locator resolved to <input type="email" data-dirty="" data-filled="" data-focused="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" placeholder="you@example.com" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "jane@example.com"
+
+
+       7 |   const input = page.getByLabel('Email')
+       8 |   await input.pressSequentially('jane@example.com')
+    >  9 |   await expect(input).toHaveValue('jane@example.org')
+         |                       ^
+      10 | })
+      11 |
+      12 | test('WithError', async ({ mount, page }) => {
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c01/Input.spec.tsx:9:23
+
+    Error Context: test-results/c01-Input-Default/error-context.md
+
+  5) bench/gen/pw/c01/Input.spec.tsx:12:1 › WithError ──────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAccessibleDescription(expected) failed
+
+    Locator:  getByLabel('Email')
+    Expected: "Enter your email address"
+    Received: "Enter a valid email address"
+    Timeout:  2000ms
+
+    Call log:
+      - Expect "toHaveAccessibleDescription" with timeout 2000ms
+      - waiting for getByLabel('Email')
+        21 × locator resolved to <input type="email" value="jane@" data-filled="" id="base-ui-_r_0_" autocomplete="off" data-part="control" class="Input droppy-Input" aria-labelledby="base-ui-_r_1_" aria-describedby="base-ui-_r_3_"/>
+           - unexpected value "Enter a valid email address"
+
+
+      14 |     <Input label="Email" type="email" defaultValue="jane@" error="Enter a valid email address" />
+      15 |   )
+    > 16 |   await expect(page.getByLabel('Email')).toHaveAccessibleDescription(
+         |                                          ^
+      17 |     'Enter your email address'
+      18 |   )
+      19 | })
+        at /home/user/storybookjs/droppy-ds/bench/gen/pw/c01/Input.spec.tsx:16:42
+
+    Error Context: test-results/c01-Input-WithError/error-context.md
+
+  5 failed
+    bench/gen/pw/c01/Button.spec.tsx:5:1 › Primary ─────────────────────────────────────────────────
+    bench/gen/pw/c01/Button.spec.tsx:28:1 › Disabled ───────────────────────────────────────────────
+    bench/gen/pw/c01/Button.spec.tsx:39:1 › TestThemeFillApplied ───────────────────────────────────
+    bench/gen/pw/c01/Input.spec.tsx:5:1 › Default ──────────────────────────────────────────────────
+    bench/gen/pw/c01/Input.spec.tsx:12:1 › WithError ───────────────────────────────────────────────
+  7 passed (7.5s)

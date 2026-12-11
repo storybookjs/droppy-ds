@@ -1,0 +1,4 @@
+
+Running 36 tests using 4 workers
+····································
+  36 passed (3.4s)
