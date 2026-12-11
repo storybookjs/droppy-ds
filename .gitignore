@@ -19,3 +19,4 @@ bench/node_modules/
 bench/.vitest-attachments/
 bench/results.backup.jsonl
 test-results/
+bench/playwright/.cache/
