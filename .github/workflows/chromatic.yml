@@ -1,0 +1,41 @@
+name: Chromatic
+
+# Publishes Storybook to Chromatic on every push to main. The published build
+# also serves the Storybook MCP server that coding agents in consuming apps
+# connect to, so main always has an up-to-date MCP URL.
+#
+# Requires the CHROMATIC_PROJECT_TOKEN repository secret.
+
+on:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  chromatic:
+    name: Run Chromatic
+    runs-on: ubuntu-latest
+    steps:
+      # Chromatic needs the full history to find the baseline build.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Run Chromatic
+        uses: chromaui/action@latest
+        with:
+          projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
+          # Visual changes are reviewed in Chromatic; they should not fail main.
+          exitZeroOnChanges: true

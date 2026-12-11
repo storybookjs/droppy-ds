@@ -11,25 +11,31 @@ export type TabItem = {
   label: ReactNode
   /** Rendered inside the panel when this tab is active. */
   content: ReactNode
+  /** Blocks selecting this tab by pointer or keyboard. */
   disabled?: boolean
 }
 
 export type TabsProps = {
+  /** The tabs, in display order. Each renders a tab button and the panel it switches to. */
   tabs: TabItem[]
+  /** Value of the tab active on first render, when uncontrolled. Defaults to the first tab. */
   defaultValue?: string
+  /** Value of the active tab, when controlled. Pair with `onValueChange`. */
   value?: string
+  /** Called with the tab's value when the person activates a different tab. */
   onValueChange?: (value: string) => void
+  /** Extra class names for the root element, merged with the component's own. */
   className?: string
 }
 
 /**
- * A set of panels, one visible at a time, switched by a row of tab buttons —
- * settings sections, a profile's sub-views, anything reviewed one part at a
- * time rather than all at once.
+ * A set of panels shown one at a time, switched by a row of tab buttons.
  *
- * Base UI's `Tabs` supplies the roving focus, activation timing, and the
- * animated `Indicator` underline; this covers the common case of a static
- * list of tabs with a label and panel content each.
+ * For a restaurant's menu sections, a profile's sub-views, anything reviewed
+ * one part at a time rather than all at once. Base UI's `Tabs` supplies the
+ * roving focus, activation timing, and the animated `Indicator`; this covers
+ * the common case of a static list of tabs with a label and panel content
+ * each.
  */
 export const Tabs = ({ tabs, defaultValue, value, onValueChange, className }: TabsProps) => (
   <BaseTabs.Root

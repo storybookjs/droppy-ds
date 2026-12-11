@@ -1,0 +1,51 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as TooltipStories from './Tooltip.stories'
+
+<Meta of={TooltipStories} />
+
+# Tooltip
+
+A short hint shown on hover and keyboard focus for a control whose face does not explain it.
+
+```tsx
+import { Tooltip, TooltipProvider } from '@droppy-ui/design-system'
+```
+
+<Canvas of={TooltipStories.OnIconOnlyButton} />
+
+## When to use
+
+- An icon-only control in a header or toolbar: the cart, the theme switch, a close button
+- An icon-only action repeated on every row, such as "Remove from cart" beside each cart line
+
+## When not to use
+
+- To report the result of an action ("Added to cart"), use [Toast](?path=/docs/components-toast--docs). A Tooltip describes one control and shows only while that control is hovered or focused; a Toast is raised by an event and appears on its own in the corner of the page
+- For content people must read or act on, such as a question or a form, use [Modal](?path=/docs/components-modal--docs)
+- To explain a problem with a field's value, use the `error` prop of [Input](?path=/docs/components-input--docs), which stays visible next to the field
+- For a status that should always be visible, such as "New", use [Badge](?path=/docs/components-badge--docs)
+
+## Do
+
+- Give the trigger its own accessible name, e.g. `aria-label` on an icon-only Button; the tip is a visual supplement and is not announced with the control
+- Keep `label` to a few words that name the action: "View cart", "Switch to dark mode"
+- Pass exactly one focusable control as the child; it becomes the trigger itself, with no wrapper element
+- Wrap neighbouring tooltips in one `TooltipProvider`, so that moving between them does not replay the opening delay
+
+## Don't
+
+- Don't put information in the tip that is available nowhere else; it only shows while the trigger is hovered or focused
+- Don't put links or buttons in `label`: keyboard focus stays on the trigger and cannot reach them
+- Don't use plain text or a bare icon as the trigger; keyboard users could never focus it to open the tip
+- Don't add a tooltip to a control whose visible label already says the same thing
+
+## Props
+
+<ArgTypes of={TooltipStories} />
+
+## Related
+
+- [Toast](?path=/docs/components-toast--docs)
+- [Button](?path=/docs/components-button--docs)
+- [IconButton](?path=/docs/components-iconbutton--docs)
+- [Badge](?path=/docs/components-badge--docs)

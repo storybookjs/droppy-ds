@@ -1,0 +1,61 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Guidelines/Design tokens" />
+
+# Design tokens
+
+Every visual value in Droppy is a CSS custom property prefixed `--ds-`, loaded by `@droppy-ui/design-system/styles.css`. Components already use them. Reach for a token only when you style something the design system has no component for.
+
+## Rules
+
+- Use semantic tokens (`--ds-color-*`, `--ds-space-*`, `--ds-radius-*`...), which change with the theme
+- Don't use `--ds-palette-*` tokens in app code: they are the raw colour ramps behind the semantic tokens and do not change between light and dark
+- Don't hard-code hex colours, pixel radii, shadows or durations when a token exists
+- Don't redefine `--ds-*` properties in app CSS to restyle a component; that changes every component that shares the token
+- Pick a colour token by its role (surface, text, action), not by how it looks in the light theme. `--ds-color-action-primary` is near-black in light and green in dark
+
+## Colour
+
+| Role    | Tokens                                                                                                          | Use for                                                                                                                             |
+| ------- | --------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Surface | `--ds-color-surface-page`, `-card`, `-sunken`, `-overlay`, `-inverse`, `-highlight`, `-info`                    | Backgrounds: the page, a raised card, a recessed area, a popup, an inverted block, a positive highlight, an informational highlight |
+| Text    | `--ds-color-text-primary`, `-secondary`, `-hint`, `-label`, `-label-active`, `-on-inverse`, `-error`, `-review` | Body copy, supporting copy, hints, form labels, text on an inverse surface, error messages, review scores                           |
+| Action  | `--ds-color-action-primary`, `-primary-hover`, `-on-primary`, `-subtle-hover`                                   | Filled controls, their hover fill, the text on them, and the hover fill of clear controls                                           |
+| Border  | `--ds-color-border-subtle`                                                                                      | Dividers and hairline borders                                                                                                       |
+| Focus   | `--ds-color-focus-ring`, `--ds-color-focus-halo`                                                                | Only through `--ds-shadow-focus`                                                                                                    |
+| Icon    | `--ds-color-icon-default`                                                                                       | Icon strokes                                                                                                                        |
+
+Always pair a surface with the matching text token: `text-on-inverse` on `surface-inverse`, `action-on-primary` on `action-primary`. Badge, chip, skeleton and progress colours (`--ds-color-badge-*`, `-chip-*`, `-skeleton-*`, `-progress-*`) belong to their components; don't reuse them elsewhere.
+
+## Typography
+
+- Families: `--ds-type-family-heading` (Montserrat) for headings, `--ds-type-family-body` (Hind) for everything else
+- Composite styles: `--ds-type-style-{name}-{font-family,font-size,font-weight,letter-spacing,line-height}`. Set all five together so a style stays intact
+- Sizes: `--ds-type-size-2xs` (0.72rem), `xs` (0.9rem), `sm` (1rem), `md` (1.125rem), `lg` (1.4rem), `xl` (1.75rem), `2xl` (2.19rem), `3xl` (2.74rem)
+- Weights: `--ds-type-weight-regular` (400), `medium` (500), `bold` (700), `black` (900)
+
+| Style            | Use for                                                        |
+| ---------------- | -------------------------------------------------------------- |
+| `h1`, `h2`, `h3` | Heading levels 1 to 3                                          |
+| `h4`             | Overlay and section titles: dialogs, drawers, fieldset legends |
+| `body`           | Default copy                                                   |
+| `small`          | Buttons, inputs, field labels, small copy                      |
+| `xs`             | UI chrome (menus, lists, tabs, item text) and captions         |
+| `xxs`            | Captions                                                       |
+
+Prefer the `Heading` and `Body` components over setting type tokens by hand.
+
+## Space, radius, shadow, motion
+
+| Group  | Tokens                                                                                                                                                                |
+| ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Space  | `--ds-space-3xs` (0.25rem), `2xs` (0.5rem), `xs` (1rem), `sm` (1.5rem), `md` (2rem), `lg` (3.25rem), `xl` (5.25rem)                                                   |
+| Radius | `--ds-radius-control` (4px: buttons, inputs), `card` (8px: cards, tooltips, raised surfaces), `sheet` (16px: dialogs, drawers), `pill` (32px), `round` (50%: circles) |
+| Shadow | `--ds-shadow-lift` (small raised popups such as tooltips), `--ds-shadow-overlay` (dialogs, drawers), `--ds-shadow-focus` (the focus ring)                             |
+| Motion | `--ds-motion-fast` (150ms: hover states), `base` (250ms: theme cross-fade), `slow` (300ms: overlay transitions), all with `--ds-motion-ease` (ease-in)                |
+
+Radius is a ladder: the more a surface floats above the page, the larger its radius.
+
+## Breakpoints
+
+`sm` 640px, `md` 768px, `lg` 1024px, `xl` 1440px, used mobile-first with `min-width`. The `--ds-breakpoint-*` properties are reference values only: a custom property cannot be read inside a media query, so write the pixel value, e.g. `@media (min-width: 768px)`.

@@ -6,7 +6,7 @@ import { Icon, type IconName } from '../Icon'
 import { cx } from '../../utils/cx'
 
 type DefaultProps = {
-  /** Strips the fill, leaving just the label — for secondary actions. */
+  /** Strips the fill, leaving just the label. For secondary actions next to a filled one. */
   clear?: boolean
   /** Fully rounded, for icon-only affordances like a close button. */
   round?: boolean
@@ -14,20 +14,24 @@ type DefaultProps = {
   large?: boolean
   /** Renders an icon before the label. */
   icon?: IconName
-  /** Overrides the icon's rendered size. */
+  /** Overrides the icon's rendered size, in pixels. */
   iconSize?: number
+  /** Blocks activation and dims the button. Say nearby why the action is unavailable. */
   disabled?: boolean
+  /** The label. Name the outcome ("Place order"), not the gesture ("Click here"). */
   children?: ReactNode
+  /** Called when the button is activated by pointer or keyboard. Not called while disabled. */
   onClick?: () => void
 }
 
 export type ButtonProps = DefaultProps & Omit<ComponentProps<'button'>, keyof DefaultProps>
 
 /**
- * The primary action control.
+ * Triggers an action on the current page: submitting, confirming, opening an
+ * overlay. Filled by default for the main action; `clear` for secondary ones.
  *
- * Chrome (fill, radius, focus ring, typeface, disabled state) comes from
- * the theme layer; Droppy layers the variants and the icon slot on top.
+ * Renders a native `<button type="button">` and forwards every other button
+ * attribute, so `type="submit"` and `aria-label` work as usual.
  */
 export const Button = ({
   children,

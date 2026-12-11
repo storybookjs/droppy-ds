@@ -1,0 +1,53 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as NumberFieldStories from './NumberField.stories'
+
+<Meta of={NumberFieldStories} />
+
+# NumberField
+
+A typeable number input with minus/plus buttons, for amounts that are quicker to type than to tap.
+
+```tsx
+import { NumberField } from '@droppy-ui/design-system'
+```
+
+<Canvas of={NumberFieldStories.GuestCountWithMinAndMax} />
+
+## When to use
+
+- An amount with a wide or open range: a tip for the courier, the party size of a group order
+- A number that needs a format or a fractional step, e.g. pounds in 50p steps through `format` and `step`
+- A numeric field that submits with a form through `name`
+
+## When not to use
+
+- For the count of one dish in the cart or the order dialog, use [QuantityStepper](?path=/docs/components-quantitystepper--docs). It is two buttons around a plain count: no typing, no visible label, one tap per unit within a small range (1 to 10 by default)
+- For digits that are not an amount (a phone number, a postcode), use [Input](?path=/docs/components-input--docs): stepping, clamping and number formatting would corrupt them
+- To choose among a few fixed numbers, such as 1 to 4 servings, use [Select](?path=/docs/components-select--docs)
+
+## Do
+
+- Always pass `label`: it is the only thing that names the input, and dragging it scrubs the value
+- Set `min` and `max` whenever the range is bounded: a typed value beyond them snaps to the bound when the field loses focus
+- Handle `null` in `onValueChange`: that is what arrives when the person empties the field
+- Use `onValueCommitted` for costly reactions such as re-pricing: `onValueChange` fires on every keystroke, the committed callback once per button press or blur
+- Use `format` to show a unit such as a currency inside the field, with a `step` that matches it
+
+<Canvas of={NumberFieldStories.CurrencyFormatWithHalfSteps} />
+
+## Don't
+
+- Don't rely on `aria-label` in place of `label`: it lands on the wrapper and leaves the input unnamed for screen readers
+- Don't read the value from the input's text: with `format` it shows "£2.50" while the callbacks give `2.5`
+- Don't expect a slot for a validation message: there is no `error` prop, so explain a rejected amount in your own markup
+- Don't add instructions for reaching the plus and minus buttons by keyboard: they are skipped by Tab, and the arrow keys step the value from the input
+
+## Props
+
+<ArgTypes of={NumberFieldStories} />
+
+## Related
+
+- [QuantityStepper](?path=/docs/components-quantitystepper--docs)
+- [Input](?path=/docs/components-input--docs)
+- [Select](?path=/docs/components-select--docs)

@@ -10,10 +10,11 @@ export type ToastProviderProps = {
   children?: ReactNode
   /** Where to portal the toast stack. Accepts an element or a selector; defaults to the body. */
   container?: HTMLElement | string | null
-  /** The default time (ms) before a toast auto-dismisses. `0` disables auto-dismiss. */
+  /** The default time (ms) before a toast auto-dismisses; 5000 when unset. `0` disables auto-dismiss. */
   timeout?: number
   /** The maximum number of toasts shown at once; older ones are marked limited rather than removed. */
   limit?: number
+  /** Extra class names for the toast stack's viewport, merged with the component's own. */
   className?: string
 }
 
@@ -38,13 +39,13 @@ function ToastStack() {
 }
 
 /**
- * A stack of transient, self-dismissing notifications, portaled to the corner
- * of the page.
+ * Hosts the self-dismissing notifications that components raise with the `useToast` hook.
  *
- * Toast has no trigger and no open prop of its own — a consuming app wraps
+ * Toast has no trigger and no open prop of its own: a consuming app wraps
  * its tree once in this provider, then raises toasts imperatively through
- * `useToast().add(...)`. This component owns the only rendering of the toast
- * list; there is nothing else to compose by hand.
+ * `useToast().add(...)`. The stack is portalled to the bottom corner of the
+ * page, and each toast renders its title, its description and a "Dismiss"
+ * button; there is nothing else to compose by hand.
  */
 export const ToastProvider = ({
   children,
@@ -73,8 +74,9 @@ export const ToastProvider = ({
 /**
  * Raises and manages toasts from anywhere beneath `ToastProvider`.
  *
- * A thin re-export of Base UI's toast manager hook: `add` queues a toast and
- * returns its id, and `promise` chains a loading toast through to success or
- * error so async work reports its own outcome.
+ * A thin re-export of Base UI's toast manager hook: `add` queues a toast
+ * (`title`, `description`, `type`, `timeout`) and returns its id, and
+ * `promise` chains a loading toast through to success or error so async work
+ * reports its own outcome.
  */
 export const useToast = BaseToast.useToastManager

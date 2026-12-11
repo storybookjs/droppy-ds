@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as PageTemplateStories from './PageTemplate.stories'
+
+<Meta of={PageTemplateStories} />
+
+# PageTemplate
+
+The outer shell of a page: an optional header, the `<main>` content area and an optional footer.
+
+```tsx
+import { PageTemplate } from '@droppy-ui/design-system'
+```
+
+<Canvas of={PageTemplateStories.FullPageTemplate} />
+
+## When to use
+
+- As the root of every routed page, so the header, content and footer are stacked the same way everywhere
+- A short page such as a 404 or an empty cart, where the footer should still sit near the bottom of the screen
+- A focused step such as order confirmation: pass only children and leave both slots empty
+
+## When not to use
+
+- To centre content and cap its width, use [Container](?path=/docs/components-container--docs) inside the template. A PageTemplate adds no width limit or padding
+- To title a group of content within the page, use [PageSection](?path=/docs/components-pagesection--docs)
+- For content that opens over the page, such as the cart or a confirmation, use [Sidebar](?path=/docs/components-sidebar--docs) or [Modal](?path=/docs/components-modal--docs)
+
+## Do
+
+- Render one PageTemplate per page: it owns the page's single `<main>` landmark
+- Wrap what you pass to `header` and `footer` in your own `<header>` and `<footer>` elements: the template adds no landmark around the slots
+- Put everything specific to the page, including its `h1`, in children so it lands inside `<main>`
+- Pass the same header and footer on every page, so only the content changes as people navigate
+
+## Don't
+
+- Don't render another `<main>` in the children: the template already provides it
+- Don't put page content in `header` or `footer`: they render outside `<main>`, where landmark navigation will not find it
+- Don't count on it to pin the footer to the bottom edge: the content area only reserves the viewport height minus 200px
+- Don't add page padding through `className`: the root wraps the header and footer too, so they would be inset as well
+
+## Props
+
+<ArgTypes of={PageTemplateStories} />
+
+## Related
+
+- [Container](?path=/docs/components-container--docs)
+- [PageSection](?path=/docs/components-pagesection--docs)
+- [TopBanner](?path=/docs/components-topbanner--docs)
+- [FooterCard](?path=/docs/components-footercard--docs)
+- [ErrorBlock](?path=/docs/components-errorblock--docs)

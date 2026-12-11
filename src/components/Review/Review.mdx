@@ -1,0 +1,53 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ReviewStories from './Review.stories'
+
+<Meta of={ReviewStories} />
+
+# Review
+
+A one-line rating summary: a star, the score and a verdict, such as "★ 4.5 Very good".
+
+```tsx
+import { Review } from '@droppy-ui/design-system'
+```
+
+<Canvas of={ReviewStories.RatingWithVerdict} />
+
+## When to use
+
+- The rating line of a restaurant tile or a dish card, under its name
+- The rating next to a restaurant's name at the top of its page or in an order summary
+- A restaurant with no ratings yet, where the line reads "No reviews yet" instead of a score
+
+## When not to use
+
+- For a category or status label such as "new", use [Badge](?path=/docs/components-badge--docs)
+- For a star on its own, without a score, use [Icon](?path=/docs/components-icon--docs) with `name="star"`
+- For any other line of text, including a review someone wrote, use [Body](?path=/docs/components-body--docs)
+
+## Do
+
+- Pass the average score as a number out of 5; it is rounded to one decimal for display
+- Leave `rating` unset while a restaurant has no reviews, rather than passing a placeholder score
+- Let the component choose the verdict: below 2 "Very poor", from 2 "Adequate", from 4 "Very good", 5 "Excellent"
+- Pass a colour token to `color` when the default review colour does not suit the surface
+
+<Canvas of={ReviewStories.VerdictForEachBand} />
+
+## Don't
+
+- Don't pass a score outside 0 to 5: it is not clamped, so 7 is shown as "★ 7.0 Excellent"
+- Don't use 0 as a real score: it is treated as no rating and reads "No reviews yet"
+- Don't expect it to collect a rating: it is read-only text with no controls
+- Don't hard-code a hex value in `color`: it is applied inline and will not change in the dark theme
+
+## Props
+
+<ArgTypes of={ReviewStories} />
+
+## Related
+
+- [Badge](?path=/docs/components-badge--docs)
+- [Body](?path=/docs/components-body--docs)
+- [Card](?path=/docs/components-card--docs)
+- [Icon](?path=/docs/components-icon--docs)

@@ -1,0 +1,50 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as AccordionStories from './Accordion.stories'
+
+<Meta of={AccordionStories} />
+
+# Accordion
+
+A stack of sections that each expand and collapse under their own header.
+
+```tsx
+import { Accordion } from '@droppy-ui/design-system'
+```
+
+<Canvas of={AccordionStories.DeliveryFaqOneOpenAtATime} />
+
+## When to use
+
+- An FAQ or help list, where people open only the questions they care about
+- Secondary details on a restaurant or order page: opening hours, delivery area, allergens
+- Groups of filters, with `openMultiple` so that several groups stay open together
+
+## When not to use
+
+- For alternative views where exactly one is always shown, such as a menu's starters, mains and desserts, use [Tabs](?path=/docs/components-tabs--docs). Accordion sections are stacked, independent of each other and can all be closed; Tabs keep their labels in one row and always show exactly one panel
+- For long content that should stay visible in a fixed height, use [ScrollArea](?path=/docs/components-scrollarea--docs)
+- For sections everyone needs to read, keep them open in the page with [PageSection](?path=/docs/components-pagesection--docs)
+
+## Do
+
+- Write each `title` so it says what the section holds; a closed panel shows nothing else
+- Give every item a stable `value` when you use `defaultValue`, `value` or `onValueChange`; without one, an item is identified by its index
+- Set `openMultiple` when people compare sections, and leave it off when one answer at a time is enough
+- Pass `value` and `onValueChange` together when another control has to open or close sections
+- Widen it through `className` for page-width content; the root is at most 20rem wide
+
+## Don't
+
+- Don't hide content everyone needs, such as a price or a delivery fee, in a collapsed section
+- Don't put buttons or links in `title`; the whole header is already one button
+- Don't disable an item without giving the reason in its title, e.g. "Desserts (sold out today)"; a disabled section cannot be opened to find out
+
+## Props
+
+<ArgTypes of={AccordionStories} />
+
+## Related
+
+- [Tabs](?path=/docs/components-tabs--docs)
+- [ScrollArea](?path=/docs/components-scrollarea--docs)
+- [PageSection](?path=/docs/components-pagesection--docs)

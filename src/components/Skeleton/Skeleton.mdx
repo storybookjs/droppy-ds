@@ -1,0 +1,55 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as SkeletonStories from './Skeleton.stories'
+
+<Meta of={SkeletonStories} />
+
+# Skeleton
+
+A shimmering placeholder that holds the shape of content while it loads.
+
+```tsx
+import { Skeleton } from '@droppy-ui/design-system'
+```
+
+<Canvas of={SkeletonStories.RestaurantCardPlaceholder} />
+
+## When to use
+
+- Restaurant cards, menu rows or an order summary whose layout is known before the data arrives
+- A heading or line of text whose wording is still loading: placed inline, it takes the surrounding font size
+- An image or thumbnail slot, with explicit `width` and `height` so the page does not jump when the image arrives
+
+## When not to use
+
+- When the shape of what is coming is not known, or a whole page is loading, use [Spinner](?path=/docs/components-spinner--docs). A Spinner needs no layout and announces itself as a status; a Skeleton is silent and only makes sense in the shape of real content
+- When the wait can be measured or deserves a label ("Preparing your order", 60%), use [Progress](?path=/docs/components-progress--docs)
+- For progress through the steps of a checkout, use [ProgressBar](?path=/docs/components-progressbar--docs)
+- When loading has failed, use [ErrorBlock](?path=/docs/components-errorblock--docs) instead of leaving placeholders on screen
+
+## Do
+
+- Mirror the real layout: one Skeleton per heading, line and image, with widths close to the content that replaces them
+- Mark the container that holds the placeholders with `aria-busy="true"`: Skeleton is `aria-hidden` and announces nothing itself
+- Leave `height` unset for text so it follows the font size of the element it sits in; set pixel sizes only for media
+- Add `aria-hidden` to a heading while a Skeleton is its only content, so screen readers do not land on an empty heading
+
+<Canvas of={SkeletonStories.InlineInHeading} />
+
+## Don't
+
+- Don't put text or children inside a Skeleton: it renders an empty `span`
+- Don't expect block layout: it is an inline-block `span`, so give each placeholder its own text element or set `display: 'block'` through `style`
+- Don't override its colours: the skeleton tokens (`--ds-color-skeleton-base`, `--ds-color-skeleton-highlight`) already switch with the theme
+- Don't add your own pulse or shimmer: the built-in one is switched off for people who prefer reduced motion
+
+## Props
+
+<ArgTypes of={SkeletonStories} />
+
+## Related
+
+- [Spinner](?path=/docs/components-spinner--docs)
+- [Progress](?path=/docs/components-progress--docs)
+- [ProgressBar](?path=/docs/components-progressbar--docs)
+- [ErrorBlock](?path=/docs/components-errorblock--docs)
+- [Card](?path=/docs/components-card--docs)

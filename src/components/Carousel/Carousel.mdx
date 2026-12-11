@@ -1,0 +1,51 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as CarouselStories from './Carousel.stories'
+
+<Meta of={CarouselStories} />
+
+# Carousel
+
+A horizontally scrolling row of items that shows a fixed number per breakpoint.
+
+```tsx
+import { Carousel } from '@droppy-ui/design-system'
+```
+
+<Canvas of={CarouselStories.RestaurantCardsWithArrows} />
+
+## When to use
+
+- A row of restaurant cards on a home or category page, when there are more than fit the width
+- A strip of category tiles that people skim before picking one
+
+## When not to use
+
+- For continuous content in a fixed panel, such as long text or a wide table, use [ScrollArea](?path=/docs/components-scrollarea--docs). A Carousel divides its width into equal slides and moves by item with drag, wheel and arrow buttons; a ScrollArea scrolls freely, vertically too, and adds only a scrollbar
+- To switch between named views, use [Tabs](?path=/docs/components-tabs--docs); slides have no labels to jump to
+- For a single image with a title at the top of a page, use [TopBanner](?path=/docs/components-topbanner--docs)
+
+## Do
+
+- Make every direct child one item of the same kind, such as a Card; each child becomes one slide
+- Set `itemsPerView` for all three breakpoints, with fewer items on mobile
+- Match `slidesToScroll` to `itemsPerView` for small items, so one arrow click turns a whole page
+- Introduce the row with a heading that says what the items are
+- Render placeholder slides while data loads; the carousel measures again when the number of slides changes
+
+## Don't
+
+- Don't put content everyone must see in later slides; slides out of view are hidden or dimmed
+- Don't give slides their own widths; each slide's width comes from `itemsPerView`
+- Don't add your own previous and next buttons; arrows named "Previous" and "Next" render when there is somewhere to scroll
+- Don't rely on the arrows for essential navigation; they are hidden below 1024px, where people scroll by dragging
+
+## Props
+
+<ArgTypes of={CarouselStories} />
+
+## Related
+
+- [ScrollArea](?path=/docs/components-scrollarea--docs)
+- [Card](?path=/docs/components-card--docs)
+- [PageSection](?path=/docs/components-pagesection--docs)
+- [IconButton](?path=/docs/components-iconbutton--docs)

@@ -1,0 +1,47 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Guidelines/Brand" />
+
+# Brand
+
+The visual rules that make a screen read as Droppy. They are already built into the components and tokens; this page is for the parts of a screen you compose or style yourself.
+
+## Colour
+
+- Keep screens neutral: white or near-white surfaces with near-black text and actions in light; dark surfaces with white text in dark
+- Let the filled action carry the contrast. It is near-black in light and green in dark, so never assume its colour: use `--ds-color-action-primary`
+- Reserve green for positive emphasis: a "new" badge, a highlighted banner
+- Reserve red (`--ds-color-text-error`) for error states: messages and invalid field borders
+- Don't introduce colours outside the tokens
+
+## Typography
+
+- Set headings in Montserrat and all other text in Hind, through `Heading` and `Body`
+- Keep button labels in the body face at regular weight; don't bold them
+- Tight display tracking belongs to the two largest heading styles only
+
+## Shape
+
+Radius follows how much a surface floats above the page, on a fixed ladder:
+
+- Controls (buttons, inputs): 4px
+- Cards, tooltips and other raised surfaces: 8px
+- Sheets (dialogs, drawers): 16px
+- Pills and icon-only buttons: fully rounded
+
+Don't square off or round an existing component, and don't pick a radius by taste.
+
+## Elevation
+
+- Cards are flat. They stand out through `--ds-color-surface-card` and their radius, not a shadow or a border; interactive cards dim slightly on hover
+- Shadows are for content that floats: `--ds-shadow-lift` for small popups such as tooltips, `--ds-shadow-overlay` for dialogs and drawers
+
+## Focus
+
+Every focusable element shows the same two-layer ring (`--ds-shadow-focus`) on `:focus-visible`. Don't remove it, recolour it, or replace it with an outline.
+
+## Motion
+
+- Use the three durations as intended: 150ms for hover states, 250ms for theme changes, 300ms for overlays entering and leaving
+- Use the single `ease-in` curve (`--ds-motion-ease`) for every transition
+- Honour `prefers-reduced-motion` in any custom animation: drop decorative motion, as `Skeleton` does, and slow down motion that carries meaning, as `Spinner` does

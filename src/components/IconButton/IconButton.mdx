@@ -1,0 +1,54 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as IconButtonStories from './IconButton.stories'
+
+<Meta of={IconButtonStories} />
+
+# IconButton
+
+A circular, icon-only button that floats over imagery, such as the arrows on a carousel or a photo.
+
+```tsx
+import { IconButton } from '@droppy-ui/design-system'
+```
+
+<Canvas of={IconButtonStories.FloatingOverPhoto} />
+
+## When to use
+
+- Previous and next arrows laid over a dish or restaurant photo
+- A dismiss control pinned to the corner of a photo or other imagery. Use `small` with `name="cross"`
+- Any icon-only action that sits on top of content rather than on a themed surface: the white fill and drop shadow stay the same in both themes so it reads against any picture
+
+## When not to use
+
+- For an icon-only control in the page flow or on a themed surface (a header cart button, the close button of a panel), use [Button](?path=/docs/components-button--docs) with `round`, `icon` and `aria-label`. That Button follows the theme, filled or `clear`, and has a disabled style; IconButton is always a white 4rem or 3rem circle with a shadow
+- For an action that needs a visible label, use [Button](?path=/docs/components-button--docs) with `icon`. IconButton renders only the icon
+- For a scrolling row of tiles with arrows, use [Carousel](?path=/docs/components-carousel--docs). It already renders and positions its own IconButtons
+- To raise or lower a count, use [QuantityStepper](?path=/docs/components-quantitystepper--docs)
+
+## Do
+
+- Pass an `aria-label` that names the action, e.g. "Next photo": the icon is hidden from assistive technology
+- Position it yourself, e.g. absolutely against the edge of the image; the component only sets size and look
+- Use `small` (3rem) where the 4rem default would cover too much of the picture
+- Give each button of a pair its own label, "Previous photo" and "Next photo"
+
+<Canvas of={IconButtonStories.PreviousAndNextPair} />
+
+## Don't
+
+- Don't pass children: only the icon named by `name` is rendered
+- Don't place it on the page or card surface expecting it to adapt: its white fill and dark icon are fixed and do not follow the theme
+- Don't rely on `disabled` to show that an action is unavailable: there is no disabled style, so it still looks active. Remove the button instead
+- Don't resize it through `className`: the icon size is tied to the two built-in sizes
+
+## Props
+
+<ArgTypes of={IconButtonStories} />
+
+## Related
+
+- [Button](?path=/docs/components-button--docs)
+- [Carousel](?path=/docs/components-carousel--docs)
+- [Icon](?path=/docs/components-icon--docs)
+- [QuantityStepper](?path=/docs/components-quantitystepper--docs)

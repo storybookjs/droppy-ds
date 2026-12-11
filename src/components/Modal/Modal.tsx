@@ -7,22 +7,26 @@ import { cx } from '../../utils/cx'
 import { useContainer } from '../../utils/useContainer'
 
 export type ModalProps = {
+  /** Whether the dialog is shown. Controlled only: there is no trigger or internal open state. */
   isOpen: boolean
+  /** Called on the close button, Escape or a press outside. Set `isOpen` to `false` here. */
   onClose: () => void
   /** Where to portal. Accepts an element or a selector; defaults to the body. */
   container?: HTMLElement | string | null
-  /** Accessible name for the dialog. */
+  /** Accessible name for the dialog. Defaults to `"dialog"`, so pass one that names the content. */
   'aria-label'?: string
+  /** Extra class names for the dialog popup, merged with the component's own. */
   className?: string
+  /** The dialog content. Rendered edge to edge: the Modal adds no padding around it. */
   children?: ReactNode
 }
 
 /**
- * A centred overlay on desktop, a bottom sheet on mobile.
+ * A dialog that blocks the page until the person decides or dismisses it.
  *
- * Base UI's `Dialog` supplies the modal behaviour — focus trap, Escape to
- * close, outside-press dismissal, scroll lock, `aria-modal` — so this only
- * adds the shape, the motion and the close affordance.
+ * Renders a centred card on desktop and a bottom sheet on mobile, with a
+ * built-in close button. Base UI's `Dialog` supplies the modal behaviour:
+ * focus trap, Escape to close, outside-press dismissal and scroll lock.
  */
 export const Modal = ({
   children,

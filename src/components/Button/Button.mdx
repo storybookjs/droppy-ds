@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ButtonStories from './Button.stories'
+
+<Meta of={ButtonStories} />
+
+# Button
+
+Triggers an action on the current page: placing an order, confirming a choice, opening an overlay.
+
+```tsx
+import { Button } from '@droppy-ui/design-system'
+```
+
+<Canvas of={ButtonStories.PrimaryAction} />
+
+## When to use
+
+- The main action of a view or form: "Place order", "Save address". Use the filled default, and `large` when it is the page's call to action
+- A secondary action next to a primary one: "Keep browsing", "Cancel". Use `clear`
+- An icon-only control that sits in the page flow, such as a close or cart button. Use `round` with `icon` and an `aria-label`
+
+## When not to use
+
+- To navigate to another page or URL, use [Link](?path=/docs/components-link--docs). A Button acts on the current page; a Link takes the person somewhere else
+- For an icon-only control that floats over other content, such as carousel arrows, use [IconButton](?path=/docs/components-iconbutton--docs)
+- To raise or lower a count by one, use [QuantityStepper](?path=/docs/components-quantitystepper--docs) instead of a pair of icon Buttons
+
+## Do
+
+- Label the button with the outcome it produces, e.g. "Remove from cart" rather than "OK"
+- Keep one filled Button per view or dialog, and make every other action `clear`
+- Pair `round` with icon-only content, and give it an `aria-label` that names the action
+- Place the primary action last in a pair, after the `clear` way out
+
+<Canvas of={ButtonStories.ConfirmAndCancelPair} />
+
+## Don't
+
+- Don't use `icon` alone without `aria-label`: the icon is hidden from assistive technology
+- Don't disable a Button without saying nearby what is missing; people cannot ask a disabled control why
+- Don't wrap a Button in an anchor or pass it an `href`; it always renders a `<button>`
+- Don't override the fill or text colour through `className`; the theme tokens keep contrast correct in both themes
+
+## Props
+
+<ArgTypes of={ButtonStories} />
+
+## Related
+
+- [IconButton](?path=/docs/components-iconbutton--docs)
+- [Link](?path=/docs/components-link--docs)
+- [QuantityStepper](?path=/docs/components-quantitystepper--docs)

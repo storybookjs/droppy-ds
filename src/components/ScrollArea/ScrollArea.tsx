@@ -5,21 +5,23 @@ import theme from '../../theme'
 import { cx } from '../../utils/cx'
 
 export type ScrollAreaProps = {
+  /** The content to scroll. Stacked in a column inside the padded viewport. */
   children?: ReactNode
-  /** Which axes get a scrollbar. `'vertical'` and `'horizontal'` render one
+  /** Which axes get a scrollbar. `'vertical'` (the default) and `'horizontal'` render one
    *  scrollbar; `'both'` renders one of each plus the corner where they meet. */
   orientation?: 'vertical' | 'horizontal' | 'both'
+  /** Extra class names for the root element, merged with the component's own. Use to resize the panel. */
   className?: string
 }
 
 /**
- * A scrollable panel with a themed, hover-revealed scrollbar in place of the
- * platform's own.
+ * A fixed-size scrollable panel with a themed, hover-revealed scrollbar.
  *
- * Base UI's `ScrollArea` supplies the scroll mechanics — overflow detection,
- * thumb drag, hover/scroll visibility state — so this only adds the shape and
- * which axes get a scrollbar. Sizing is fixed by the theme layer, matching
- * every other Droppy overlay; use `className` for one-off layout changes.
+ * The scrollbar replaces the platform's own. Base UI's `ScrollArea` supplies
+ * the scroll mechanics (overflow detection, thumb drag, hover/scroll
+ * visibility state), so this only adds the shape and which axes get a
+ * scrollbar. Sizing is fixed by the theme layer, matching every other Droppy
+ * overlay; use `className` for one-off layout changes.
  */
 export const ScrollArea = ({ children, orientation = 'vertical', className }: ScrollAreaProps) => (
   <BaseScrollArea.Root

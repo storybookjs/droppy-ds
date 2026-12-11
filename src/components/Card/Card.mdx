@@ -1,0 +1,55 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as CardStories from './Card.stories'
+
+<Meta of={CardStories} />
+
+# Card
+
+A themed surface that groups related content, such as a restaurant tile or an order summary.
+
+```tsx
+import { Card } from '@droppy-ui/design-system'
+```
+
+<Canvas of={CardStories.RestaurantTileWithCoverPhoto} />
+
+## When to use
+
+- A tile in a list or grid: a restaurant, a dish, a category
+- A block of related details set apart from the page, such as an order summary or a saved address. Use `padded`
+- A tile that people can click as a whole. Use `interactive` and wire `onClick`
+
+## When not to use
+
+- For a decision that must block the page, use [Modal](?path=/docs/components-modal--docs)
+- For a panel reviewed alongside the page, such as the cart, use [Sidebar](?path=/docs/components-sidebar--docs)
+- For a titled slice of a page with no surface of its own, use [PageSection](?path=/docs/components-pagesection--docs)
+- For a placeholder while a tile's content loads, use [Skeleton](?path=/docs/components-skeleton--docs)
+
+## Do
+
+- Leave `padded` off when the card starts with a photo, so it runs edge to edge, and pad the text below it yourself
+- Use `padded` for text-only cards
+- Set the width where you use the card: it fills whatever its container gives it
+- Keep a real link or button inside an `interactive` card so that keyboard users can reach its destination
+
+<Canvas of={CardStories.InteractiveTileWithOnClick} />
+
+## Don't
+
+- Don't expect `interactive` to make the card clickable: it only adds the pointer cursor and hover dim
+- Don't make the card's `onClick` the only way in: it is a `<div>` with no role, tab stop or key handling
+- Don't put content in it that has to spill past its edge: the card clips everything to its rounded corners
+- Don't nest a Card in a Card: both use the same surface colour, so the inner one disappears
+
+## Props
+
+<ArgTypes of={CardStories} />
+
+## Related
+
+- [Badge](?path=/docs/components-badge--docs)
+- [PageSection](?path=/docs/components-pagesection--docs)
+- [Review](?path=/docs/components-review--docs)
+- [Sidebar](?path=/docs/components-sidebar--docs)
+- [Skeleton](?path=/docs/components-skeleton--docs)

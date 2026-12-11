@@ -6,18 +6,24 @@ import { WheelGesturesPlugin } from 'embla-carousel-wheel-gestures'
 import { IconButton } from '../IconButton'
 import { cx } from '../../utils/cx'
 
+/** A count of items for each of the Carousel's three breakpoints. */
 export type ItemsPerView = {
+  /** Applies below 640px. */
   mobile: number
+  /** Applies from 640px up to 1023px. */
   tablet: number
+  /** Applies from 1024px. */
   desktop: number
 }
 
 export type CarouselProps = {
+  /** The items. Each direct child becomes one slide. */
   children: ReactNode
   /** Number of items visible per breakpoint (mobile-first). */
   itemsPerView: ItemsPerView
   /** How many items each arrow click advances, per breakpoint (defaults to 1). */
   slidesToScroll?: Partial<ItemsPerView>
+  /** Extra class names for the root element, merged with the component's own. */
   className?: string
 }
 
@@ -28,13 +34,13 @@ const TABLET_QUERY = '(min-width: 640px)'
 const DESKTOP_QUERY = '(min-width: 1024px)'
 
 /**
- * A horizontally scrolling row of items — restaurant cards, category tiles —
- * showing a fixed number per breakpoint with drag, wheel-gesture, and arrow
- * navigation.
+ * A horizontally scrolling row of items such as restaurant cards or category tiles.
  *
- * Non-visible or partially scrolled slides dim to signal there's more to
- * scroll to. Arrows only render once there's somewhere to go in that
- * direction, and only appear on desktop; smaller screens scroll by dragging.
+ * Shows a fixed number of items per breakpoint with drag, wheel-gesture, and
+ * arrow navigation. Non-visible or partially scrolled slides dim to signal
+ * there's more to scroll to. Arrows only render once there's somewhere to go
+ * in that direction, and only appear on desktop; smaller screens scroll by
+ * dragging.
  */
 export const Carousel = ({ children, itemsPerView, slidesToScroll, className }: CarouselProps) => {
   const step = { mobile: 1, tablet: 1, desktop: 1, ...slidesToScroll }

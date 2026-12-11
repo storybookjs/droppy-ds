@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as SpinnerStories from './Spinner.stories'
+
+<Meta of={SpinnerStories} />
+
+# Spinner
+
+An animated loading indicator for a wait whose length and layout are not known yet.
+
+```tsx
+import { Spinner } from '@droppy-ui/design-system'
+```
+
+<Canvas of={SpinnerStories.LoadingRestaurantMenu} />
+
+## When to use
+
+- A page or route whose data is still being fetched, e.g. a restaurant page before its menu arrives
+- A region whose content has no predictable shape yet, such as search results
+- A short wait after an action, such as refreshing the order status, where the result replaces the spinner
+
+## When not to use
+
+- When the layout of the content is known (cards, menu rows, headings), use [Skeleton](?path=/docs/components-skeleton--docs). Skeletons hold the final shape so nothing jumps; a Spinner is one fixed 100px graphic that the content replaces
+- When the wait can be measured, or needs a visible label next to the indicator, use [Progress](?path=/docs/components-progress--docs). Without a `value` it also shows an unknown wait, as a slim labelled bar
+- For progress through the steps of a checkout, use [ProgressBar](?path=/docs/components-progressbar--docs)
+
+## Do
+
+- Set `label` to what is loading ("Loading menu") so the status announcement is specific; it defaults to "Loading"
+- Centre it yourself in the area it stands in for, and give that area a height close to the content's: the spinner does not position itself
+- Render it only while the wait lasts, then replace it with the content or an error message
+- Keep visible loading copy in your own markup next to it: the spinner renders no text
+
+<Canvas of={SpinnerStories.WithVisibleMessageBelow} />
+
+## Don't
+
+- Don't put it inside a button or a line of text: the graphic is a fixed 100px
+- Don't show several at once in the same view: each one is its own `role="status"` region carrying the same label
+- Don't pass your own `role` or `aria-label`: they replace the status semantics that `label` sets up
+- Don't recolour the dots or the arc, and don't strip the animation for reduced motion: it uses the brand palette tokens and already slows itself down
+
+## Props
+
+<ArgTypes of={SpinnerStories} />
+
+## Related
+
+- [Skeleton](?path=/docs/components-skeleton--docs)
+- [Progress](?path=/docs/components-progress--docs)
+- [ProgressBar](?path=/docs/components-progressbar--docs)

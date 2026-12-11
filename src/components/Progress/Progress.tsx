@@ -9,10 +9,12 @@ type DefaultProps = {
   value?: number | null
   /** Upper bound `value` is measured against. */
   max?: number
-  /** Accessible name, rendered above the track. */
+  /** Visible label above the track, and the bar's accessible name. Without it, pass `aria-label`. */
   label?: ReactNode
-  /** Renders the formatted value (a percentage by default) next to the label. */
+  /** Renders the formatted value next to the label: a percentage of `max` unless `format` is
+   *  passed. Renders nothing while the bar is indeterminate. */
   showValue?: boolean
+  /** Extra class for the root element. */
   className?: string
 }
 
@@ -20,11 +22,15 @@ export type ProgressProps = DefaultProps &
   Omit<ComponentProps<typeof BaseProgress.Root>, keyof DefaultProps | 'value' | 'render'>
 
 /**
- * A track-and-fill indicator built on Base UI's `Progress`, adding a `Label`
- * and formatted `Value` part on top of the plain fill `ProgressBar` renders.
- * `value={null}` (or omitting it) puts the bar in indeterminate mode, for a
- * wait whose length or step count isn't known — something `ProgressBar` has
- * no way to express.
+ * A progress bar with a visible label and value; indeterminate when no value is given.
+ *
+ * Built on Base UI's `Progress`, adding a `Label` and a formatted `Value`
+ * part on top of the plain fill `ProgressBar` renders. `value={null}` (or
+ * omitting it) puts the bar in indeterminate mode, for a wait whose length or
+ * step count isn't known: something `ProgressBar` has no way to express.
+ *
+ * Every other prop is forwarded to Base UI's `Progress.Root`, e.g. `format`
+ * (`Intl.NumberFormat` options for the displayed value) and `aria-label`.
  */
 export const Progress = ({
   value = null,

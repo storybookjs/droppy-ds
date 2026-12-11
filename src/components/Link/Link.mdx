@@ -1,0 +1,53 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as LinkStories from './Link.stories'
+
+<Meta of={LinkStories} />
+
+# Link
+
+An inline text link that takes the person to another page or URL.
+
+```tsx
+import { Link } from '@droppy-ui/design-system'
+```
+
+<Canvas of={LinkStories.InlineInSentence} />
+
+## When to use
+
+- A destination named inside a sentence: "By placing your order you agree to our terms of delivery"
+- A short standalone text link to another page, such as "Track order #1042"
+- A link to an external site, with `target` and `rel` forwarded to the `<a>`
+- Client-side navigation: pass your router's link through `render`
+
+## When not to use
+
+- To act on the current page (place an order, open the cart), use [Button](?path=/docs/components-button--docs). A Link changes the URL; a Button does not
+- For the trail of parent pages above a page title, use [Breadcrumb](?path=/docs/components-breadcrumb--docs)
+- For a titled column of links in the page footer, use [FooterCard](?path=/docs/components-footercard--docs), which renders its own Links
+
+## Do
+
+- Write link text that names the destination, e.g. "terms of delivery" rather than "click here"
+- Put the destination on the element you pass to `render` (its `to` prop): `href` is ignored once `render` is set
+- Add `rel="noopener noreferrer"` whenever you set `target="_blank"`, and say in the text that a new tab opens
+- Place it inside the text it belongs to; it inherits that text's font, size and weight
+
+<Canvas of={LinkStories.RouterLinkViaRender} />
+
+## Don't
+
+- Don't use it with only an `onClick` and no `href` or `render`: an anchor with no destination is skipped by the Tab key
+- Don't count on its look to signal a link: it has the primary text colour and is underlined on hover only, so the wording has to make the destination obvious
+- Don't pass both `href` and `render` and expect `href` to win
+- Don't restyle it as a filled or boxed control through `className`
+
+## Props
+
+<ArgTypes of={LinkStories} />
+
+## Related
+
+- [Breadcrumb](?path=/docs/components-breadcrumb--docs)
+- [Button](?path=/docs/components-button--docs)
+- [FooterCard](?path=/docs/components-footercard--docs)

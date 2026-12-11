@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ProgressBarStories from './ProgressBar.stories'
+
+<Meta of={ProgressBarStories} />
+
+# ProgressBar
+
+A bare track-and-fill bar for progress through a known number of steps.
+
+```tsx
+import { ProgressBar } from '@droppy-ui/design-system'
+```
+
+<Canvas of={ProgressBarStories.CheckoutStepProgress} />
+
+## When to use
+
+- A multi-step checkout: contact details, delivery details, payment
+- Any flow with a fixed number of pages or stages, where your own copy says which step this is ("Step 2 of 3")
+- A slim full-width indicator above a form or under a page header
+
+## When not to use
+
+- When the bar should show its own label or value ("Preparing your order", "60%"), use [Progress](?path=/docs/components-progress--docs): it renders both and formats the value. ProgressBar renders no text at all
+- When the length of the wait is unknown, use [Progress](?path=/docs/components-progress--docs) without a `value`, or [Spinner](?path=/docs/components-spinner--docs) for a whole page. ProgressBar always needs a `value` and has no indeterminate mode
+- To hold the place of content that is loading, use [Skeleton](?path=/docs/components-skeleton--docs)
+
+## Do
+
+- Pass the current step as `value` and the number of steps as `max`; without `max` the value is read against 100
+- Name the bar with `label`, or with `aria-labelledby` pointing at a visible heading: an unnamed bar fails the accessibility check and gives screen reader users a number with no context
+- Put the step text ("Step 2 of 3: Delivery details") next to the bar in your own markup
+- Size it through its container: the bar always fills the available width
+
+<Canvas of={ProgressBarStories.AdvancesWithCheckoutSteps} />
+
+## Don't
+
+- Don't pass `role` or `aria-label`: the component owns both, use `label` for the name
+- Don't animate `value` yourself in small increments: the fill already eases to each new width over half a second
+- Don't count on an out-of-range `value` to show a problem: it is clamped to the range 0 to `max`
+- Don't override the track or fill colour: the progress tokens (`--ds-color-progress-track`, `--ds-color-progress-fill`) already switch with the theme
+
+## Props
+
+<ArgTypes of={ProgressBarStories} />
+
+## Related
+
+- [Progress](?path=/docs/components-progress--docs)
+- [Spinner](?path=/docs/components-spinner--docs)
+- [Skeleton](?path=/docs/components-skeleton--docs)

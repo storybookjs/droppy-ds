@@ -1,0 +1,46 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Guidelines/Accessibility" />
+
+# Accessibility
+
+Droppy components carry the behaviour that is hard to get right: focus management, keyboard support, dismissal and ARIA wiring come from Base UI. What a component cannot know is what your content means. This page lists what the app must supply.
+
+## Name everything that has no visible text
+
+- Give every icon-only `Button` and `IconButton` an `aria-label` that names the action ("Close", "Open cart"). `Icon` is always hidden from assistive technology
+- Give every `Modal` an `aria-label` that names the decision, matching its visible title. The default name, "dialog", tells people nothing
+- Give `QuantityStepper` an `aria-label` that names what is counted ("Margherita quantity") when several appear on one page
+- Give `ProgressBar`, `Progress` and `Spinner` a `label` that says what is progressing or loading. The two progress components have no accessible name without one
+- Give every `Input`, `Select` and `NumberField` a visible `label`. `NumberField` cannot be named any other way
+- Use `aria-label` on an `Input` or `Select` only when the design has no visible label, such as a search box. Don't pass both: the `aria-label` overrides the text sighted people read
+- Give every toast a `title`. A toast with only a description has no accessible name
+
+## Don't hide meaning in things some people never get
+
+- Don't put essential information only in a `Tooltip`. It opens on hover and focus, and is a supplement to the trigger's own name
+- Don't put the only copy of an error or a required action in a toast. Toasts dismiss themselves
+- Don't rely on colour alone to carry a state: pair a `Badge` variant or an error colour with text
+- Set `aria-invalid` on an `Input` together with `error`. The message is linked to the field, but does not mark it invalid on its own
+
+## Keep structure honest
+
+- Choose `Heading`'s `level` from the document outline and its look with `size`. Don't skip levels to get a smaller title
+- Use `Button` for actions and `Link` for navigation, so the role people hear matches what happens
+- Keep one `<main>` per page by using `PageTemplate` for the shell
+- Use `Breadcrumb` for the trail to the current page; it marks the last item as the current page for you
+
+## Focus and keyboard
+
+- Don't remove or restyle the focus ring. Every component shows the same one on keyboard focus
+- Don't change focus order with `tabIndex` inside overlays. `Modal` and `Sidebar` trap focus while open and close on Escape
+- Don't open a `Modal` from inside another `Modal`
+- When disabling a control, say nearby why it is unavailable
+
+## Motion
+
+Under `prefers-reduced-motion`, `Skeleton` stops its shimmer and `Spinner` slows down rather than stopping, so it still reads as loading. In custom animation, remove decorative motion and keep only what carries meaning.
+
+## Check your work
+
+Every story in this Storybook runs as a test with automated accessibility checks, and a violation fails the run. Automated checks catch missing names, roles and contrast problems; they cannot tell whether a name is meaningful, so read labels aloud before shipping.

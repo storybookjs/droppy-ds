@@ -1,0 +1,82 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Guidelines/Choosing components" />
+
+# Choosing components
+
+Start from what the person needs to do, then pick the component. Each component's own page has the detailed "When to use" and "When not to use".
+
+## Rules
+
+- Use a Droppy component whenever one fits the need, before writing local markup or styles
+- Don't restyle one component to look like another; pick the other one
+- Don't wrap a Droppy component only to rename its props or fix its styles; pass `className` for layout adjustments
+- When nothing fits, build the piece in the app with [design tokens](?path=/docs/guidelines-design-tokens--docs). Droppy has no checkbox, radio, switch, textarea, menu, table or avatar component; don't bend an existing component into those roles
+
+## Actions and navigation
+
+| Need                                                                | Use                                                   |
+| ------------------------------------------------------------------- | ----------------------------------------------------- |
+| Trigger an action on this page: submit, confirm, open an overlay    | [Button](?path=/docs/components-button--docs)         |
+| An icon-only control floating over content, such as carousel arrows | [IconButton](?path=/docs/components-iconbutton--docs) |
+| Go to another page or URL from within text                          | [Link](?path=/docs/components-link--docs)             |
+| Show where the current page sits in a hierarchy                     | [Breadcrumb](?path=/docs/components-breadcrumb--docs) |
+
+## Text and content
+
+| Need                                                                   | Use                                               |
+| ---------------------------------------------------------------------- | ------------------------------------------------- |
+| A title, at any level `h1` to `h5`, with visual size chosen separately | [Heading](?path=/docs/components-heading--docs)   |
+| Paragraphs, inline text and labels                                     | [Body](?path=/docs/components-body--docs)         |
+| A short status label on an item: "new", "popular"                      | [Badge](?path=/docs/components-badge--docs)       |
+| A star rating with its text line                                       | [Review](?path=/docs/components-review--docs)     |
+| A glyph from the Droppy icon set                                       | [Icon](?path=/docs/components-icon--docs)         |
+| A surface that groups related content: a restaurant, a dish, a summary | [Card](?path=/docs/components-card--docs)         |
+| A row of items to browse sideways                                      | [Carousel](?path=/docs/components-carousel--docs) |
+
+## Forms
+
+| Need                                                          | Use                                                             |
+| ------------------------------------------------------------- | --------------------------------------------------------------- |
+| A line of free text with a label and an error message         | [Input](?path=/docs/components-input--docs)                     |
+| One choice from a short, known list                           | [Select](?path=/docs/components-select--docs)                   |
+| A number the person may type, step or scrub                   | [NumberField](?path=/docs/components-numberfield--docs)         |
+| The count of one item, changed one at a time: cart quantities | [QuantityStepper](?path=/docs/components-quantitystepper--docs) |
+
+## Overlays and messages
+
+| Need                                                                | Use                                                   |
+| ------------------------------------------------------------------- | ----------------------------------------------------- |
+| A decision or short task that must block the page                   | [Modal](?path=/docs/components-modal--docs)           |
+| A panel reviewed alongside the page: a cart, filters                | [Sidebar](?path=/docs/components-sidebar--docs)       |
+| A hint for a control whose face does not explain it                 | [Tooltip](?path=/docs/components-tooltip--docs)       |
+| A brief confirmation that needs no response                         | [Toast](?path=/docs/components-toast--docs)           |
+| A failed page or section with one way to recover: 404s, load errors | [ErrorBlock](?path=/docs/components-errorblock--docs) |
+
+## Loading and progress
+
+| Need                                                        | Use                                                     |
+| ----------------------------------------------------------- | ------------------------------------------------------- |
+| A placeholder in the shape of content that is loading       | [Skeleton](?path=/docs/components-skeleton--docs)       |
+| A wait of unknown length with no layout to hint at          | [Spinner](?path=/docs/components-spinner--docs)         |
+| Progress through a known number of steps                    | [ProgressBar](?path=/docs/components-progressbar--docs) |
+| A measured progress fill with a label and a formatted value | [Progress](?path=/docs/components-progress--docs)       |
+
+## Showing and hiding content
+
+| Need                                                            | Use                                                   |
+| --------------------------------------------------------------- | ----------------------------------------------------- |
+| Sections that open and close independently: FAQs, filter groups | [Accordion](?path=/docs/components-accordion--docs)   |
+| Peer views shown one at a time                                  | [Tabs](?path=/docs/components-tabs--docs)             |
+| A fixed-size region whose content scrolls                       | [ScrollArea](?path=/docs/components-scrollarea--docs) |
+
+## Page layout
+
+| Need                                                               | Use                                                       |
+| ------------------------------------------------------------------ | --------------------------------------------------------- |
+| The page shell: header, main content, footer                       | [PageTemplate](?path=/docs/components-pagetemplate--docs) |
+| The centred, max-width wrapper for page content                    | [Container](?path=/docs/components-container--docs)       |
+| A titled slice of a page, with an optional action beside the title | [PageSection](?path=/docs/components-pagesection--docs)   |
+| The banner at the top of a page: a title over an optional photo    | [TopBanner](?path=/docs/components-topbanner--docs)       |
+| A column of grouped links in the footer                            | [FooterCard](?path=/docs/components-footercard--docs)     |
+| A divider between two blocks of content                            | [Separator](?path=/docs/components-separator--docs)       |

@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as ProgressStories from './Progress.stories'
+
+<Meta of={ProgressStories} />
+
+# Progress
+
+A progress bar with a visible label and value, which turns indeterminate when no value is given.
+
+```tsx
+import { Progress } from '@droppy-ui/design-system'
+```
+
+<Canvas of={ProgressStories.OrderPreparationWithLabelAndValue} />
+
+## When to use
+
+- A measurable wait that deserves a label: an order being prepared, a receipt photo uploading
+- Progress towards a threshold with a formatted value, e.g. pounds spent towards free delivery
+- A wait of unknown length that still needs a visible label, e.g. "Finding a courier": leave `value` out
+
+## When not to use
+
+- For steps through a flow where your own copy names the step ("Step 2 of 3"), use [ProgressBar](?path=/docs/components-progressbar--docs): a bare full-width track with no label or value parts, and no indeterminate mode
+- For a page or region that is loading with nothing to label or measure, use [Spinner](?path=/docs/components-spinner--docs)
+- To hold the place of content whose layout is known, use [Skeleton](?path=/docs/components-skeleton--docs)
+
+## Do
+
+- Pass `label`, or `aria-label` when there is no visible one, so the bar has an accessible name
+- Leave `value` out (or pass `null`) while the amount of progress is unknown, and switch to a number once it is known
+- Set `max` to the real total and pass the raw `value`: the fill and the default percentage are worked out from both
+- Pass `format` when the value is not a percentage: it changes the visible value and what screen readers hear
+- Set a width through `className` or `style` when the default does not fit: the bar is 15rem wide, and never wider than its container
+
+<Canvas of={ProgressStories.IndeterminateWithoutValue} />
+
+## Don't
+
+- Don't combine `showValue` with an indeterminate bar: there is no value to show, so nothing is rendered
+- Don't repeat the number in `label`: `showValue` renders it and already exposes it to screen readers
+- Don't override the track or indicator colour: the indicator token (`--ds-color-action-progress`) already switches with the theme
+
+## Props
+
+<ArgTypes of={ProgressStories} />
+
+## Related
+
+- [ProgressBar](?path=/docs/components-progressbar--docs)
+- [Spinner](?path=/docs/components-spinner--docs)
+- [Skeleton](?path=/docs/components-skeleton--docs)

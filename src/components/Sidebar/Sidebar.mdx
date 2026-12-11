@@ -1,0 +1,51 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as SidebarStories from './Sidebar.stories'
+
+<Meta of={SidebarStories} />
+
+# Sidebar
+
+A titled panel that slides in from the trailing edge of the screen, with scrolling content and a pinned footer.
+
+```tsx
+import { Sidebar } from '@droppy-ui/design-system'
+```
+
+<Canvas of={SidebarStories.CartOpenedFromTriggerButton} />
+
+## When to use
+
+- A cart reviewed from the menu page, with the total and "Go to checkout" pinned in `footer`
+- Filters or sort options for a list of restaurants, applied from a footer action
+- The details of one order: more lines than fit a dialog, scrolling under a fixed title
+
+## When not to use
+
+- For one decision or a single item's action, such as "Remove this item?" or a dish with its quantity, use [Modal](?path=/docs/components-modal--docs). A Sidebar is a full-height panel with a title bar, its own scrolling and a footer; a Modal is a small centred card that asks for one answer
+- To confirm something that already happened ("Added to cart"), use [Toast](?path=/docs/components-toast--docs), which does not cover the page
+- For sections that should stay in the page and expand in place, use [Accordion](?path=/docs/components-accordion--docs)
+
+## Do
+
+- Keep `isOpen` in state and set it to `false` in `onClose`: Escape, the close button, a swipe and a press outside all report through `onClose`
+- Write a `title` that names the panel's content, e.g. "Your order"; it is both the visible heading and the dialog's accessible name
+- Put the total and the one primary action in `footer`, so they stay visible while the content scrolls
+- Pass the content as plain children; the content area is already padded and scrolls on its own
+
+## Don't
+
+- Don't use it as a permanent navigation column: it is an overlay that traps focus and covers the page with a backdrop
+- Don't add your own heading or close button to the content; the top bar already renders both
+- Don't put more in `footer` than a summary row and an action; its height is fixed at 165px
+- Don't ignore `onClose`: the focus trap and scroll lock would leave people stuck in the panel
+
+## Props
+
+<ArgTypes of={SidebarStories} />
+
+## Related
+
+- [Modal](?path=/docs/components-modal--docs)
+- [Toast](?path=/docs/components-toast--docs)
+- [Accordion](?path=/docs/components-accordion--docs)
+- [Button](?path=/docs/components-button--docs)

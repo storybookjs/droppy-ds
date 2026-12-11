@@ -1,0 +1,52 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as HeadingStories from './Heading.stories'
+
+<Meta of={HeadingStories} />
+
+# Heading
+
+A page or section title, `h1` to `h5`, with its visual size decoupled from its level.
+
+```tsx
+import { Heading } from '@droppy-ui/design-system'
+```
+
+<Canvas of={HeadingStories.LevelOnePageTitle} />
+
+## When to use
+
+- The title of a page: a restaurant name, "Your order", "Checkout"
+- The title of a block inside a page: a menu category, a dish name on a tile, an order summary
+- A title whose place in the outline and whose look disagree, e.g. an `h2` in a narrow cart panel that should look like size 4. Set `level` for the outline and `size` for the look
+
+## When not to use
+
+- For paragraphs, captions, prices and other running text, use [Body](?path=/docs/components-body--docs). For emphasis that is not a title, use Body with `fontWeight="bold"`
+- For a whole titled slice of a page, use [PageSection](?path=/docs/components-pagesection--docs), which renders its own `h2` and an optional action
+- For a page-top title over a photo, use [TopBanner](?path=/docs/components-topbanner--docs), which renders its own Heading
+
+## Do
+
+- Choose `level` from the page outline: one level 1 per page, then 2, 3 and so on without skipping
+- Use `size` to make a title look smaller or larger while keeping its `level`
+- Add the space around a title in your layout: Heading has no margin of its own
+- Pass an `id` and point `aria-labelledby` at it to name the section or dialog the title belongs to
+
+<Canvas of={HeadingStories.SizeDecoupledFromLevel} />
+
+## Don't
+
+- Don't pick a `level` for its size: people using a screen reader navigate by heading level and land in the wrong place
+- Don't skip levels, such as an `h4` straight under an `h1`, to get a smaller title
+- Don't use a Heading for text that is merely bold or large: it adds a false entry to the page outline
+- Don't count on a level above 5: `level` and `size` stop at 5
+
+## Props
+
+<ArgTypes of={HeadingStories} />
+
+## Related
+
+- [Body](?path=/docs/components-body--docs)
+- [PageSection](?path=/docs/components-pagesection--docs)
+- [TopBanner](?path=/docs/components-topbanner--docs)

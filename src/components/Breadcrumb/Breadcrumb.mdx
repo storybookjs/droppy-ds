@@ -1,0 +1,53 @@
+import { Meta, Canvas, ArgTypes } from '@storybook/addon-docs/blocks'
+import * as BreadcrumbStories from './Breadcrumb.stories'
+
+<Meta of={BreadcrumbStories} />
+
+# Breadcrumb
+
+Shows where the current page sits in the site, as a trail of links back up to the top.
+
+```tsx
+import { Breadcrumb } from '@droppy-ui/design-system'
+```
+
+<Canvas of={BreadcrumbStories.CategoryToRestaurantTrail} />
+
+## When to use
+
+- A page two or more levels deep, such as a restaurant reached through a category: home / categories / burgers / burger kingdom
+- Under the page banner, so people can step back up to a category or a listing without the browser's back button
+- A detail page reached from a list, such as one order inside "Your orders"
+
+## When not to use
+
+- For the site's main navigation or a link inside a sentence, use [Link](?path=/docs/components-link--docs). A Breadcrumb only lists the ancestors of the current page
+- To switch between sibling views of one page, such as menu and reviews, use [Tabs](?path=/docs/components-tabs--docs)
+- To show how far along a checkout the person is, use [ProgressBar](?path=/docs/components-progressbar--docs). A breadcrumb shows hierarchy, not steps completed
+
+## Do
+
+- Order the items from the top of the site down, and end with the current page
+- Leave `href` off the last item so the current page reads as plain text instead of a link to itself
+- Pass your router's link through `render` on each ancestor so navigation stays client-side; a plain `href` reloads the page
+- Write labels in their normal casing: the lowercase look comes from the component's styles
+
+<Canvas of={BreadcrumbStories.WithRouterLinksViaRender} />
+
+## Don't
+
+- Don't add "/" or other separators to labels: they are drawn between items and hidden from assistive technology
+- Don't wrap it in another `<nav>`: it already renders a navigation landmark named "breadcrumb"
+- Don't set `href` on an item that has `render`: it is ignored, so the destination must be on the rendered element
+- Don't point two items at the same `href`: each crumb should lead to a different ancestor
+
+## Props
+
+<ArgTypes of={BreadcrumbStories} />
+
+## Related
+
+- [Link](?path=/docs/components-link--docs)
+- [Tabs](?path=/docs/components-tabs--docs)
+- [TopBanner](?path=/docs/components-topbanner--docs)
+- [PageTemplate](?path=/docs/components-pagetemplate--docs)
