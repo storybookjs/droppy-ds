@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 282" width="880" height="282" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">
 <title>What one test adds to the output</title>
 <desc>Storybook: 32 characters per passing test, 347 extra per failing test. Vitest: 0 characters per passing test, 906 extra per failing test. Playwright: 68 characters per passing test, 1142 extra per failing test</desc>
-<rect id="background" width="880" height="282" fill="#ffffff"/>
+<rect id="background" width="880" height="282" rx="20" fill="#ffffff"/>
 <text id="title" x="40" y="44" font-size="20" font-weight="600" fill="#1f1f1e">What one test adds to the output</text>
 <text id="subtitle" x="40" y="68" font-size="13" fill="#5c5b56">Characters printed, on suites of 720 tests. Each panel has its own scale. Ticks span the failure rates measured.</text>
 <text x="40" y="171" font-size="13" fill="#1f1f1e">Storybook</text>

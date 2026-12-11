@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">
 <title>Output length by suite size, at each share of failing tests</title>
 <desc>0% failing, 720 tests: Storybook 23,279 characters, Vitest 239 characters, Playwright 49,318 characters. 10% failing, 720 tests: Storybook 45,633 characters, Vitest 61,720 characters, Playwright 135,717 characters. 20% failing, 720 tests: Storybook 75,150 characters, Vitest 140,407 characters, Playwright 201,427 characters. 30% failing, 720 tests: Storybook 97,886 characters, Vitest 188,955 characters, Playwright 299,139 characters. 40% failing, 720 tests: Storybook 129,994 characters, Vitest 266,233 characters, Playwright 381,667 characters</desc>
-<rect id="background" width="880" height="440" fill="#ffffff"/>
+<rect id="background" width="880" height="440" rx="20" fill="#ffffff"/>
 <text id="title" x="40" y="44" font-size="20" font-weight="600" fill="#1f1f1e">Output length by suite size, at each share of failing tests</text>
 <text id="subtitle" x="40" y="68" font-size="13" fill="#5c5b56">Default reporter of each tool. All panels share one scale.</text>
 <text x="40" y="96" font-size="12.5" fill="#5c5b56">Thousand characters</text>

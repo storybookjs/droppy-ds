@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">
 <title>Time to run a suite of component tests</title>
 <desc>Median of 5 runs per point, in seconds. Storybook, no dev server: 12 tests 5.9 s, 36 tests 8.4 s, 72 tests 11.5 s, 144 tests 17.6 s, 288 tests 30.9 s, 432 tests 43.9 s, 576 tests 55.4 s, 720 tests 65.9 s. Storybook, dev server running: 12 tests 1.8 s, 36 tests 3.5 s, 72 tests 6.8 s, 144 tests 12.4 s, 288 tests 25.1 s, 432 tests 38.7 s, 576 tests 46.5 s, 720 tests 58.3 s. Playwright end-to-end tests: 12 tests 3.4 s, 36 tests 4.7 s, 72 tests 8.7 s, 144 tests 14.1 s, 288 tests 24.7 s, 432 tests 36.5 s, 576 tests 51.9 s, 720 tests 61.1 s. Playwright component tests: 12 tests 2.5 s, 36 tests 4.7 s, 72 tests 7.3 s, 144 tests 13.6 s, 288 tests 27.4 s, 432 tests 42.6 s, 576 tests 55.9 s, 720 tests 69.6 s</desc>
-<rect id="background" width="880" height="520" fill="#ffffff"/>
+<rect id="background" width="880" height="520" rx="20" fill="#ffffff"/>
 <text id="title" x="40" y="44" font-size="20" font-weight="600" fill="#1f1f1e">Time to run a suite of component tests</text>
 <text id="subtitle" x="40" y="68" font-size="13" fill="#5c5b56">Median of 5 runs after one warm-up run. Shaded bands span the fastest and slowest run.</text>
 <text id="y-title" x="40" y="106" font-size="12.5" fill="#5c5b56">Seconds</text>

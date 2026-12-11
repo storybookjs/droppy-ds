@@ -42,6 +42,7 @@ const DASH = { dashed: '6 5', dotted: '0.1 5' }
 const TITLE = 'Time to run a suite of component tests'
 const W = 880, H = 520
 const M = { top: 120, right: 270, bottom: 70, left: 70 }
+const RADIUS = 20 // corner radius of the figure, as on the charts of the guide
 const INK = '#1f1f1e', MUTED = '#5c5b56', GRID = '#e4e3df', SURFACE = '#ffffff'
 // -----------------------------------------------------------------------------
 
@@ -104,7 +105,7 @@ function chart({ tools }) {
   o.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">`)
   o.push(`<title>${esc(TITLE)}</title>`)
   o.push(`<desc>Median of ${runs} runs per point, in seconds. ${esc(desc)}</desc>`)
-  o.push(`<rect id="background" width="${W}" height="${H}" fill="${SURFACE}"/>`)
+  o.push(`<rect id="background" width="${W}" height="${H}" rx="${RADIUS}" fill="${SURFACE}"/>`)
   o.push(`<text id="title" x="40" y="44" font-size="20" font-weight="600" fill="${INK}">${esc(TITLE)}</text>`)
   o.push(`<text id="subtitle" x="40" y="68" font-size="13" fill="${MUTED}">Median of ${runs} runs after one warm-up run. Shaded bands span the fastest and slowest run.</text>`)
   o.push(`<text id="y-title" x="40" y="${M.top - 14}" font-size="12.5" fill="${MUTED}">Seconds</text>`)

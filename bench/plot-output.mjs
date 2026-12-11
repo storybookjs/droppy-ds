@@ -30,6 +30,7 @@ const BIG = 720 // suite size used when a chart shows one size
 const DASH = { dashed: '6 5', dotted: '0.1 5' }
 const W = 880
 const FUCHSIA = '#FF00FF'
+const RADIUS = 20 // corner radius of the figure, as on the charts of the guide
 const INK = '#1f1f1e', MUTED = '#5c5b56', GRID = '#e4e3df', SURFACE = '#ffffff'
 // -----------------------------------------------------------------------------
 
@@ -51,7 +52,7 @@ function open(title, subtitle, description, H) {
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">`,
     `<title>${esc(title)}</title>`,
     `<desc>${esc(description)}</desc>`,
-    `<rect id="background" width="${W}" height="${H}" fill="${SURFACE}"/>`,
+    `<rect id="background" width="${W}" height="${H}" rx="${RADIUS}" fill="${SURFACE}"/>`,
     `<text id="title" x="40" y="44" font-size="20" font-weight="600" fill="${INK}">${esc(title)}</text>`,
     `<text id="subtitle" x="40" y="68" font-size="13" fill="${MUTED}">${esc(subtitle)}</text>`,
   ]

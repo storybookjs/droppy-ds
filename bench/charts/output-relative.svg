@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">
 <title>Output length compared with Storybook</title>
 <desc>Playwright: 0% failing 2.12×, 2% failing 2.41×, 4% failing 2.73×, 6% failing 3.00×, 8% failing 3.23×, 10% failing 2.97×, 20% failing 2.68×, 30% failing 3.06×, 40% failing 2.94×. Vitest: 0% failing 0.010×, 2% failing 0.41×, 4% failing 0.71×, 6% failing 0.92×, 8% failing 1.12×, 10% failing 1.35×, 20% failing 1.87×, 30% failing 1.93×, 40% failing 2.05×</desc>
-<rect id="background" width="880" height="520" fill="#ffffff"/>
+<rect id="background" width="880" height="520" rx="20" fill="#ffffff"/>
 <text id="title" x="40" y="44" font-size="20" font-weight="600" fill="#1f1f1e">Output length compared with Storybook</text>
 <text id="subtitle" x="40" y="68" font-size="13" fill="#5c5b56">Characters printed as a multiple of what Storybook prints for the same suite of 720 tests.</text>
 <text id="y-title" x="40" y="106" font-size="12.5" fill="#5c5b56">Multiple of Storybook’s output</text>
