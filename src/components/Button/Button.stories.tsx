@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { expect, fn } from 'storybook/test'
 
 import preview from '../../../.storybook/preview'
@@ -39,6 +40,66 @@ export const Disabled = meta.story({
   play: async ({ args, canvas }) => {
     await expect(canvas.getByRole('button', { name: 'Order now' })).toBeDisabled()
     await expect(args.onClick).not.toHaveBeenCalled()
+  },
+})
+
+export const Loading = meta.story({
+  args: { children: 'Placing order', loading: true },
+  play: async ({ args, canvas, userEvent }) => {
+    const button = canvas.getByRole('button', { name: 'Placing order' })
+    await expect(button).toHaveAttribute('aria-busy', 'true')
+    // A loading button stays focusable, so it is `aria-disabled` rather than
+    // natively disabled: a click reaches it and must do nothing.
+    await expect(button).toHaveAttribute('aria-disabled', 'true')
+    await userEvent.click(button)
+    await expect(args.onClick).not.toHaveBeenCalled()
+  },
+})
+
+// The spinner replaces the icon, so the button keeps its width while loading.
+export const LoadingWithIcon = meta.story({
+  args: { children: 'Adding to cart', icon: 'cart', loading: true },
+})
+
+// The whole round trip: idle, loading while the order is sent, then confirmed.
+// The play function decides when the order resolves, so each state holds still
+// when you step through the Interactions panel.
+let confirmOrder = () => {}
+
+export const LoadingWhileSubmitting = meta.story({
+  args: {
+    onClick: fn(
+      () =>
+        new Promise<void>((resolve) => {
+          confirmOrder = resolve
+        })
+    ),
+  },
+  render: (args) => {
+    const [status, setStatus] = useState<'idle' | 'loading' | 'done'>('idle')
+    return (
+      <Button
+        {...args}
+        loading={status === 'loading'}
+        onClick={async () => {
+          setStatus('loading')
+          await args.onClick?.()
+          setStatus('done')
+        }}
+      >
+        {status === 'done' ? 'Order placed' : 'Place order'}
+      </Button>
+    )
+  },
+  play: async ({ canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole('button', { name: 'Place order' }))
+    await expect(canvas.getByRole('button', { name: 'Place order' })).toHaveAttribute(
+      'aria-busy',
+      'true'
+    )
+    confirmOrder()
+    const done = await canvas.findByRole('button', { name: 'Order placed' })
+    await expect(done).not.toHaveAttribute('aria-busy')
   },
 })
 

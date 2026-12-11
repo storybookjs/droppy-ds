@@ -40,6 +40,19 @@
   background-color: transparent;
 }
 
+/* The spinner takes the icon slot, scaled down from its page-level size. */
+.droppy-Button .droppy-Spinner-graphic {
+  width: 1.25em;
+  height: 1.25em;
+}
+
+/* Loading reuses the disabled state to block clicks, but the button is busy,
+   not unavailable, so it keeps its full fill. */
+.droppy-Button--loading[data-disabled] {
+  opacity: 1;
+  cursor: progress;
+}
+
 @media (min-width: 768px) {
   .droppy-Button {
     padding: 0.875rem 1.5rem;

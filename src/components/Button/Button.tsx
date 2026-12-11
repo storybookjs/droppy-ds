@@ -3,6 +3,7 @@ import { Button as BaseButton } from '@base-ui/react/button'
 import theme from '../../theme'
 
 import { Icon, type IconName } from '../Icon'
+import { Spinner } from '../Spinner'
 import { cx } from '../../utils/cx'
 
 type DefaultProps = {
@@ -17,6 +18,9 @@ type DefaultProps = {
   /** Overrides the icon's rendered size. */
   iconSize?: number
   disabled?: boolean
+  /** Shows a spinner and blocks clicks while the action is pending. The
+   *  button keeps its label and stays focusable. */
+  loading?: boolean
   children?: ReactNode
   onClick?: () => void
 }
@@ -36,12 +40,17 @@ export const Button = ({
   round = false,
   icon,
   iconSize,
+  loading = false,
+  disabled,
   className,
   ...rest
 }: PropsWithChildren<ButtonProps>) => (
   <BaseButton
     data-part="root"
     type="button"
+    disabled={disabled || loading}
+    focusableWhenDisabled={loading}
+    aria-busy={loading || undefined}
     className={cx(
       theme.Button,
       'droppy-Button',
@@ -49,11 +58,18 @@ export const Button = ({
       large && 'droppy-Button--large',
       round && 'droppy-Button--round',
       icon && 'droppy-Button--withIcon',
+      loading && 'droppy-Button--loading',
       className
     )}
     {...rest}
   >
-    {icon && <Icon data-part="icon" name={icon} size={iconSize} />}
+    {loading ? (
+      // `aria-busy` on the button carries the state. Hidden here so the
+      // spinner's own label doesn't change the button's accessible name.
+      <Spinner data-part="spinner" aria-hidden />
+    ) : (
+      icon && <Icon data-part="icon" name={icon} size={iconSize} />
+    )}
     {children}
   </BaseButton>
 )
