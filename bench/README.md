@@ -186,6 +186,10 @@ node bench/plot-output.mjs          # charts and tables in bench/charts
 Results are in `output-results.jsonl`, the tables in `charts/output-summary.md`, and
 every captured output in `outputs/p<percent>/<tool>-<tests>.txt`.
 
+The charts show one line per tool, its default reporter: Storybook, Vitest in jsdom,
+and Playwright's `list` reporter. The dot reporters and the other Vitest environments
+are in the tables only.
+
 ## Results
 
 Characters printed for a suite of 720 tests:

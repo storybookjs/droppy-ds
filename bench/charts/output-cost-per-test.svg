@@ -1,60 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 414" width="880" height="414" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 282" width="880" height="282" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">
 <title>What one test adds to the output</title>
-<desc>Storybook: 32 characters per passing test, 347 extra per failing test. Vitest, default reporter: 0 characters per passing test, 906 extra per failing test. Vitest browser mode: 0 characters per passing test, 1042 extra per failing test. Vitest, dot reporter: 1 characters per passing test, 838 extra per failing test. Playwright, list reporter: 68 characters per passing test, 1142 extra per failing test. Playwright, dot reporter: 1 characters per passing test, 1143 extra per failing test</desc>
-<rect id="background" width="880" height="414" fill="#ffffff"/>
+<desc>Storybook: 32 characters per passing test, 347 extra per failing test. Vitest: 0 characters per passing test, 906 extra per failing test. Playwright: 68 characters per passing test, 1142 extra per failing test</desc>
+<rect id="background" width="880" height="282" fill="#ffffff"/>
 <text id="title" x="40" y="44" font-size="20" font-weight="600" fill="#1f1f1e">What one test adds to the output</text>
 <text id="subtitle" x="40" y="68" font-size="13" fill="#5c5b56">Characters printed, on suites of 720 tests. Each panel has its own scale. Ticks span the failure rates measured.</text>
 <text x="40" y="171" font-size="13" fill="#1f1f1e">Storybook</text>
-<text x="40" y="205" font-size="13" fill="#1f1f1e">Vitest, default reporter</text>
-<text x="40" y="239" font-size="13" fill="#1f1f1e">Vitest browser mode</text>
-<text x="40" y="273" font-size="13" fill="#1f1f1e">Vitest, dot reporter</text>
-<text x="40" y="307" font-size="13" fill="#1f1f1e">Playwright, list reporter</text>
-<text x="40" y="341" font-size="13" fill="#1f1f1e">Playwright, dot reporter</text>
+<text x="40" y="205" font-size="13" fill="#1f1f1e">Vitest</text>
+<text x="40" y="239" font-size="13" fill="#1f1f1e">Playwright</text>
 <text x="250" y="132" font-size="13" font-weight="600" fill="#1f1f1e">Per passing test</text>
-<line x1="250" y1="144" x2="250" y2="360" stroke="#5c5b56" stroke-width="1"/>
+<line x1="250" y1="144" x2="250" y2="258" stroke="#5c5b56" stroke-width="1"/>
 <path d="M250,158 h104.2 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-104.2 z" fill="#0072B2" fill-opacity="1"><title>Storybook: 32 characters</title></path>
 <text x="366.2" y="171" font-size="13" fill="#1f1f1e">32</text>
-<path d="M250,192 h0.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h0.0 z" fill="#D55E00" fill-opacity="1"><title>Vitest, default reporter: 0 characters</title></path>
+<path d="M250,192 h0.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h0.0 z" fill="#D55E00" fill-opacity="1"><title>Vitest: 0 characters</title></path>
 <text x="258.0" y="205" font-size="13" fill="#1f1f1e">under 0.1</text>
-<path d="M250,226 h0.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h0.0 z" fill="#D55E00" fill-opacity="0.45"><title>Vitest browser mode: 0 characters</title></path>
-<text x="258.0" y="239" font-size="13" fill="#1f1f1e">under 0.1</text>
-<path d="M250,260 h0.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h0.0 z" fill="#D55E00" fill-opacity="0.45"><title>Vitest, dot reporter: 1 characters</title></path>
-<text x="261.4" y="273" font-size="13" fill="#1f1f1e">1.0</text>
-<path d="M250,294 h226.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-226.0 z" fill="#009E73" fill-opacity="1"><title>Playwright, list reporter: 68 characters</title></path>
-<text x="488.0" y="307" font-size="13" fill="#1f1f1e">68</text>
-<path d="M250,328 h0.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h0.0 z" fill="#009E73" fill-opacity="0.45"><title>Playwright, dot reporter: 1 characters</title></path>
-<text x="261.4" y="341" font-size="13" fill="#1f1f1e">1.0</text>
+<path d="M250,226 h226.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-226.0 z" fill="#009E73" fill-opacity="1"><title>Playwright: 68 characters</title></path>
+<text x="488.0" y="239" font-size="13" fill="#1f1f1e">68</text>
 <text x="570" y="132" font-size="13" font-weight="600" fill="#1f1f1e">Extra per failing test</text>
-<line x1="570" y1="144" x2="570" y2="360" stroke="#5c5b56" stroke-width="1"/>
+<line x1="570" y1="144" x2="570" y2="258" stroke="#5c5b56" stroke-width="1"/>
 <path d="M570,158 h62.4 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-62.4 z" fill="#0072B2" fill-opacity="1"><title>Storybook: 347 characters</title></path>
 <line x1="629.5" y1="167" x2="641.0" y2="167" stroke="#1f1f1e" stroke-width="1.5"/>
 <line x1="629.5" y1="162" x2="629.5" y2="172" stroke="#1f1f1e" stroke-width="1.5"/>
 <line x1="641.0" y1="162" x2="641.0" y2="172" stroke="#1f1f1e" stroke-width="1.5"/>
 <text x="649.0" y="171" font-size="13" fill="#1f1f1e">347</text>
-<path d="M570,192 h169.6 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-169.6 z" fill="#D55E00" fill-opacity="1"><title>Vitest, default reporter: 906 characters</title></path>
-<line x1="733.6" y1="201" x2="756.4" y2="201" stroke="#1f1f1e" stroke-width="1.5"/>
-<line x1="733.6" y1="196" x2="733.6" y2="206" stroke="#1f1f1e" stroke-width="1.5"/>
-<line x1="756.4" y1="196" x2="756.4" y2="206" stroke="#1f1f1e" stroke-width="1.5"/>
-<text x="764.4" y="205" font-size="13" fill="#1f1f1e">906</text>
-<path d="M570,226 h195.6 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-195.6 z" fill="#D55E00" fill-opacity="0.45"><title>Vitest browser mode: 1,042 characters</title></path>
-<line x1="758.3" y1="235" x2="784.1" y2="235" stroke="#1f1f1e" stroke-width="1.5"/>
-<line x1="758.3" y1="230" x2="758.3" y2="240" stroke="#1f1f1e" stroke-width="1.5"/>
-<line x1="784.1" y1="230" x2="784.1" y2="240" stroke="#1f1f1e" stroke-width="1.5"/>
-<text x="792.1" y="239" font-size="13" fill="#1f1f1e">1,042</text>
-<path d="M570,260 h156.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-156.5 z" fill="#D55E00" fill-opacity="0.45"><title>Vitest, dot reporter: 838 characters</title></path>
-<line x1="717.6" y1="269" x2="741.2" y2="269" stroke="#1f1f1e" stroke-width="1.5"/>
-<line x1="717.6" y1="264" x2="717.6" y2="274" stroke="#1f1f1e" stroke-width="1.5"/>
-<line x1="741.2" y1="264" x2="741.2" y2="274" stroke="#1f1f1e" stroke-width="1.5"/>
-<text x="749.2" y="273" font-size="13" fill="#1f1f1e">838</text>
-<path d="M570,294 h214.7 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-214.7 z" fill="#009E73" fill-opacity="1"><title>Playwright, list reporter: 1,142 characters</title></path>
-<line x1="772.3" y1="303" x2="799.8" y2="303" stroke="#1f1f1e" stroke-width="1.5"/>
-<line x1="772.3" y1="298" x2="772.3" y2="308" stroke="#1f1f1e" stroke-width="1.5"/>
-<line x1="799.8" y1="298" x2="799.8" y2="308" stroke="#1f1f1e" stroke-width="1.5"/>
-<text x="807.8" y="307" font-size="13" fill="#1f1f1e">1,142</text>
-<path d="M570,328 h214.8 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-214.8 z" fill="#009E73" fill-opacity="0.45"><title>Playwright, dot reporter: 1,143 characters</title></path>
-<line x1="772.5" y1="337" x2="800.0" y2="337" stroke="#1f1f1e" stroke-width="1.5"/>
-<line x1="772.5" y1="332" x2="772.5" y2="342" stroke="#1f1f1e" stroke-width="1.5"/>
-<line x1="800.0" y1="332" x2="800.0" y2="342" stroke="#1f1f1e" stroke-width="1.5"/>
-<text x="808.0" y="341" font-size="13" fill="#1f1f1e">1,143</text>
-<text x="40" y="392" font-size="12.5" fill="#5c5b56">Lighter bars are a reporter or environment variant of the same tool.</text>
+<path d="M570,192 h169.7 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-169.7 z" fill="#D55E00" fill-opacity="1"><title>Vitest: 906 characters</title></path>
+<line x1="733.7" y1="201" x2="756.6" y2="201" stroke="#1f1f1e" stroke-width="1.5"/>
+<line x1="733.7" y1="196" x2="733.7" y2="206" stroke="#1f1f1e" stroke-width="1.5"/>
+<line x1="756.6" y1="196" x2="756.6" y2="206" stroke="#1f1f1e" stroke-width="1.5"/>
+<text x="764.6" y="205" font-size="13" fill="#1f1f1e">906</text>
+<path d="M570,226 h214.8 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-214.8 z" fill="#009E73" fill-opacity="1"><title>Playwright: 1,142 characters</title></path>
+<line x1="772.5" y1="235" x2="800.0" y2="235" stroke="#1f1f1e" stroke-width="1.5"/>
+<line x1="772.5" y1="230" x2="772.5" y2="240" stroke="#1f1f1e" stroke-width="1.5"/>
+<line x1="800.0" y1="230" x2="800.0" y2="240" stroke="#1f1f1e" stroke-width="1.5"/>
+<text x="808.0" y="239" font-size="13" fill="#1f1f1e">1,142</text>
 </svg>

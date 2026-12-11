@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">
 <title>Output length per test, by share of failing tests</title>
-<desc>Playwright, list reporter: 0% failing 68 characters per test, 2% failing 86 characters per test, 4% failing 109 characters per test, 6% failing 136 characters per test, 8% failing 166 characters per test, 10% failing 188 characters per test, 20% failing 280 characters per test, 30% failing 415 characters per test, 40% failing 530 characters per test. Playwright, dot reporter: 0% failing 1 characters per test, 2% failing 18 characters per test, 4% failing 42 characters per test, 6% failing 68 characters per test, 8% failing 99 characters per test, 10% failing 121 characters per test, 20% failing 212 characters per test, 30% failing 348 characters per test, 40% failing 463 characters per test. Vitest browser mode: 0% failing 0 characters per test, 2% failing 17 characters per test, 4% failing 33 characters per test, 6% failing 49 characters per test, 8% failing 67 characters per test, 10% failing 99 characters per test, 20% failing 224 characters per test, 30% failing 302 characters per test, 40% failing 424 characters per test. Vitest, default reporter: 0% failing 0 characters per test, 2% failing 14 characters per test, 4% failing 29 characters per test, 6% failing 42 characters per test, 8% failing 58 characters per test, 10% failing 86 characters per test, 20% failing 195 characters per test, 30% failing 262 characters per test, 40% failing 370 characters per test. Vitest, dot reporter: 0% failing 1 characters per test, 2% failing 14 characters per test, 4% failing 26 characters per test, 6% failing 38 characters per test, 8% failing 52 characters per test, 10% failing 78 characters per test, 20% failing 180 characters per test, 30% failing 246 characters per test, 40% failing 351 characters per test. Storybook: 0% failing 32 characters per test, 2% failing 36 characters per test, 4% failing 40 characters per test, 6% failing 45 characters per test, 8% failing 51 characters per test, 10% failing 63 characters per test, 20% failing 104 characters per test, 30% failing 136 characters per test, 40% failing 181 characters per test</desc>
+<desc>Playwright: 0% failing 68 characters per test, 2% failing 86 characters per test, 4% failing 109 characters per test, 6% failing 136 characters per test, 8% failing 166 characters per test, 10% failing 188 characters per test, 20% failing 280 characters per test, 30% failing 415 characters per test, 40% failing 530 characters per test. Vitest: 0% failing 0 characters per test, 2% failing 14 characters per test, 4% failing 29 characters per test, 6% failing 42 characters per test, 8% failing 58 characters per test, 10% failing 86 characters per test, 20% failing 195 characters per test, 30% failing 262 characters per test, 40% failing 370 characters per test. Storybook: 0% failing 32 characters per test, 2% failing 36 characters per test, 4% failing 40 characters per test, 6% failing 45 characters per test, 8% failing 51 characters per test, 10% failing 63 characters per test, 20% failing 104 characters per test, 30% failing 136 characters per test, 40% failing 181 characters per test</desc>
 <rect id="background" width="880" height="520" fill="#ffffff"/>
 <text id="title" x="40" y="44" font-size="20" font-weight="600" fill="#1f1f1e">Output length per test, by share of failing tests</text>
-<text id="subtitle" x="40" y="68" font-size="13" fill="#5c5b56">Characters printed divided by the number of tests, on suites of 720 tests. Lower is less to read.</text>
+<text id="subtitle" x="40" y="68" font-size="13" fill="#5c5b56">Characters printed per test, on suites of 720 tests. Lower is better.</text>
 <text id="y-title" x="40" y="106" font-size="12.5" fill="#5c5b56">Characters per test</text>
 <g id="grid" stroke="#e4e3df" stroke-width="1">
 <line x1="70" y1="395.0" x2="630" y2="395.0"/>
@@ -42,63 +42,27 @@
 <text id="x-title" x="350" y="498" font-size="12.5" fill="#5c5b56" text-anchor="middle">Share of failing tests</text>
 <path id="line-playwright" d="M70.0,412.3 L98.0,402.9 L126.0,389.8 L154.0,375.4 L182.0,358.6 L210.0,346.3 L350.0,296.1 L490.0,221.5 L630.0,158.4" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g id="dots-playwright" fill="#009E73" stroke="#ffffff" stroke-width="2">
-<circle cx="70.0" cy="412.3" r="5"><title>Playwright, list reporter, 0% failing: 68 characters per test</title></circle>
-<circle cx="98.0" cy="402.9" r="5"><title>Playwright, list reporter, 2% failing: 86 characters per test</title></circle>
-<circle cx="126.0" cy="389.8" r="5"><title>Playwright, list reporter, 4% failing: 109 characters per test</title></circle>
-<circle cx="154.0" cy="375.4" r="5"><title>Playwright, list reporter, 6% failing: 136 characters per test</title></circle>
-<circle cx="182.0" cy="358.6" r="5"><title>Playwright, list reporter, 8% failing: 166 characters per test</title></circle>
-<circle cx="210.0" cy="346.3" r="5"><title>Playwright, list reporter, 10% failing: 188 characters per test</title></circle>
-<circle cx="350.0" cy="296.1" r="5"><title>Playwright, list reporter, 20% failing: 280 characters per test</title></circle>
-<circle cx="490.0" cy="221.5" r="5"><title>Playwright, list reporter, 30% failing: 415 characters per test</title></circle>
-<circle cx="630.0" cy="158.4" r="5"><title>Playwright, list reporter, 40% failing: 530 characters per test</title></circle>
-</g>
-<path id="line-playwright-dot" d="M70.0,449.4 L98.0,440.0 L126.0,426.9 L154.0,412.5 L182.0,395.6 L210.0,383.4 L350.0,333.1 L490.0,258.4 L630.0,195.3" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
-<g id="dots-playwright-dot" fill="#ffffff" stroke="#009E73" stroke-width="2">
-<circle cx="70.0" cy="449.4" r="4"><title>Playwright, dot reporter, 0% failing: 1 characters per test</title></circle>
-<circle cx="98.0" cy="440.0" r="4"><title>Playwright, dot reporter, 2% failing: 18 characters per test</title></circle>
-<circle cx="126.0" cy="426.9" r="4"><title>Playwright, dot reporter, 4% failing: 42 characters per test</title></circle>
-<circle cx="154.0" cy="412.5" r="4"><title>Playwright, dot reporter, 6% failing: 68 characters per test</title></circle>
-<circle cx="182.0" cy="395.6" r="4"><title>Playwright, dot reporter, 8% failing: 99 characters per test</title></circle>
-<circle cx="210.0" cy="383.4" r="4"><title>Playwright, dot reporter, 10% failing: 121 characters per test</title></circle>
-<circle cx="350.0" cy="333.1" r="4"><title>Playwright, dot reporter, 20% failing: 212 characters per test</title></circle>
-<circle cx="490.0" cy="258.4" r="4"><title>Playwright, dot reporter, 30% failing: 348 characters per test</title></circle>
-<circle cx="630.0" cy="195.3" r="4"><title>Playwright, dot reporter, 40% failing: 463 characters per test</title></circle>
-</g>
-<path id="line-vitest-browser" d="M70.0,449.8 L98.0,440.7 L126.0,431.6 L154.0,423.1 L182.0,413.0 L210.0,395.7 L350.0,326.9 L490.0,283.8 L630.0,216.6" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 5"/>
-<g id="dots-vitest-browser" fill="#D55E00" stroke="#ffffff" stroke-width="2">
-<circle cx="70.0" cy="449.8" r="5"><title>Vitest browser mode, 0% failing: 0 characters per test</title></circle>
-<circle cx="98.0" cy="440.7" r="5"><title>Vitest browser mode, 2% failing: 17 characters per test</title></circle>
-<circle cx="126.0" cy="431.6" r="5"><title>Vitest browser mode, 4% failing: 33 characters per test</title></circle>
-<circle cx="154.0" cy="423.1" r="5"><title>Vitest browser mode, 6% failing: 49 characters per test</title></circle>
-<circle cx="182.0" cy="413.0" r="5"><title>Vitest browser mode, 8% failing: 67 characters per test</title></circle>
-<circle cx="210.0" cy="395.7" r="5"><title>Vitest browser mode, 10% failing: 99 characters per test</title></circle>
-<circle cx="350.0" cy="326.9" r="5"><title>Vitest browser mode, 20% failing: 224 characters per test</title></circle>
-<circle cx="490.0" cy="283.8" r="5"><title>Vitest browser mode, 30% failing: 302 characters per test</title></circle>
-<circle cx="630.0" cy="216.6" r="5"><title>Vitest browser mode, 40% failing: 424 characters per test</title></circle>
+<circle cx="70.0" cy="412.3" r="5"><title>Playwright, 0% failing: 68 characters per test</title></circle>
+<circle cx="98.0" cy="402.9" r="5"><title>Playwright, 2% failing: 86 characters per test</title></circle>
+<circle cx="126.0" cy="389.8" r="5"><title>Playwright, 4% failing: 109 characters per test</title></circle>
+<circle cx="154.0" cy="375.4" r="5"><title>Playwright, 6% failing: 136 characters per test</title></circle>
+<circle cx="182.0" cy="358.6" r="5"><title>Playwright, 8% failing: 166 characters per test</title></circle>
+<circle cx="210.0" cy="346.3" r="5"><title>Playwright, 10% failing: 188 characters per test</title></circle>
+<circle cx="350.0" cy="296.1" r="5"><title>Playwright, 20% failing: 280 characters per test</title></circle>
+<circle cx="490.0" cy="221.5" r="5"><title>Playwright, 30% failing: 415 characters per test</title></circle>
+<circle cx="630.0" cy="158.4" r="5"><title>Playwright, 40% failing: 530 characters per test</title></circle>
 </g>
 <path id="line-vitest" d="M70.0,449.8 L98.0,442.0 L126.0,434.3 L154.0,427.0 L182.0,418.2 L210.0,402.9 L350.0,342.7 L490.0,305.7 L630.0,246.6" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g id="dots-vitest" fill="#D55E00" stroke="#ffffff" stroke-width="2">
-<circle cx="70.0" cy="449.8" r="5"><title>Vitest, default reporter, 0% failing: 0 characters per test</title></circle>
-<circle cx="98.0" cy="442.0" r="5"><title>Vitest, default reporter, 2% failing: 14 characters per test</title></circle>
-<circle cx="126.0" cy="434.3" r="5"><title>Vitest, default reporter, 4% failing: 29 characters per test</title></circle>
-<circle cx="154.0" cy="427.0" r="5"><title>Vitest, default reporter, 6% failing: 42 characters per test</title></circle>
-<circle cx="182.0" cy="418.2" r="5"><title>Vitest, default reporter, 8% failing: 58 characters per test</title></circle>
-<circle cx="210.0" cy="402.9" r="5"><title>Vitest, default reporter, 10% failing: 86 characters per test</title></circle>
-<circle cx="350.0" cy="342.7" r="5"><title>Vitest, default reporter, 20% failing: 195 characters per test</title></circle>
-<circle cx="490.0" cy="305.7" r="5"><title>Vitest, default reporter, 30% failing: 262 characters per test</title></circle>
-<circle cx="630.0" cy="246.6" r="5"><title>Vitest, default reporter, 40% failing: 370 characters per test</title></circle>
-</g>
-<path id="line-vitest-dot" d="M70.0,449.3 L98.0,442.4 L126.0,435.6 L154.0,429.3 L182.0,421.4 L210.0,406.9 L350.0,350.9 L490.0,314.9 L630.0,257.1" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
-<g id="dots-vitest-dot" fill="#ffffff" stroke="#D55E00" stroke-width="2">
-<circle cx="70.0" cy="449.3" r="4"><title>Vitest, dot reporter, 0% failing: 1 characters per test</title></circle>
-<circle cx="98.0" cy="442.4" r="4"><title>Vitest, dot reporter, 2% failing: 14 characters per test</title></circle>
-<circle cx="126.0" cy="435.6" r="4"><title>Vitest, dot reporter, 4% failing: 26 characters per test</title></circle>
-<circle cx="154.0" cy="429.3" r="4"><title>Vitest, dot reporter, 6% failing: 38 characters per test</title></circle>
-<circle cx="182.0" cy="421.4" r="4"><title>Vitest, dot reporter, 8% failing: 52 characters per test</title></circle>
-<circle cx="210.0" cy="406.9" r="4"><title>Vitest, dot reporter, 10% failing: 78 characters per test</title></circle>
-<circle cx="350.0" cy="350.9" r="4"><title>Vitest, dot reporter, 20% failing: 180 characters per test</title></circle>
-<circle cx="490.0" cy="314.9" r="4"><title>Vitest, dot reporter, 30% failing: 246 characters per test</title></circle>
-<circle cx="630.0" cy="257.1" r="4"><title>Vitest, dot reporter, 40% failing: 351 characters per test</title></circle>
+<circle cx="70.0" cy="449.8" r="5"><title>Vitest, 0% failing: 0 characters per test</title></circle>
+<circle cx="98.0" cy="442.0" r="5"><title>Vitest, 2% failing: 14 characters per test</title></circle>
+<circle cx="126.0" cy="434.3" r="5"><title>Vitest, 4% failing: 29 characters per test</title></circle>
+<circle cx="154.0" cy="427.0" r="5"><title>Vitest, 6% failing: 42 characters per test</title></circle>
+<circle cx="182.0" cy="418.2" r="5"><title>Vitest, 8% failing: 58 characters per test</title></circle>
+<circle cx="210.0" cy="402.9" r="5"><title>Vitest, 10% failing: 86 characters per test</title></circle>
+<circle cx="350.0" cy="342.7" r="5"><title>Vitest, 20% failing: 195 characters per test</title></circle>
+<circle cx="490.0" cy="305.7" r="5"><title>Vitest, 30% failing: 262 characters per test</title></circle>
+<circle cx="630.0" cy="246.6" r="5"><title>Vitest, 40% failing: 370 characters per test</title></circle>
 </g>
 <path id="line-storybook-cold" d="M70.0,432.2 L98.0,430.4 L126.0,428.0 L154.0,425.2 L182.0,421.7 L210.0,415.1 L350.0,392.6 L490.0,375.2 L630.0,350.7" fill="none" stroke="#0072B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g id="dots-storybook-cold" fill="#0072B2" stroke="#ffffff" stroke-width="2">
@@ -115,24 +79,12 @@
 <g id="labels" font-size="13">
 <line x1="638.0" y1="158.4" x2="642" y2="154.4" stroke="#e4e3df" stroke-width="1"/>
 <line x1="646" y1="154.4" x2="664" y2="154.4" stroke="#009E73" stroke-width="2" stroke-linecap="round"/>
-<text x="670" y="158.4" font-weight="600" fill="#1f1f1e">Playwright, list reporter</text>
+<text x="670" y="158.4" font-weight="600" fill="#1f1f1e">Playwright</text>
 <text x="670" y="174.4" fill="#5c5b56">530 at 40% failing</text>
-<line x1="638.0" y1="195.3" x2="642" y2="191.3" stroke="#e4e3df" stroke-width="1"/>
-<line x1="646" y1="191.3" x2="664" y2="191.3" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
-<text x="670" y="195.3" font-weight="600" fill="#1f1f1e">Playwright, dot reporter</text>
-<text x="670" y="211.3" fill="#5c5b56">463 at 40% failing</text>
-<line x1="638.0" y1="216.6" x2="642" y2="227.3" stroke="#e4e3df" stroke-width="1"/>
-<line x1="646" y1="227.3" x2="664" y2="227.3" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.1 5"/>
-<text x="670" y="231.3" font-weight="600" fill="#1f1f1e">Vitest browser mode</text>
-<text x="670" y="247.3" fill="#5c5b56">424 at 40% failing</text>
-<line x1="638.0" y1="246.6" x2="642" y2="263.3" stroke="#e4e3df" stroke-width="1"/>
-<line x1="646" y1="263.3" x2="664" y2="263.3" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
-<text x="670" y="267.3" font-weight="600" fill="#1f1f1e">Vitest, default reporter</text>
-<text x="670" y="283.3" fill="#5c5b56">370 at 40% failing</text>
-<line x1="638.0" y1="257.1" x2="642" y2="299.3" stroke="#e4e3df" stroke-width="1"/>
-<line x1="646" y1="299.3" x2="664" y2="299.3" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
-<text x="670" y="303.3" font-weight="600" fill="#1f1f1e">Vitest, dot reporter</text>
-<text x="670" y="319.3" fill="#5c5b56">351 at 40% failing</text>
+<line x1="638.0" y1="246.6" x2="642" y2="242.6" stroke="#e4e3df" stroke-width="1"/>
+<line x1="646" y1="242.6" x2="664" y2="242.6" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<text x="670" y="246.6" font-weight="600" fill="#1f1f1e">Vitest</text>
+<text x="670" y="262.6" fill="#5c5b56">370 at 40% failing</text>
 <line x1="638.0" y1="350.7" x2="642" y2="346.7" stroke="#e4e3df" stroke-width="1"/>
 <line x1="646" y1="346.7" x2="664" y2="346.7" stroke="#0072B2" stroke-width="2" stroke-linecap="round"/>
 <text x="670" y="350.7" font-weight="600" fill="#1f1f1e">Storybook</text>

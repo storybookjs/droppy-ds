@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img">
 <title>Projection: output compared with Storybook not listing passing stories</title>
-<desc>Playwright, list reporter: 2% failing 21.0×, 4% failing 11.8×, 6% failing 9.08×, 8% failing 7.61×, 10% failing 5.48×, 20% failing 3.57×, 30% failing 3.67×, 40% failing 3.28×. Playwright, dot reporter: 2% failing 4.47×, 4% failing 4.54×, 6% failing 4.57×, 8% failing 4.53×, 10% failing 3.52×, 20% failing 2.71×, 30% failing 3.08×, 40% failing 2.87×. Vitest browser mode: 2% failing 4.12×, 4% failing 3.62×, 6% failing 3.27×, 8% failing 3.08×, 10% failing 2.87×, 20% failing 2.86×, 30% failing 2.67×, 40% failing 2.63×. Vitest, default reporter: 2% failing 3.54×, 4% failing 3.09×, 6% failing 2.79×, 8% failing 2.65×, 10% failing 2.49×, 20% failing 2.49×, 30% failing 2.32×, 40% failing 2.29×. Vitest, dot reporter: 2% failing 3.37×, 4% failing 2.83×, 6% failing 2.52×, 8% failing 2.38×, 10% failing 2.28×, 20% failing 2.30×, 30% failing 2.17×, 40% failing 2.17×</desc>
+<desc>Playwright: 2% failing 21.0×, 4% failing 11.8×, 6% failing 9.08×, 8% failing 7.61×, 10% failing 5.48×, 20% failing 3.57×, 30% failing 3.67×, 40% failing 3.28×. Vitest: 2% failing 3.54×, 4% failing 3.09×, 6% failing 2.79×, 8% failing 2.65×, 10% failing 2.49×, 20% failing 2.49×, 30% failing 2.32×, 40% failing 2.29×</desc>
 <rect id="background" width="880" height="520" fill="#ffffff"/>
 <text id="title" x="40" y="44" font-size="20" font-weight="600" fill="#1f1f1e">Projection: output compared with Storybook not listing passing stories</text>
 <text id="subtitle" x="40" y="68" font-size="13" fill="#5c5b56">Multiple of Storybook's output for 720 tests with the list of passing stories removed. Starts at 2% failing.</text>
@@ -39,83 +39,39 @@
 </g>
 <text id="x-title" x="350" y="498" font-size="12.5" fill="#5c5b56" text-anchor="middle">Share of failing tests</text>
 <line id="reference" x1="70" y1="436.8" x2="630" y2="436.8" stroke="#0072B2" stroke-width="2"/>
-<text x="622" y="455.8" font-size="13" font-weight="600" fill="#1f1f1e" text-anchor="end">Storybook, projected = 1×</text>
+<line x1="280.0" y1="433.8" x2="280.0" y2="363.6" stroke="#5c5b56" stroke-width="1"/>
+<text x="280.0" y="357.6" font-size="13" font-weight="600" fill="#1f1f1e" text-anchor="middle">Storybook, projected = 1×</text>
 <path id="line-playwright" d="M98.0,173.3 L126.0,293.9 L154.0,330.2 L182.0,349.5 L210.0,377.7 L350.0,402.8 L490.0,401.5 L630.0,406.7" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g id="dots-playwright" fill="#009E73" stroke="#ffffff" stroke-width="2">
-<circle cx="98.0" cy="173.3" r="5"><title>Playwright, list reporter, 2% failing: 21.0×</title></circle>
-<circle cx="126.0" cy="293.9" r="5"><title>Playwright, list reporter, 4% failing: 11.8×</title></circle>
-<circle cx="154.0" cy="330.2" r="5"><title>Playwright, list reporter, 6% failing: 9.08×</title></circle>
-<circle cx="182.0" cy="349.5" r="5"><title>Playwright, list reporter, 8% failing: 7.61×</title></circle>
-<circle cx="210.0" cy="377.7" r="5"><title>Playwright, list reporter, 10% failing: 5.48×</title></circle>
-<circle cx="350.0" cy="402.8" r="5"><title>Playwright, list reporter, 20% failing: 3.57×</title></circle>
-<circle cx="490.0" cy="401.5" r="5"><title>Playwright, list reporter, 30% failing: 3.67×</title></circle>
-<circle cx="630.0" cy="406.7" r="5"><title>Playwright, list reporter, 40% failing: 3.28×</title></circle>
-</g>
-<path id="line-playwright-dot" d="M98.0,391.0 L126.0,390.0 L154.0,389.7 L182.0,390.2 L210.0,403.5 L350.0,414.2 L490.0,409.4 L630.0,412.1" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
-<g id="dots-playwright-dot" fill="#ffffff" stroke="#009E73" stroke-width="2">
-<circle cx="98.0" cy="391.0" r="4"><title>Playwright, dot reporter, 2% failing: 4.47×</title></circle>
-<circle cx="126.0" cy="390.0" r="4"><title>Playwright, dot reporter, 4% failing: 4.54×</title></circle>
-<circle cx="154.0" cy="389.7" r="4"><title>Playwright, dot reporter, 6% failing: 4.57×</title></circle>
-<circle cx="182.0" cy="390.2" r="4"><title>Playwright, dot reporter, 8% failing: 4.53×</title></circle>
-<circle cx="210.0" cy="403.5" r="4"><title>Playwright, dot reporter, 10% failing: 3.52×</title></circle>
-<circle cx="350.0" cy="414.2" r="4"><title>Playwright, dot reporter, 20% failing: 2.71×</title></circle>
-<circle cx="490.0" cy="409.4" r="4"><title>Playwright, dot reporter, 30% failing: 3.08×</title></circle>
-<circle cx="630.0" cy="412.1" r="4"><title>Playwright, dot reporter, 40% failing: 2.87×</title></circle>
-</g>
-<path id="line-vitest-browser" d="M98.0,395.6 L126.0,402.3 L154.0,406.8 L182.0,409.3 L210.0,412.2 L350.0,412.3 L490.0,414.8 L630.0,415.3" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 5"/>
-<g id="dots-vitest-browser" fill="#D55E00" stroke="#ffffff" stroke-width="2">
-<circle cx="98.0" cy="395.6" r="5"><title>Vitest browser mode, 2% failing: 4.12×</title></circle>
-<circle cx="126.0" cy="402.3" r="5"><title>Vitest browser mode, 4% failing: 3.62×</title></circle>
-<circle cx="154.0" cy="406.8" r="5"><title>Vitest browser mode, 6% failing: 3.27×</title></circle>
-<circle cx="182.0" cy="409.3" r="5"><title>Vitest browser mode, 8% failing: 3.08×</title></circle>
-<circle cx="210.0" cy="412.2" r="5"><title>Vitest browser mode, 10% failing: 2.87×</title></circle>
-<circle cx="350.0" cy="412.3" r="5"><title>Vitest browser mode, 20% failing: 2.86×</title></circle>
-<circle cx="490.0" cy="414.8" r="5"><title>Vitest browser mode, 30% failing: 2.67×</title></circle>
-<circle cx="630.0" cy="415.3" r="5"><title>Vitest browser mode, 40% failing: 2.63×</title></circle>
+<circle cx="98.0" cy="173.3" r="5"><title>Playwright, 2% failing: 21.0×</title></circle>
+<circle cx="126.0" cy="293.9" r="5"><title>Playwright, 4% failing: 11.8×</title></circle>
+<circle cx="154.0" cy="330.2" r="5"><title>Playwright, 6% failing: 9.08×</title></circle>
+<circle cx="182.0" cy="349.5" r="5"><title>Playwright, 8% failing: 7.61×</title></circle>
+<circle cx="210.0" cy="377.7" r="5"><title>Playwright, 10% failing: 5.48×</title></circle>
+<circle cx="350.0" cy="402.8" r="5"><title>Playwright, 20% failing: 3.57×</title></circle>
+<circle cx="490.0" cy="401.5" r="5"><title>Playwright, 30% failing: 3.67×</title></circle>
+<circle cx="630.0" cy="406.7" r="5"><title>Playwright, 40% failing: 3.28×</title></circle>
 </g>
 <path id="line-vitest" d="M98.0,403.2 L126.0,409.2 L154.0,413.1 L182.0,415.1 L210.0,417.1 L350.0,417.1 L490.0,419.4 L630.0,419.8" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g id="dots-vitest" fill="#D55E00" stroke="#ffffff" stroke-width="2">
-<circle cx="98.0" cy="403.2" r="5"><title>Vitest, default reporter, 2% failing: 3.54×</title></circle>
-<circle cx="126.0" cy="409.2" r="5"><title>Vitest, default reporter, 4% failing: 3.09×</title></circle>
-<circle cx="154.0" cy="413.1" r="5"><title>Vitest, default reporter, 6% failing: 2.79×</title></circle>
-<circle cx="182.0" cy="415.1" r="5"><title>Vitest, default reporter, 8% failing: 2.65×</title></circle>
-<circle cx="210.0" cy="417.1" r="5"><title>Vitest, default reporter, 10% failing: 2.49×</title></circle>
-<circle cx="350.0" cy="417.1" r="5"><title>Vitest, default reporter, 20% failing: 2.49×</title></circle>
-<circle cx="490.0" cy="419.4" r="5"><title>Vitest, default reporter, 30% failing: 2.32×</title></circle>
-<circle cx="630.0" cy="419.8" r="5"><title>Vitest, default reporter, 40% failing: 2.29×</title></circle>
-</g>
-<path id="line-vitest-dot" d="M98.0,405.5 L126.0,412.7 L154.0,416.7 L182.0,418.5 L210.0,419.9 L350.0,419.6 L490.0,421.3 L630.0,421.3" fill="none" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
-<g id="dots-vitest-dot" fill="#ffffff" stroke="#D55E00" stroke-width="2">
-<circle cx="98.0" cy="405.5" r="4"><title>Vitest, dot reporter, 2% failing: 3.37×</title></circle>
-<circle cx="126.0" cy="412.7" r="4"><title>Vitest, dot reporter, 4% failing: 2.83×</title></circle>
-<circle cx="154.0" cy="416.7" r="4"><title>Vitest, dot reporter, 6% failing: 2.52×</title></circle>
-<circle cx="182.0" cy="418.5" r="4"><title>Vitest, dot reporter, 8% failing: 2.38×</title></circle>
-<circle cx="210.0" cy="419.9" r="4"><title>Vitest, dot reporter, 10% failing: 2.28×</title></circle>
-<circle cx="350.0" cy="419.6" r="4"><title>Vitest, dot reporter, 20% failing: 2.30×</title></circle>
-<circle cx="490.0" cy="421.3" r="4"><title>Vitest, dot reporter, 30% failing: 2.17×</title></circle>
-<circle cx="630.0" cy="421.3" r="4"><title>Vitest, dot reporter, 40% failing: 2.17×</title></circle>
+<circle cx="98.0" cy="403.2" r="5"><title>Vitest, 2% failing: 3.54×</title></circle>
+<circle cx="126.0" cy="409.2" r="5"><title>Vitest, 4% failing: 3.09×</title></circle>
+<circle cx="154.0" cy="413.1" r="5"><title>Vitest, 6% failing: 2.79×</title></circle>
+<circle cx="182.0" cy="415.1" r="5"><title>Vitest, 8% failing: 2.65×</title></circle>
+<circle cx="210.0" cy="417.1" r="5"><title>Vitest, 10% failing: 2.49×</title></circle>
+<circle cx="350.0" cy="417.1" r="5"><title>Vitest, 20% failing: 2.49×</title></circle>
+<circle cx="490.0" cy="419.4" r="5"><title>Vitest, 30% failing: 2.32×</title></circle>
+<circle cx="630.0" cy="419.8" r="5"><title>Vitest, 40% failing: 2.29×</title></circle>
 </g>
 <g id="labels" font-size="13">
-<line x1="638.0" y1="406.7" x2="642" y2="282.0" stroke="#e4e3df" stroke-width="1"/>
-<line x1="646" y1="282.0" x2="664" y2="282.0" stroke="#009E73" stroke-width="2" stroke-linecap="round"/>
-<text x="670" y="286.0" font-weight="600" fill="#1f1f1e">Playwright, list reporter</text>
-<text x="670" y="302.0" fill="#5c5b56">3.28× at 40% failing</text>
-<line x1="638.0" y1="412.1" x2="642" y2="318.0" stroke="#e4e3df" stroke-width="1"/>
-<line x1="646" y1="318.0" x2="664" y2="318.0" stroke="#009E73" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
-<text x="670" y="322.0" font-weight="600" fill="#1f1f1e">Playwright, dot reporter</text>
-<text x="670" y="338.0" fill="#5c5b56">2.87× at 40% failing</text>
-<line x1="638.0" y1="415.3" x2="642" y2="354.0" stroke="#e4e3df" stroke-width="1"/>
-<line x1="646" y1="354.0" x2="664" y2="354.0" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.1 5"/>
-<text x="670" y="358.0" font-weight="600" fill="#1f1f1e">Vitest browser mode</text>
-<text x="670" y="374.0" fill="#5c5b56">2.63× at 40% failing</text>
-<line x1="638.0" y1="419.8" x2="642" y2="390.0" stroke="#e4e3df" stroke-width="1"/>
-<line x1="646" y1="390.0" x2="664" y2="390.0" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
-<text x="670" y="394.0" font-weight="600" fill="#1f1f1e">Vitest, default reporter</text>
-<text x="670" y="410.0" fill="#5c5b56">2.29× at 40% failing</text>
-<line x1="638.0" y1="421.3" x2="642" y2="426.0" stroke="#e4e3df" stroke-width="1"/>
-<line x1="646" y1="426.0" x2="664" y2="426.0" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
-<text x="670" y="430.0" font-weight="600" fill="#1f1f1e">Vitest, dot reporter</text>
-<text x="670" y="446.0" fill="#5c5b56">2.17× at 40% failing</text>
+<line x1="638.0" y1="406.7" x2="642" y2="390.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="646" y1="390.0" x2="664" y2="390.0" stroke="#009E73" stroke-width="2" stroke-linecap="round"/>
+<text x="670" y="394.0" font-weight="600" fill="#1f1f1e">Playwright</text>
+<text x="670" y="410.0" fill="#5c5b56">3.28× at 40% failing</text>
+<line x1="638.0" y1="419.8" x2="642" y2="426.0" stroke="#e4e3df" stroke-width="1"/>
+<line x1="646" y1="426.0" x2="664" y2="426.0" stroke="#D55E00" stroke-width="2" stroke-linecap="round"/>
+<text x="670" y="430.0" font-weight="600" fill="#1f1f1e">Vitest</text>
+<text x="670" y="446.0" fill="#5c5b56">2.29× at 40% failing</text>
 </g>
 <text id="projection-stamp" x="440" y="260" transform="rotate(30.6 440 260)" font-size="112" font-weight="800" fill="#FF00FF" fill-opacity="0.28" text-anchor="middle" dominant-baseline="central" textLength="756" lengthAdjust="spacingAndGlyphs" pointer-events="none">PROJECTION</text>
 </svg>

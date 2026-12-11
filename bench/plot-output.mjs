@@ -7,24 +7,23 @@ const dir = import.meta.dirname
 const outDir = process.argv[2] ?? path.join(dir, 'charts')
 
 // ---- Settings you can change -------------------------------------------------
-// One hue per tool. Reporter and environment variants differ by line style.
+// One hue per tool, and one line per tool: its default reporter. The other reporters
+// and environments are measured too and appear in the tables only.
 const BLUE = '#0072B2', GREEN = '#009E73', RED = '#D55E00'
 const SERIES = [
-  { tool: 'playwright', label: 'Playwright, list reporter', color: GREEN },
-  { tool: 'playwright-dot', label: 'Playwright, dot reporter', color: GREEN, style: 'dashed' },
-  { tool: 'vitest-browser', label: 'Vitest browser mode', color: RED, style: 'dotted' },
-  { tool: 'vitest', label: 'Vitest, default reporter', color: RED },
-  { tool: 'vitest-dot', label: 'Vitest, dot reporter', color: RED, style: 'dashed' },
+  { tool: 'playwright', label: 'Playwright', color: GREEN },
+  { tool: 'vitest', label: 'Vitest', color: RED },
   { tool: 'storybook-cold', label: 'Storybook', color: BLUE },
 ]
-// The default reporter of each tool family.
-const FAMILIES = [
-  { tool: 'storybook-cold', label: 'Storybook', color: BLUE },
-  { tool: 'vitest', label: 'Vitest', color: RED },
-  { tool: 'playwright', label: 'Playwright', color: GREEN },
+const FAMILIES = [...SERIES].reverse()
+const TABLE = [
+  ...FAMILIES,
+  { tool: 'vitest-browser', label: 'Vitest browser mode' },
+  { tool: 'vitest-dot', label: 'Vitest, dot reporter' },
+  { tool: 'playwright-dot', label: 'Playwright, dot reporter' },
 ]
 const ALL_TOOLS = ['storybook-cold', 'storybook-dev', 'vitest', 'vitest-happy-dom', 'vitest-browser', 'vitest-dot', 'playwright', 'playwright-e2e', 'playwright-dot']
-const COST_ORDER = ['storybook-cold', 'vitest', 'vitest-browser', 'vitest-dot', 'playwright', 'playwright-dot']
+const COST_ORDER = ['storybook-cold', 'vitest', 'playwright']
 const PANELS = [0, 10, 20, 30, 40] // failure rates measured at every suite size
 const REFERENCE = 'storybook-cold'
 const BIG = 720 // suite size used when a chart shows one size
@@ -64,15 +63,16 @@ function niceStep(max) {
 }
 
 // Line chart over the share of failing tests. `value(tool, percent)` returns a number or undefined.
-function lineChart({ title, subtitle, yTitle, value, format, short, unit = '', reference, names = {}, projection, from = 0 }) {
+function lineChart({ title, subtitle, yTitle, value, format, short, unit = '', reference, names = {}, projection, from = 0, to = Infinity }) {
+  const shown = percents.filter((p) => p <= to)
   const H = 520, M = { top: 120, right: 250, bottom: 70, left: 70 }
   const named = SERIES.map((s) => ({ ...s, label: names[s.tool] ?? s.label }))
   const series = named.filter((s) => s.tool !== reference).map((s) => ({
     ...s,
-    pts: percents.flatMap((p) => (p < from || value(s.tool, p) === undefined ? [] : [{ p, v: value(s.tool, p) }])),
+    pts: shown.flatMap((p) => (p < from || value(s.tool, p) === undefined ? [] : [{ p, v: value(s.tool, p) }])),
   }))
   const values = series.flatMap((s) => s.pts.map((pt) => pt.v))
-  const maxP = Math.max(...percents)
+  const maxP = Math.max(...shown)
   const x = (p) => M.left + (p / maxP) * (W - M.left - M.right)
   const step = niceStep(Math.max(...values))
   const top = Math.ceil(Math.max(...values) / step) * step
@@ -91,16 +91,19 @@ function lineChart({ title, subtitle, yTitle, value, format, short, unit = '', r
   o.push('</g>')
   o.push(`<line id="baseline" x1="${M.left}" y1="${baseline}" x2="${W - M.right}" y2="${baseline}" stroke="${MUTED}" stroke-width="1"/>`)
   o.push(`<g id="x-ticks" font-size="13" fill="${INK}" text-anchor="middle">`)
-  for (const p of percents) {
+  for (const p of shown) {
     o.push(`<line x1="${f1(x(p))}" y1="${baseline}" x2="${f1(x(p))}" y2="${baseline + 5}" stroke="${MUTED}" stroke-width="1"/>`)
-    if (p % 10 === 0) o.push(`<text x="${f1(x(p))}" y="${baseline + 22}">${p}%</text>`)
+    if (p % 10 === 0 || to <= 10) o.push(`<text x="${f1(x(p))}" y="${baseline + 22}">${p}%</text>`)
   }
   o.push('</g>')
   o.push(`<text id="x-title" x="${(M.left + W - M.right) / 2}" y="${H - 22}" font-size="12.5" fill="${MUTED}" text-anchor="middle">Share of failing tests</text>`)
   if (reference) {
     const s = named.find((q) => q.tool === reference)
     o.push(`<line id="reference" x1="${M.left}" y1="${f1(y(1))}" x2="${W - M.right}" y2="${f1(y(1))}" stroke="${s.color}" stroke-width="2"/>`)
-    o.push(`<text x="${W - M.right - 8}" y="${f1(y(1) + 19)}" font-size="13" font-weight="600" fill="${INK}" text-anchor="end">${esc(s.label)} = 1×</text>`)
+    // Label above the line, where the other lines leave room; a leader joins them when they are apart.
+    const labelY = Math.min(y(top * 0.28), y(1) - 10)
+    if (y(1) - labelY > 24) o.push(`<line x1="${f1(x(15))}" y1="${f1(y(1) - 3)}" x2="${f1(x(15))}" y2="${f1(labelY + 6)}" stroke="${MUTED}" stroke-width="1"/>`)
+    o.push(`<text x="${f1(x(15))}" y="${f1(labelY)}" font-size="13" font-weight="600" fill="${INK}" text-anchor="middle">${esc(s.label)} = 1×</text>`)
   }
   for (const s of series) {
     const d = s.pts.map((pt, i) => `${i ? 'L' : 'M'}${f1(x(pt.p))},${f1(y(pt.v))}`).join(' ')
@@ -144,7 +147,7 @@ const mean = (values) => values.reduce((a, v) => a + v, 0) / values.length
 
 function costChart() {
   const tools = COST_ORDER.map((tool) => SERIES.find((s) => s.tool === tool))
-  const ROW = 34, top = 150, H = top + tools.length * ROW + 60
+  const ROW = 34, top = 150, H = top + tools.length * ROW + 30
   const labelW = 210
   const panels = [
     { title: 'Per passing test', left: 40 + labelW, width: 230, data: tools.map((s) => ({ v: passCost(s.tool) })) },
@@ -176,7 +179,6 @@ function costChart() {
       o.push(`<text x="${f1(end + 8)}" y="${cy + 4}" font-size="13" fill="${INK}">${d.v < 0.1 ? 'under 0.1' : d.v < 10 ? f1(d.v) : thousands(d.v)}</text>`)
     })
   }
-  o.push(`<text x="40" y="${H - 22}" font-size="12.5" fill="${MUTED}">Lighter bars are a reporter or environment variant of the same tool.</text>`)
   o.push('</svg>')
   return o.join('\n') + '\n'
 }
@@ -253,11 +255,20 @@ const times = (v) => (v < 0.1 ? v.toFixed(3) : v < 10 ? v.toFixed(2) : v.toFixed
 const charts = {
   'output-per-test.svg': lineChart({
     title: 'Output length per test, by share of failing tests',
-    subtitle: `Characters printed divided by the number of tests, on suites of ${BIG} tests. Lower is less to read.`,
+    subtitle: `Characters printed per test, on suites of ${BIG} tests. Lower is better.`,
     yTitle: 'Characters per test',
     value: perTest,
     format: (v) => `${thousands(v)} characters per test`,
     short: (v) => thousands(v),
+  }),
+  'output-per-test-zoom.svg': lineChart({
+    title: 'Output length per test, up to 10% of tests failing',
+    subtitle: `Characters printed per test, on suites of ${BIG} tests. Lower is better.`,
+    yTitle: 'Characters per test',
+    value: perTest,
+    format: (v) => `${v < 10 ? f1(v) : thousands(v)} characters per test`,
+    short: (v) => (v < 10 ? f1(v) : thousands(v)),
+    to: 10,
   }),
   'output-relative.svg': lineChart({
     title: 'Output length compared with Storybook',
@@ -309,7 +320,7 @@ for (const p of PANELS) {
 md.push(`### ${BIG} tests, every failure rate measured`, '', `| Tool | ${percents.map((p) => `${p}%`).join(' | ')} |`, `|---|${percents.map(() => '---:').join('|')}|`)
 for (const tool of ALL_TOOLS) md.push(`| ${tool} | ${percents.map((p) => (get(tool, p, BIG) ? thousands(get(tool, p, BIG).chars) : '')).join(' | ')} |`)
 md.push('', '### Characters per test', '', '| Tool | Per passing test | Extra per failing test (range) |', '|---|---:|---:|')
-for (const s of SERIES) md.push(`| ${s.label} | ${f1(passCost(s.tool))} | ${thousands(mean(failCosts(s.tool)))} (${thousands(Math.min(...failCosts(s.tool)))}–${thousands(Math.max(...failCosts(s.tool)))}) |`)
+for (const s of TABLE) md.push(`| ${s.label} | ${f1(passCost(s.tool))} | ${thousands(mean(failCosts(s.tool)))} (${thousands(Math.min(...failCosts(s.tool)))}–${thousands(Math.max(...failCosts(s.tool)))}) |`)
 writeFileSync(path.join(outDir, 'output-summary.md'), md.join('\n') + '\n')
 console.log(md.slice(-12).join('\n'))
 

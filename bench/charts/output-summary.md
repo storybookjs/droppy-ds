@@ -86,9 +86,9 @@
 
 | Tool | Per passing test | Extra per failing test (range) |
 |---|---:|---:|
-| Playwright, list reporter | 68.5 | 1,142 (1,056–1,200) |
-| Playwright, dot reporter | 1.0 | 1,143 (1,057–1,201) |
-| Vitest browser mode | 0.0 | 1,042 (983–1,118) |
-| Vitest, default reporter | 0.0 | 906 (854–973) |
-| Vitest, dot reporter | 1.0 | 838 (770–894) |
 | Storybook | 32.2 | 347 (310–371) |
+| Vitest | 0.0 | 906 (854–973) |
+| Playwright | 68.5 | 1,142 (1,056–1,200) |
+| Vitest browser mode | 0.0 | 1,042 (983–1,118) |
+| Vitest, dot reporter | 1.0 | 838 (770–894) |
+| Playwright, dot reporter | 1.0 | 1,143 (1,057–1,201) |
