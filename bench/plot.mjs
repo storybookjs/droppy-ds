@@ -6,16 +6,23 @@ import path from 'node:path'
 const dir = import.meta.dirname
 // The second file holds the series measured in a later session. It repeats
 // 'vitest' as a control, to show how much the machine drifted between sessions.
-const inputs = [path.join(dir, 'results.jsonl'), path.join(dir, 'results-2.jsonl')]
+// The third file holds Storybook with and without the accessibility addon, measured
+// together; its series are suffixed with '@3'.
+const inputs = [path.join(dir, 'results.jsonl'), path.join(dir, 'results-2.jsonl'), path.join(dir, 'results-3.jsonl')]
 const CONTROL = 'vitest'
 const outDir = process.argv[2] ?? path.join(dir, 'charts')
 
 // ---- Settings you can change -------------------------------------------------
 // One hue per tool. Variants of a tool differ by line style.
 const BLUE = '#0072B2', GREEN = '#009E73', RED = '#D55E00'
+const PINK = '#FF4785' // Storybook's brand pink
 const SERIES = [
   { tool: 'storybook-cold', label: 'Storybook, no dev server', color: BLUE, style: 'dashed' },
   { tool: 'storybook-dev', label: 'Storybook, dev server running', color: BLUE },
+  { tool: 'storybook-cold@3', label: 'Storybook with a11y, no dev server', color: BLUE, style: 'dashed' },
+  { tool: 'storybook-dev@3', label: 'Storybook with a11y, dev server', color: BLUE },
+  { tool: 'storybook-cold-no-a11y@3', label: 'Storybook, no a11y, no dev server', color: PINK, style: 'dashed' },
+  { tool: 'storybook-dev-no-a11y@3', label: 'Storybook, no a11y, dev server', color: PINK },
   { tool: 'playwright-e2e', label: 'Playwright end-to-end tests', color: GREEN, style: 'dashed' },
   { tool: 'playwright', label: 'Playwright component tests', color: GREEN },
   { tool: 'vitest-browser', label: 'Vitest browser mode', color: RED, style: 'dotted' },
@@ -23,9 +30,13 @@ const SERIES = [
   { tool: 'vitest-happy-dom', label: 'Vitest with happy-dom', color: RED, style: 'dashed' },
 ]
 const NO_VITEST = ['storybook-cold', 'storybook-dev', 'playwright-e2e', 'playwright']
+const A11Y = ['storybook-cold@3', 'storybook-dev@3', 'storybook-cold-no-a11y@3', 'storybook-dev-no-a11y@3']
+const OTHERS = ['playwright-e2e', 'playwright', 'vitest-browser', 'vitest', 'vitest-happy-dom']
 const CHARTS = [
   { file: 'speed-without-vitest.svg', tools: NO_VITEST },
-  { file: 'speed-with-vitest.svg', tools: SERIES.map((s) => s.tool) },
+  { file: 'speed-with-vitest.svg', tools: [...NO_VITEST, 'vitest-browser', 'vitest', 'vitest-happy-dom'] },
+  { file: 'speed-a11y-without-vitest.svg', tools: [...A11Y, 'playwright-e2e', 'playwright'] },
+  { file: 'speed-a11y-with-vitest.svg', tools: [...A11Y, ...OTHERS] },
 ]
 const DASH = { dashed: '6 5', dotted: '0.1 5' }
 const TITLE = 'Time to run a suite of component tests'
@@ -37,7 +48,8 @@ const INK = '#1f1f1e', MUTED = '#5c5b56', GRID = '#e4e3df', SURFACE = '#ffffff'
 const rows = inputs.filter(existsSync).flatMap((file, session) =>
   readFileSync(file, 'utf8').trim().split('\n').map((line) => {
     const row = JSON.parse(line)
-    return session > 0 && row.tool === CONTROL ? { ...row, tool: 'control' } : row
+    if (session === 2) return { ...row, tool: row.tool + '@3' }
+    return session === 1 && row.tool === CONTROL ? { ...row, tool: 'control' } : row
   })
 )
 const bad = rows.filter((row) => !row.ok)

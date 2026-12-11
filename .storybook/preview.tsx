@@ -9,7 +9,8 @@ import '../src/styles/index.css'
 import * as componentAnatomyStorybook from '@component-anatomy/storybook/preview';
 
 export default definePreview({
-  addons: [addonA11y(), addonDocs(), addonThemes(), componentAnatomyStorybook],
+  // Benchmark: STORYBOOK_BENCH_A11Y=off removes the accessibility addon, here and in main.ts.
+  addons: [...(import.meta.env.STORYBOOK_BENCH_A11Y === 'off' ? [] : [addonA11y()]), addonDocs(), addonThemes(), componentAnatomyStorybook],
   decorators: [
     // The tokens switch on `data-ds-theme` on the root element. Left unset they
     // follow the OS preference, so the attribute is always set explicitly here.

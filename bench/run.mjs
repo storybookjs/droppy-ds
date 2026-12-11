@@ -13,6 +13,9 @@ const ONLY = process.argv[4] && process.argv[4] !== 'all' ? process.argv[4].spli
 const LABEL = process.argv[5] ?? ''
 const PORT = 6006
 
+// Removes the accessibility addon from Storybook (see .storybook/main.ts).
+const NO_A11Y = { STORYBOOK_BENCH_A11Y: 'off' }
+
 const tools = {
   'storybook-cold': {
     cmd: ['npx', 'storybook', 'tools', '--no-attach', 'test', 'run'],
@@ -40,9 +43,21 @@ const tools = {
     env: { BENCH_VITEST_ENV: 'browser' },
     passed: /Tests\s+(\d+) passed/,
   },
+  'storybook-cold-no-a11y': {
+    cmd: ['npx', 'storybook', 'tools', '--no-attach', 'test', 'run'],
+    env: NO_A11Y,
+    passed: /Passed: (\d+) component tests passed/,
+  },
   'storybook-dev': {
     cmd: ['npx', 'storybook', 'tools', '--attach', '-p', String(PORT), 'test', 'run'],
     passed: /Passed: (\d+) component tests passed/,
+    dev: true,
+  },
+  'storybook-dev-no-a11y': {
+    cmd: ['npx', 'storybook', 'tools', '--attach', '-p', String(PORT), 'test', 'run'],
+    env: NO_A11Y,
+    passed: /Passed: (\d+) component tests passed/,
+    dev: true,
   },
 }
 
@@ -63,8 +78,8 @@ function time(tool, n, rep) {
   return row
 }
 
-async function withDevServer(n, fn) {
-  const env = { ...process.env, BENCH_N: String(n), STORYBOOK_DISABLE_TELEMETRY: '1' }
+async function withDevServer(tool, n, fn) {
+  const env = { ...process.env, ...tools[tool].env, BENCH_N: String(n), STORYBOOK_DISABLE_TELEMETRY: '1' }
   const server = spawn('npx', ['storybook', 'dev', '-p', String(PORT), '--ci', '--no-open', '--exact-port'], {
     cwd: root, env, detached: true, stdio: 'ignore',
   })
@@ -83,16 +98,16 @@ async function withDevServer(n, fn) {
 }
 
 const wanted = (tool) => !ONLY || ONLY.includes(tool)
-const STANDALONE = Object.keys(tools).filter((tool) => tool !== 'storybook-dev' && wanted(tool))
-const WITH_DEV = wanted('storybook-dev')
+const STANDALONE = Object.keys(tools).filter((tool) => !tools[tool].dev && wanted(tool))
+const WITH_DEV = Object.keys(tools).filter((tool) => tools[tool].dev && wanted(tool))
 
 for (const n of SIZES) {
   // rep 0 is a warm-up and is not reported.
   for (let rep = 0; rep <= RUNS; rep++) {
     for (const tool of STANDALONE) time(tool, n, rep)
   }
-  if (WITH_DEV) await withDevServer(n, async () => {
-    for (let rep = 0; rep <= RUNS; rep++) time('storybook-dev', n, rep)
+  for (const tool of WITH_DEV) await withDevServer(tool, n, async () => {
+    for (let rep = 0; rep <= RUNS; rep++) time(tool, n, rep)
   })
 }
 console.log('done')

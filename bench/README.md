@@ -66,16 +66,25 @@ app writes callback calls to a visible log, and the test asserts on that log.
 - Every tool uses its default settings for workers and parallelism.
 - Machine: 4 CPU cores, 15 GB of memory, Linux, in a cloud container.
 
-The series were measured in two sessions on the same machine, a few hours apart:
+The series were measured in three sessions on the same machine:
 
 1. `results.jsonl`: both Storybook series, Playwright component tests, Vitest with jsdom.
 2. `results-2.jsonl`: Playwright end-to-end tests, Vitest with happy-dom, Vitest browser
    mode, and Vitest with jsdom again as a control.
+3. `results-3.jsonl`: Storybook with and without the accessibility addon, each with and
+   without a dev server, interleaved size by size. `STORYBOOK_BENCH_A11Y=off` removes
+   `@storybook/addon-a11y` from `.storybook/main.ts` and `.storybook/preview.tsx`; the
+   `storybook-cold-no-a11y` and `storybook-dev-no-a11y` tools of `run.mjs` set it.
 
 The control shows that the machine was slower in the second session: by 3 to 16% up to
 432 tests, and by 22% at 576 and 720 tests. The series of the second session are
 reported as measured. Compared with the series of the first session, they are
 overstated by about that much.
+
+The third session was slower again. Its two Storybook series with the addon repeat the
+first session's setup and took 3 to 34% longer without a dev server (36 tests and up)
+and up to 48% longer with one. Compare the series of the third session only with each
+other; against Playwright and Vitest they are overstated.
 
 Run it again with `node bench/gen.mjs`, `npx vite build -c bench/e2e-app/vite.config.ts`,
 `node bench/run.mjs [runs] [sizes] [tools]`, then `node bench/plot.mjs`. To compare
@@ -100,10 +109,33 @@ fitted through the medians.
 | **Fixed cost (s)** | 5.5 | 1.2 | 2.0 | 0.7 | 2.6 | 1.3 | 0.8 |
 | **Per test (ms)** | 86 | 81 | 83 | 96 | 19 | 53 | 42 |
 
+### Storybook with and without the accessibility addon
+
+Third session only. Charts: `charts/speed-a11y-without-vitest.svg` and
+`charts/speed-a11y-with-vitest.svg` (the Playwright and Vitest lines there come from the
+earlier, faster sessions).
+
+| Tests | With a11y, no dev server | Without a11y, no dev server | With a11y, dev server | Without a11y, dev server |
+|---|---|---|---|---|
+| 12 | 9.1 (8.6–11.5) | 9.1 (7.2–10.2) | 1.7 (1.6–1.9) | 1.2 (1.2–1.4) |
+| 36 | 8.9 (8.4–9.0) | 7.3 (7.2–7.7) | 4.0 (3.6–4.4) | 3.2 (2.8–3.4) |
+| 72 | 14.0 (13.5–14.6) | 11.0 (10.4–11.1) | 7.1 (6.8–7.6) | 4.9 (4.8–5.3) |
+| 144 | 21.6 (19.1–25.6) | 15.1 (13.6–19.2) | 12.3 (12.0–13.1) | 11.1 (9.9–12.2) |
+| 288 | 37.8 (32.6–45.1) | 24.7 (23.7–29.5) | 28.2 (25.4–33.2) | 21.6 (19.4–23.2) |
+| 432 | 45.4 (41.7–54.8) | 31.6 (30.3–34.3) | 43.8 (40.2–53.5) | 26.7 (24.5–27.7) |
+| 576 | 59.6 (56.3–80.3) | 42.0 (37.0–45.5) | 68.8 (64.1–77.4) | 35.7 (34.0–37.8) |
+| 720 | 88.0 (86.7–88.8) | 53.4 (49.2–57.2) | 72.7 (67.9–81.0) | 45.0 (38.4–49.8) |
+| **Fixed cost (s)** | 6.0 | 6.3 | -0.8 | 1.3 |
+| **Per test (ms)** | 104 | 63 | 107 | 61 |
+
+Removing the addon cuts the cost per test by about 40% and leaves the fixed cost
+unchanged. The series with the addon are noisy in this session (see the ranges at 288
+tests and up), so the saving at a single size varies between 10% and 48%.
+
 ## Limits of this comparison
 
-- **Storybook does more per test.** Its runs include the accessibility check of every
-  story. The Playwright and Vitest tests have none.
+- **Storybook does more per test by default.** Its runs include the accessibility check
+  of every story unless the addon is removed. The Playwright and Vitest tests have none.
 - **The suite grows by copying.** 720 tests exercise 7 components, not the hundred or so
   that a real suite of that size covers. Each tool transforms less source code than it
   would on a real project, so times at large sizes are a lower bound for all of them.
@@ -120,7 +152,7 @@ fitted through the medians.
 - **The first run against a dev server is slow.** The first attached run after the
   server starts took 5 to 9 s longer than the following ones, about as long as a run
   without a server. It is the discarded warm-up here.
-- **One machine, 5 runs, two sessions.** Differences of a few percent are within the
+- **One machine, 5 runs, three sessions.** Differences of a few percent are within the
   spread shown by the bands, and differences under 20% between series of different
   sessions are within the drift of the machine. The dev server series dips at 576 tests; nothing in the setup explains it.
 
