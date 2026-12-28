@@ -1,6 +1,6 @@
 // Builds the output-length charts and tables from output-results.jsonl. No dependencies.
 // Usage: node bench/plot-output.mjs [output directory]
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 
 const dir = import.meta.dirname
@@ -29,7 +29,6 @@ const REFERENCE = 'storybook-cold'
 const BIG = 720 // suite size used when a chart shows one size
 const DASH = { dashed: '6 5', dotted: '0.1 5' }
 const W = 880
-const FUCHSIA = '#FF00FF'
 const RADIUS = 20 // corner radius of the figure, as on the charts of the guide
 const INK = '#1f1f1e', MUTED = '#5c5b56', GRID = '#e4e3df', SURFACE = '#ffffff'
 // -----------------------------------------------------------------------------
@@ -64,11 +63,10 @@ function niceStep(max) {
 }
 
 // Line chart over the share of failing tests. `value(tool, percent)` returns a number or undefined.
-function lineChart({ title, subtitle, yTitle, value, format, short, unit = '', reference, names = {}, projection, from = 0, to = Infinity }) {
+function lineChart({ title, subtitle, yTitle, value, format, short, unit = '', reference, from = 0, to = Infinity }) {
   const shown = percents.filter((p) => p <= to)
   const H = 520, M = { top: 120, right: 250, bottom: 70, left: 70 }
-  const named = SERIES.map((s) => ({ ...s, label: names[s.tool] ?? s.label }))
-  const series = named.filter((s) => s.tool !== reference).map((s) => ({
+  const series = SERIES.filter((s) => s.tool !== reference).map((s) => ({
     ...s,
     pts: shown.flatMap((p) => (p < from || value(s.tool, p) === undefined ? [] : [{ p, v: value(s.tool, p) }])),
   }))
@@ -99,7 +97,7 @@ function lineChart({ title, subtitle, yTitle, value, format, short, unit = '', r
   o.push('</g>')
   o.push(`<text id="x-title" x="${(M.left + W - M.right) / 2}" y="${H - 22}" font-size="12.5" fill="${MUTED}" text-anchor="middle">Share of failing tests</text>`)
   if (reference) {
-    const s = named.find((q) => q.tool === reference)
+    const s = SERIES.find((q) => q.tool === reference)
     o.push(`<line id="reference" x1="${M.left}" y1="${f1(y(1))}" x2="${W - M.right}" y2="${f1(y(1))}" stroke="${s.color}" stroke-width="2"/>`)
     // Label above the line, where the other lines leave room; a leader joins them when they are apart.
     const labelY = Math.min(y(top * 0.28), y(1) - 10)
@@ -132,11 +130,6 @@ function lineChart({ title, subtitle, yTitle, value, format, short, unit = '', r
     o.push(`<text x="${lx + 24}" y="${f1(at + 16)}" fill="${MUTED}">${(short ?? format)(last.v)} at ${last.p}% failing</text>`)
   }
   o.push('</g>')
-  if (projection) {
-    // Stamp across the whole image: this chart shows numbers that were not measured.
-    const angle = (Math.atan2(H, W) * 180) / Math.PI
-    o.push(`<text id="projection-stamp" x="${W / 2}" y="${H / 2}" transform="rotate(${f1(angle)} ${W / 2} ${H / 2})" font-size="112" font-weight="800" fill="${FUCHSIA}" fill-opacity="0.28" text-anchor="middle" dominant-baseline="central" textLength="${Math.round(Math.hypot(W, H) * 0.74)}" lengthAdjust="spacingAndGlyphs" pointer-events="none">PROJECTION</text>`)
-  }
   o.push('</svg>')
   return o.join('\n') + '\n'
 }
@@ -239,19 +232,6 @@ function panelChart() {
 const perTest = (tool, p) => (get(tool, p, BIG) ? get(tool, p, BIG).chars / BIG : undefined)
 const ratio = (tool, p) => (get(tool, p, BIG) && get(REFERENCE, p, BIG) ? get(tool, p, BIG).chars / get(REFERENCE, p, BIG).chars : undefined)
 
-// Projection: what Storybook would print if, like Vitest, it printed nothing for a
-// passing test. Counted from the captured outputs with the list of passing stories
-// removed; the result line still gives the number of passing tests.
-function projected(p) {
-  const file = path.join(dir, 'outputs', `p${p}`, `${REFERENCE}-${BIG}.txt`)
-  if (!get(REFERENCE, p, BIG) || !existsSync(file)) return undefined
-  const text = readFileSync(file, 'utf8').replace(/\x1b\[[0-9;]*[A-Za-z]/g, '')
-  return text.replace(/^## Passing Stories\n[\s\S]*?(?=^## )/m, '').length
-}
-const chars = (tool, p) => (tool === REFERENCE ? projected(p) : get(tool, p, BIG)?.chars)
-const projectedPerTest = (tool, p) => (chars(tool, p) === undefined ? undefined : chars(tool, p) / BIG)
-const projectedRatio = (tool, p) => (chars(tool, p) === undefined || !projected(p) ? undefined : chars(tool, p) / projected(p))
-const PROJECTED = { [REFERENCE]: 'Storybook, projected' }
 const times = (v) => (v < 0.1 ? v.toFixed(3) : v < 10 ? v.toFixed(2) : v.toFixed(1)) + '×'
 const charts = {
   'output-per-test.svg': lineChart({
@@ -273,34 +253,13 @@ const charts = {
   }),
   'output-relative.svg': lineChart({
     title: 'Output length compared with Storybook',
-    subtitle: `Characters printed as a multiple of what Storybook prints for the same suite of ${BIG} tests.`,
+    subtitle: `Characters printed as a multiple of what Storybook prints for the same suite of ${BIG} tests. Starts at 2% failing.`,
     yTitle: 'Multiple of Storybook’s output',
     value: ratio,
     format: times,
     unit: '×',
     reference: REFERENCE,
-  }),
-  'projection-output-per-test.svg': lineChart({
-    title: 'Projection: output per test if Storybook did not list passing stories',
-    subtitle: `Storybook's measured output for ${BIG} tests with the list of passing stories removed. Other tools as measured.`,
-    yTitle: 'Characters per test',
-    value: projectedPerTest,
-    format: (v) => `${thousands(v)} characters per test`,
-    short: (v) => thousands(v),
-    names: PROJECTED,
-    projection: true,
-  }),
-  'projection-output-relative.svg': lineChart({
-    title: 'Projection: output compared with Storybook not listing passing stories',
-    subtitle: `Multiple of Storybook's output for ${BIG} tests with the list of passing stories removed. Starts at 2% failing.`,
-    yTitle: 'Multiple of Storybook’s projected output',
-    value: projectedRatio,
-    format: times,
-    unit: '×',
-    reference: REFERENCE,
-    names: PROJECTED,
-    projection: true,
-    from: 2, // with no failures the projected output is under 100 characters and every ratio explodes
+    from: 2, // with no failures Storybook prints under 100 characters and every ratio explodes
   }),
   'output-cost-per-test.svg': costChart(),
   'output-by-suite-size.svg': panelChart(),
@@ -324,6 +283,3 @@ md.push('', '### Characters per test', '', '| Tool | Per passing test | Extra pe
 for (const s of TABLE) md.push(`| ${s.label} | ${f1(passCost(s.tool))} | ${thousands(mean(failCosts(s.tool)))} (${thousands(Math.min(...failCosts(s.tool)))}–${thousands(Math.max(...failCosts(s.tool)))}) |`)
 writeFileSync(path.join(outDir, 'output-summary.md'), md.join('\n') + '\n')
 console.log(md.slice(-12).join('\n'))
-
-console.log('\nProjection, Storybook without the list of passing stories, ' + BIG + ' tests:')
-for (const p of percents) console.log(`  ${p}% failing: ${thousands(get(REFERENCE, p, BIG).chars)} measured, ${thousands(projected(p))} projected; Vitest ${thousands(get('vitest', p, BIG).chars)}`)
