@@ -1,42 +1,36 @@
 // Builds the charts and the summary table from results.jsonl. No dependencies.
 // Usage: node bench/plot.mjs [output directory]
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 
 const dir = import.meta.dirname
-// The second file holds the series measured in a later session. It repeats
-// 'vitest' as a control, to show how much the machine drifted between sessions.
-// The third file holds Storybook with and without the accessibility addon, measured
-// together; its series are suffixed with '@3'.
-const inputs = [path.join(dir, 'results.jsonl'), path.join(dir, 'results-2.jsonl'), path.join(dir, 'results-3.jsonl')]
-const CONTROL = 'vitest'
+const input = path.join(dir, 'results.jsonl')
 const outDir = process.argv[2] ?? path.join(dir, 'charts')
 
 // ---- Settings you can change -------------------------------------------------
-// One hue per tool. Variants of a tool differ by line style.
+// One hue per tool. Variants of a tool differ by line style. Storybook has two hues:
+// with and without the accessibility addon.
 const BLUE = '#0072B2', GREEN = '#009E73', RED = '#D55E00'
 const PINK = '#FF4785' // Storybook's brand pink
+// `short` is the label on charts where every Storybook series uses a dev server.
 const SERIES = [
-  { tool: 'storybook-cold', label: 'Storybook, no dev server', color: BLUE, style: 'dashed' },
-  { tool: 'storybook-dev', label: 'Storybook, dev server running', color: BLUE },
-  { tool: 'storybook-cold@3', label: 'Storybook with a11y, no dev server', color: BLUE, style: 'dashed' },
-  { tool: 'storybook-dev@3', label: 'Storybook with a11y, dev server', color: BLUE },
-  { tool: 'storybook-cold-no-a11y@3', label: 'Storybook, no a11y, no dev server', color: PINK, style: 'dashed' },
-  { tool: 'storybook-dev-no-a11y@3', label: 'Storybook, no a11y, dev server', color: PINK },
+  { tool: 'storybook-cold', label: 'Storybook with a11y, no dev server', color: BLUE, style: 'dashed' },
+  { tool: 'storybook-dev', label: 'Storybook with a11y, dev server', short: 'Storybook with a11y', color: BLUE },
+  { tool: 'storybook-cold-no-a11y', label: 'Storybook, no a11y, no dev server', color: PINK, style: 'dashed' },
+  { tool: 'storybook-dev-no-a11y', label: 'Storybook, no a11y, dev server', short: 'Storybook, no a11y', color: PINK },
   { tool: 'playwright-e2e', label: 'Playwright end-to-end tests', color: GREEN, style: 'dashed' },
   { tool: 'playwright', label: 'Playwright component tests', color: GREEN },
   { tool: 'vitest-browser', label: 'Vitest browser mode', color: RED, style: 'dotted' },
   { tool: 'vitest', label: 'Vitest with jsdom', color: RED },
   { tool: 'vitest-happy-dom', label: 'Vitest with happy-dom', color: RED, style: 'dashed' },
 ]
-const NO_VITEST = ['storybook-cold', 'storybook-dev', 'playwright-e2e', 'playwright']
-const A11Y = ['storybook-cold@3', 'storybook-dev@3', 'storybook-cold-no-a11y@3', 'storybook-dev-no-a11y@3']
-const OTHERS = ['playwright-e2e', 'playwright', 'vitest-browser', 'vitest', 'vitest-happy-dom']
+const DEV = ['storybook-dev', 'storybook-dev-no-a11y']
+const STORYBOOK = ['storybook-cold', 'storybook-dev', 'storybook-cold-no-a11y', 'storybook-dev-no-a11y']
 const CHARTS = [
-  { file: 'speed-without-vitest.svg', tools: NO_VITEST },
-  { file: 'speed-with-vitest.svg', tools: [...NO_VITEST, 'vitest-browser', 'vitest', 'vitest-happy-dom'] },
-  { file: 'speed-a11y-without-vitest.svg', tools: [...A11Y, 'playwright-e2e', 'playwright'] },
-  { file: 'speed-a11y-with-vitest.svg', tools: [...A11Y, ...OTHERS] },
+  { file: 'speed-with-vitest.svg', tools: [...DEV, 'playwright', 'vitest-browser', 'vitest'] },
+  { file: 'speed-without-vitest.svg', tools: [...DEV, 'playwright-e2e', 'playwright'] },
+  { file: 'speed-storybook.svg', tools: STORYBOOK },
+  { file: 'speed-all.svg', tools: SERIES.map((s) => s.tool) },
 ]
 const DASH = { dashed: '6 5', dotted: '0.1 5' }
 const TITLE = 'Time to run a suite of component tests'
@@ -46,13 +40,7 @@ const RADIUS = 20 // corner radius of the figure, as on the charts of the guide
 const INK = '#1f1f1e', MUTED = '#5c5b56', GRID = '#e4e3df', SURFACE = '#ffffff'
 // -----------------------------------------------------------------------------
 
-const rows = inputs.filter(existsSync).flatMap((file, session) =>
-  readFileSync(file, 'utf8').trim().split('\n').map((line) => {
-    const row = JSON.parse(line)
-    if (session === 2) return { ...row, tool: row.tool + '@3' }
-    return session === 1 && row.tool === CONTROL ? { ...row, tool: 'control' } : row
-  })
-)
+const rows = readFileSync(input, 'utf8').trim().split('\n').map((line) => JSON.parse(line))
 const bad = rows.filter((row) => !row.ok)
 if (bad.length) console.warn(`WARNING: ${bad.length} runs failed and are left out`)
 const timed = rows.filter((row) => row.ok && row.rep > 0) // rep 0 is the warm-up
@@ -63,7 +51,7 @@ const median = (values) => {
 }
 const sizes = [...new Set(timed.map((row) => row.n))].sort((a, b) => a - b)
 const stats = {}
-for (const { tool } of [...SERIES, { tool: 'control' }]) {
+for (const { tool } of SERIES) {
   stats[tool] = sizes.flatMap((n) => {
     const ms = timed.filter((row) => row.tool === tool && row.n === n).map((row) => row.ms / 1000)
     return ms.length ? [{ n, runs: ms.length, median: median(ms), min: Math.min(...ms), max: Math.max(...ms) }] : []
@@ -88,7 +76,10 @@ function niceStep(max) {
 }
 
 function chart({ tools }) {
-  const series = SERIES.filter((s) => tools.includes(s.tool) && stats[s.tool].length)
+  const shown = SERIES.filter((s) => tools.includes(s.tool) && stats[s.tool].length)
+  const storybook = shown.filter((s) => STORYBOOK.includes(s.tool))
+  const devOnly = storybook.length > 0 && storybook.every((s) => DEV.includes(s.tool))
+  const series = shown.map((s) => (devOnly && s.short ? { ...s, label: s.short } : s))
   const maxN = Math.max(...sizes)
   const maxY = Math.max(...series.flatMap((s) => stats[s.tool].map((p) => p.max)))
   const step = niceStep(maxY)
@@ -107,7 +98,7 @@ function chart({ tools }) {
   o.push(`<desc>Median of ${runs} runs per point, in seconds. ${esc(desc)}</desc>`)
   o.push(`<rect id="background" width="${W}" height="${H}" rx="${RADIUS}" fill="${SURFACE}"/>`)
   o.push(`<text id="title" x="40" y="44" font-size="20" font-weight="600" fill="${INK}">${esc(TITLE)}</text>`)
-  o.push(`<text id="subtitle" x="40" y="68" font-size="13" fill="${MUTED}">Median of ${runs} runs after one warm-up run. Shaded bands span the fastest and slowest run.</text>`)
+  o.push(`<text id="subtitle" x="40" y="68" font-size="13" fill="${MUTED}">${devOnly ? `Median of ${runs} runs after one warm-up run; Storybook attached to a running dev server. Bands span the fastest and slowest run.` : `Median of ${runs} runs after one warm-up run. Shaded bands span the fastest and slowest run.`}</text>`)
   o.push(`<text id="y-title" x="40" y="${M.top - 14}" font-size="12.5" fill="${MUTED}">Seconds</text>`)
 
   o.push(`<g id="grid" stroke="${GRID}" stroke-width="1">`)
@@ -190,11 +181,3 @@ const lines = [
 ]
 writeFileSync(path.join(outDir, 'summary.md'), lines.join('\n') + '\n')
 console.log(lines.join('\n'))
-
-if (stats.control.length) {
-  console.log('\nDrift between sessions (control: ' + CONTROL + ', second session / first session):')
-  for (const p of stats.control) {
-    const first = stats[CONTROL].find((q) => q.n === p.n)
-    if (first) console.log(`  ${p.n} tests: ${f1(first.median)} s -> ${f1(p.median)} s (${((p.median / first.median - 1) * 100).toFixed(1)}%)`)
-  }
-}
