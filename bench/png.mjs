@@ -1,6 +1,6 @@
 // Renders charts to PNG at twice their size, for pages that can't embed the SVG.
 // The corners outside the rounded figure stay transparent.
-// Usage: node bench/png.mjs [chart.svg ...]   (default: the charts the guide uses)
+// Usage: node bench/png.mjs [chart.svg ...]   (file names in bench/charts; default: the charts the guide uses)
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 
@@ -8,7 +8,7 @@ import { chromium } from 'playwright'
 
 const charts = path.join(import.meta.dirname, 'charts')
 const GUIDE = ['speed-with-vitest.svg', 'output-per-test-zoom.svg']
-const files = process.argv.length > 2 ? process.argv.slice(2) : GUIDE.map((file) => path.join(charts, file))
+const files = (process.argv.length > 2 ? process.argv.slice(2) : GUIDE).map((file) => path.resolve(charts, file))
 
 const browser = await chromium.launch(process.env.BENCH_CHROMIUM ? { executablePath: process.env.BENCH_CHROMIUM } : {})
 for (const file of files) {
