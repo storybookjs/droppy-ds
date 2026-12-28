@@ -1,19 +1,29 @@
-## Passing Stories
-
-- bench-c01-button--clear
-- bench-c01-button--large
-- bench-c01-button--with-icon
-- bench-c01-button--round-icon-only
-- bench-c01-button--anatomy
-- bench-c01-input--disabled
-- bench-c01-input--anatomy
-
 ## Failing Stories
+
+### bench-c01-input--default
+
+[2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
+
+Expected the element to have value:
+[32m  jane@example.org[39m
+Received:
+[31m  jane@example.com[39m
+    at play (/home/user/droppy-ds/src/bench/c01/Input.stories.tsx:18:24)
+
+### bench-c01-input--with-error
+
+[2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
+
+Expected element to have accessible description:
+[32m  Enter your email address[39m
+Received:
+[31m  Enter a valid email address[39m
+    at play (/home/user/droppy-ds/src/bench/c01/Input.stories.tsx:30:49)
 
 ### bench-c01-button--primary
 
 expected "onClick" to be called 2 times, but got 1 times
-    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Button.stories.tsx:17:31)
+    at play (/home/user/droppy-ds/src/bench/c01/Button.stories.tsx:17:31)
 
 ### bench-c01-button--disabled
 
@@ -28,34 +38,14 @@ Received element is not enabled:
   tabindex="0"
   type="button"
 />[39m
-    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Button.stories.tsx:41:68)
+    at play (/home/user/droppy-ds/src/bench/c01/Button.stories.tsx:41:68)
 
 ### bench-c01-button--test-theme-fill-applied
 
 expected 'rgb(32, 32, 32)' to be 'rgb(0, 0, 0)' // Object.is equality
-    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Button.stories.tsx:53:59)
-
-### bench-c01-input--default
-
-[2mexpect([22m[31melement[39m[2m).toHaveValue([22m[32mjane@example.org[39m[2m)[22m
-
-Expected the element to have value:
-[32m  jane@example.org[39m
-Received:
-[31m  jane@example.com[39m
-    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Input.stories.tsx:18:24)
-
-### bench-c01-input--with-error
-
-[2mexpect([22m[31melement[39m[2m).toHaveAccessibleDescription()[22m
-
-Expected element to have accessible description:
-[32m  Enter your email address[39m
-Received:
-[31m  Enter a valid email address[39m
-    at play (/home/user/storybookjs/droppy-ds/src/bench/c01/Input.stories.tsx:30:49)
+    at play (/home/user/droppy-ds/src/bench/c01/Button.stories.tsx:53:59)
 
 ## Result
 
-Failed: 5 component tests failed.
+Failed: 5 component tests failed; 7 stories passed.
 Accessibility: 7 stories checked, no violations. Stories with a failing component test get no accessibility result.

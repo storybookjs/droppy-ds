@@ -1,8 +1,8 @@
 # Component test speed: Storybook, Playwright, Vitest
 
 How long each tool takes to run the same component tests, from 12 to 720 tests: Storybook
-(with and without a dev server), Playwright (component and end-to-end tests), and Vitest
-(jsdom, happy-dom, and browser mode).
+(with and without accessibility checks, with and without a dev server), Playwright
+(component and end-to-end tests), and Vitest (jsdom, happy-dom, and browser mode).
 
 ## Setup
 
@@ -32,7 +32,12 @@ npx vite build -c bench/e2e-app/vite.config.ts      # build the end-to-end app
 | Vitest with happy-dom | same, with `BENCH_VITEST_ENV=happy-dom` | Node, with happy-dom. The same test files. |
 | Vitest browser mode | same, with `BENCH_VITEST_ENV=browser` | Chromium, through the Playwright provider. The same test files. |
 
-Versions: Storybook 11.0.3, Vitest 4.1.10, Playwright 1.62.1, Vite 8.2.1, React 19, Node 22.
+Each Storybook series is measured twice: with the accessibility check that Storybook
+runs on every story by default, and without it. `STORYBOOK_BENCH_A11Y=off` removes
+`@storybook/addon-a11y` from `.storybook/main.ts` and `.storybook/preview.tsx`; the
+`storybook-cold-no-a11y` and `storybook-dev-no-a11y` tools of `run.mjs` set it.
+
+Versions: Storybook 11.1.2, Vitest 4.1.10, Playwright 1.62.1, Vite 8.2.1, React 19, Node 22.
 Chromium headless shell build 1243 for every browser run.
 
 ## The tests
@@ -58,79 +63,65 @@ app writes callback calls to a visible log, and the test asserts on that log.
 - One warm-up run per tool and size, not reported. Then 5 timed runs. Charts and the
   table show the median, with the fastest and slowest run.
 - Time is the wall-clock time of the whole command, from start to exit.
-- Within a session, the commands that need no server run in turn, so that drift on the
-  machine affects them equally. The dev server series runs after them: the server
-  starts, one attached run warms it up, then 5 runs are timed.
-- Every run is checked: exit code 0, and the expected number of passed tests. All 384
+- All series are measured in one session, size by size. At each size, the commands
+  that need no server run in turn, so that drift on the machine affects them equally.
+  The dev server series run after them: the server starts, one attached run warms it
+  up, then 5 runs are timed.
+- Every run is checked: exit code 0, and the expected number of passed tests. All 432
   runs passed.
 - Every tool uses its default settings for workers and parallelism.
 - Machine: 4 CPU cores, 15 GB of memory, Linux, in a cloud container.
 
-The series were measured in three sessions on the same machine:
+```sh
+node bench/run.mjs [runs] [sizes] [tools]   # appends to results.jsonl
+node bench/plot.mjs                         # charts and table in bench/charts
+node bench/png.mjs                          # PNG copies of the charts the guide uses
+```
 
-1. `results.jsonl`: both Storybook series, Playwright component tests, Vitest with jsdom.
-2. `results-2.jsonl`: Playwright end-to-end tests, Vitest with happy-dom, Vitest browser
-   mode, and Vitest with jsdom again as a control.
-3. `results-3.jsonl`: Storybook with and without the accessibility addon, each with and
-   without a dev server, interleaved size by size. `STORYBOOK_BENCH_A11Y=off` removes
-   `@storybook/addon-a11y` from `.storybook/main.ts` and `.storybook/preview.tsx`; the
-   `storybook-cold-no-a11y` and `storybook-dev-no-a11y` tools of `run.mjs` set it.
+Times from different sessions don't compare: the same series can differ by 20% or more
+from one session to the next on this kind of machine. To compare series, measure them
+together. `plot.mjs` has no dependencies; labels, colors and the list of series per
+chart are at the top of the file. `png.mjs` renders with Playwright's Chromium and
+expects the Inter font to be installed.
 
-The control shows that the machine was slower in the second session: by 3 to 16% up to
-432 tests, and by 22% at 576 and 720 tests. The series of the second session are
-reported as measured. Compared with the series of the first session, they are
-overstated by about that much.
-
-The third session was slower again. Its two Storybook series with the addon repeat the
-first session's setup and took 3 to 34% longer without a dev server (36 tests and up)
-and up to 48% longer with one. Compare the series of the third session only with each
-other; against Playwright and Vitest they are overstated.
-
-Run it again with `node bench/gen.mjs`, `npx vite build -c bench/e2e-app/vite.config.ts`,
-`node bench/run.mjs [runs] [sizes] [tools]`, then `node bench/plot.mjs`. To compare
-all series fairly, measure them in one session. `plot.mjs` has no dependencies; labels,
-colors and the list of series per chart are at the top of the file.
+| Chart | Series |
+|---|---|
+| `speed-with-vitest.svg` | Storybook with and without a11y (dev server), Playwright component tests, Vitest browser mode, Vitest with jsdom. The guide uses this one. |
+| `speed-without-vitest.svg` | Storybook with and without a11y (dev server), both Playwright series. |
+| `speed-storybook.svg` | The four Storybook series. |
+| `speed-all.svg` | All nine series. |
 
 ## Results
 
 Seconds, median of 5 runs (fastest–slowest). The last two rows are a straight line
 fitted through the medians.
 
-| Tests | Storybook, no dev server | Storybook, dev server running | Playwright end-to-end tests | Playwright component tests | Vitest browser mode | Vitest with jsdom | Vitest with happy-dom |
-|---|---|---|---|---|---|---|---|
-| 12 | 5.9 (5.7–6.3) | 1.8 (1.7–2.0) | 3.4 (3.2–3.6) | 2.5 (2.2–2.7) | 2.7 (2.6–2.9) | 1.4 (1.3–1.5) | 1.2 (1.1–1.2) |
-| 36 | 8.4 (7.3–8.6) | 3.5 (3.4–3.5) | 4.7 (4.4–5.2) | 4.7 (4.3–5.1) | 3.2 (3.1–3.6) | 3.1 (2.9–3.4) | 2.2 (2.2–2.4) |
-| 72 | 11.5 (10.7–11.9) | 6.8 (6.1–6.9) | 8.7 (7.2–10.0) | 7.3 (7.2–8.5) | 4.4 (3.8–4.6) | 5.0 (4.4–5.3) | 3.9 (3.7–5.0) |
-| 144 | 17.6 (16.8–18.3) | 12.4 (12.1–13.0) | 14.1 (13.2–15.0) | 13.6 (13.1–13.8) | 5.4 (5.0–5.7) | 8.9 (8.2–9.0) | 6.9 (6.3–7.1) |
-| 288 | 30.9 (29.3–32.4) | 25.1 (24.7–26.5) | 24.7 (23.3–27.9) | 27.4 (25.8–28.7) | 8.2 (7.5–9.3) | 16.7 (16.0–18.2) | 12.4 (11.8–14.2) |
-| 432 | 43.9 (43.1–47.0) | 38.7 (37.5–41.9) | 36.5 (35.6–41.0) | 42.6 (41.3–46.5) | 10.7 (10.0–12.4) | 26.2 (25.3–27.1) | 18.3 (17.4–21.2) |
-| 576 | 55.4 (54.1–60.4) | 46.5 (45.8–48.0) | 51.9 (47.7–54.2) | 55.9 (54.1–58.8) | 14.3 (13.1–14.9) | 31.5 (30.1–32.8) | 25.3 (24.5–27.1) |
-| 720 | 65.9 (63.1–66.9) | 58.3 (55.2–62.4) | 61.1 (58.8–65.8) | 69.6 (69.0–73.0) | 16.4 (14.3–16.6) | 38.1 (35.6–39.1) | 30.5 (27.6–33.8) |
-| **Fixed cost (s)** | 5.5 | 1.2 | 2.0 | 0.7 | 2.6 | 1.3 | 0.8 |
-| **Per test (ms)** | 86 | 81 | 83 | 96 | 19 | 53 | 42 |
+| Tests | Storybook with a11y, no dev server | Storybook with a11y, dev server | Storybook, no a11y, no dev server | Storybook, no a11y, dev server | Playwright end-to-end tests | Playwright component tests | Vitest browser mode | Vitest with jsdom | Vitest with happy-dom |
+|---|---|---|---|---|---|---|---|---|---|
+| 12 | 6.6 (6.3–7.1) | 1.6 (1.5–1.7) | 5.9 (5.6–6.0) | 1.3 (1.2–1.5) | 3.4 (2.7–3.4) | 2.8 (2.7–3.1) | 2.6 (2.6–2.7) | 1.5 (1.3–1.6) | 1.2 (1.1–1.2) |
+| 36 | 8.9 (8.6–9.3) | 4.1 (3.8–4.2) | 7.5 (7.1–8.1) | 3.0 (2.8–3.0) | 5.0 (4.3–5.4) | 5.2 (5.1–5.5) | 3.5 (3.0–3.8) | 3.4 (3.0–3.6) | 2.3 (2.2–2.4) |
+| 72 | 12.2 (12.1–12.4) | 6.6 (6.1–7.0) | 9.5 (9.1–9.8) | 4.8 (4.6–5.0) | 7.9 (7.0–8.1) | 7.9 (7.8–8.4) | 3.8 (3.8–4.2) | 4.8 (4.7–5.0) | 3.4 (3.4–3.6) |
+| 144 | 19.2 (18.4–19.9) | 12.8 (12.4–13.1) | 13.9 (13.5–14.3) | 8.6 (8.1–9.1) | 13.4 (12.4–15.7) | 14.3 (14.1–15.7) | 5.2 (4.8–5.5) | 9.5 (8.8–9.6) | 6.5 (6.2–6.7) |
+| 288 | 32.4 (31.7–36.2) | 26.4 (25.8–27.5) | 22.7 (21.1–24.0) | 16.9 (15.9–17.6) | 26.4 (22.8–27.6) | 28.9 (28.0–30.7) | 7.3 (6.9–8.1) | 17.4 (16.3–18.5) | 12.1 (11.4–13.3) |
+| 432 | 48.0 (46.3–50.0) | 41.5 (39.7–42.3) | 31.5 (31.0–32.9) | 25.4 (24.6–25.9) | 36.3 (35.1–37.2) | 43.2 (41.8–45.2) | 9.8 (9.1–10.4) | 25.5 (24.6–26.7) | 17.2 (16.9–18.5) |
+| 576 | 61.5 (61.2–65.4) | 56.7 (54.1–58.7) | 42.4 (40.9–42.9) | 35.5 (34.9–35.9) | 47.8 (47.2–49.9) | 62.4 (60.8–63.7) | 12.6 (11.7–12.9) | 35.0 (34.7–37.5) | 24.1 (23.3–24.8) |
+| 720 | 78.4 (72.7–82.1) | 65.5 (64.2–66.4) | 50.6 (48.5–51.9) | 41.3 (40.1–42.9) | 61.9 (59.7–66.0) | 83.4 (77.6–84.8) | 14.9 (13.4–15.4) | 44.3 (43.5–45.6) | 29.5 (27.3–32.1) |
+| **Fixed cost (s)** | 4.9 | 0.3 | 4.9 | 0.6 | 2.0 | -0.6 | 2.6 | 0.7 | 0.6 |
+| **Per test (ms)** | 100 | 94 | 64 | 58 | 82 | 111 | 17 | 60 | 40 |
 
-### Storybook with and without the accessibility addon
-
-Third session only. Charts: `charts/speed-a11y-without-vitest.svg` and
-`charts/speed-a11y-with-vitest.svg` (the Playwright and Vitest lines there come from the
-earlier, faster sessions).
-
-| Tests | With a11y, no dev server | Without a11y, no dev server | With a11y, dev server | Without a11y, dev server |
-|---|---|---|---|---|
-| 12 | 9.1 (8.6–11.5) | 9.1 (7.2–10.2) | 1.7 (1.6–1.9) | 1.2 (1.2–1.4) |
-| 36 | 8.9 (8.4–9.0) | 7.3 (7.2–7.7) | 4.0 (3.6–4.4) | 3.2 (2.8–3.4) |
-| 72 | 14.0 (13.5–14.6) | 11.0 (10.4–11.1) | 7.1 (6.8–7.6) | 4.9 (4.8–5.3) |
-| 144 | 21.6 (19.1–25.6) | 15.1 (13.6–19.2) | 12.3 (12.0–13.1) | 11.1 (9.9–12.2) |
-| 288 | 37.8 (32.6–45.1) | 24.7 (23.7–29.5) | 28.2 (25.4–33.2) | 21.6 (19.4–23.2) |
-| 432 | 45.4 (41.7–54.8) | 31.6 (30.3–34.3) | 43.8 (40.2–53.5) | 26.7 (24.5–27.7) |
-| 576 | 59.6 (56.3–80.3) | 42.0 (37.0–45.5) | 68.8 (64.1–77.4) | 35.7 (34.0–37.8) |
-| 720 | 88.0 (86.7–88.8) | 53.4 (49.2–57.2) | 72.7 (67.9–81.0) | 45.0 (38.4–49.8) |
-| **Fixed cost (s)** | 6.0 | 6.3 | -0.8 | 1.3 |
-| **Per test (ms)** | 104 | 63 | 107 | 61 |
-
-Removing the addon cuts the cost per test by about 40% and leaves the fixed cost
-unchanged. The series with the addon are noisy in this session (see the ranges at 288
-tests and up), so the saving at a single size varies between 10% and 48%.
+- **With accessibility checks, Storybook takes about as long as Playwright component
+  tests.** Attached to a dev server it is 4 to 10% faster from 144 to 576 tests, and
+  about 20% faster at 36, 72 and 720 tests.
+- **Accessibility checks cost about 35 ms per story.** Removing the addon shortens a
+  run against a dev server by 19% at 12 tests and by 33 to 39% from 144 tests up. The
+  fixed cost stays the same.
+- **Without accessibility checks, Storybook takes as long as Vitest with jsdom**, within
+  10% from 72 tests up, while running in a real browser.
+- **Vitest browser mode is the fastest from 144 tests up**, at 17 ms per test. Storybook
+  runs on Vitest browser mode, and without accessibility checks it still takes 58 ms
+  per story: 2.8 times as long for 720 tests.
+- **A running dev server saves 5 to 6 s per run** at most sizes, and 13 s at 720
+  tests. The time per story is nearly the same with and without one.
 
 ## Limits of this comparison
 
@@ -150,11 +141,12 @@ tests and up), so the saving at a single size varies between 10% and 48%.
   pays for it, so the reported times assume a warm cache. The same holds for the Vite
   caches of the other tools.
 - **The first run against a dev server is slow.** The first attached run after the
-  server starts took 5 to 9 s longer than the following ones, about as long as a run
-  without a server. It is the discarded warm-up here.
-- **One machine, 5 runs, three sessions.** Differences of a few percent are within the
-  spread shown by the bands, and differences under 20% between series of different
-  sessions are within the drift of the machine. The dev server series dips at 576 tests; nothing in the setup explains it.
+  server starts took 3 to 12 s longer than the following ones. It is the discarded
+  warm-up here.
+- **The fitted line is a summary, not a model.** Playwright component tests take longer
+  per test as the suite grows, which is why their fitted fixed cost is below zero.
+- **One machine, one session, 5 runs.** Differences of a few percent are within the
+  spread shown by the bands.
 
 # Output length: Storybook, Playwright, Vitest
 
@@ -173,6 +165,9 @@ fail. An agent reads all of it, so shorter output for the same information costs
 - No terminal is attached and the `CI` variable is unset: this is what an agent's
   shell sees. Each tool uses its default reporter; the `dot` reporters of Vitest and
   Playwright are measured as extra series.
+- Storybook chooses its reporter by who runs the command: `minimal` for a coding agent,
+  `default` for a person. The runs here were started by a coding agent, so they use
+  `minimal`, which prints failing stories and a result summary.
 - A run counts only if the tool reports the expected number of failures.
 - Playwright runs with 4 workers and a 2 s assertion timeout to get through failing
   assertions sooner. Neither changes the length of the output.
@@ -188,7 +183,7 @@ every captured output in `outputs/p<percent>/<tool>-<tests>.txt`.
 
 The charts show one line per tool, its default reporter: Storybook, Vitest in jsdom,
 and Playwright's `list` reporter. The dot reporters and the other Vitest environments
-are in the tables only.
+are in the tables only. The guide uses `charts/output-per-test-zoom.svg`.
 
 ## Results
 
@@ -196,26 +191,26 @@ Characters printed for a suite of 720 tests:
 
 | Share failing | Storybook | Vitest | Vitest, dot | Playwright | Playwright, dot |
 |---|---:|---:|---:|---:|---:|
-| 0% | 23,279 | 239 | 960 | 49,318 | 785 |
-| 2% | 25,605 | 10,428 | 9,907 | 61,679 | 13,146 |
-| 4% | 28,833 | 20,612 | 18,838 | 78,796 | 30,272 |
-| 6% | 32,505 | 30,062 | 27,160 | 97,657 | 49,147 |
-| 8% | 37,005 | 41,618 | 37,480 | 119,692 | 71,197 |
-| 10% | 45,633 | 61,720 | 56,424 | 135,717 | 87,241 |
-| 20% | 75,150 | 140,407 | 129,666 | 201,427 | 152,998 |
-| 30% | 97,886 | 188,955 | 176,878 | 299,139 | 250,782 |
-| 40% | 129,994 | 266,233 | 252,558 | 381,667 | 333,382 |
+| 0% | 98 | 239 | 960 | 49,318 | 785 |
+| 2% | 2,794 | 10,428 | 9,907 | 61,679 | 13,146 |
+| 4% | 6,334 | 20,612 | 18,838 | 78,796 | 30,272 |
+| 6% | 10,261 | 30,062 | 27,160 | 97,657 | 49,147 |
+| 8% | 15,046 | 41,618 | 37,480 | 119,692 | 71,197 |
+| 10% | 24,180 | 61,720 | 56,424 | 135,717 | 87,241 |
+| 20% | 55,857 | 140,407 | 129,666 | 201,427 | 152,998 |
+| 30% | 80,105 | 188,955 | 176,878 | 299,139 | 250,782 |
+| 40% | 114,797 | 266,233 | 252,558 | 381,667 | 333,382 |
 
 - **Two numbers explain every tool:** what it prints for a passing test and what it
-  adds for a failing one. Storybook prints about 32 characters per passing story and
-  about 350 more per failure. Vitest prints nothing per passing test and about 900 per
-  failure. Playwright's list reporter prints about 68 per passing test and about 1,140
-  per failure; its dot reporter prints one character per passing test.
-- **With no failures, Vitest and the dot reporters print almost nothing.** Storybook
-  lists every passing story, so its output grows with the suite.
-- **Storybook prints the least once about 7% of the tests fail.** Vitest crosses it
-  between 6% and 8%, Playwright's dot reporter near 4%. From 20% up, Vitest prints
-  about twice as much as Storybook and Playwright about three times as much.
+  adds for a failing one. Storybook and Vitest print nothing per passing test.
+  Storybook adds about 370 characters per failure, Vitest about 900. Playwright's list
+  reporter prints about 68 per passing test and about 1,140 more per failure; its dot
+  reporter prints one character per passing test.
+- **With no failures, Storybook prints 98 characters for 720 passing stories**, and
+  Vitest 239. Playwright's list reporter prints a line per test.
+- **Storybook prints the least at every failure rate.** Once tests fail, Vitest prints
+  2.3 to 3.7 times as much, and Playwright's list reporter from 3.3 times as much at 40% failing to 22
+  times at 2%. The dot reporters print 2.2 to 4.8 times as much.
 - **Suite size does not change the ranking.** Output grows in proportion to the suite
   at every failure rate.
 - Storybook prints the same output with and without a dev server. Vitest with
@@ -227,12 +222,14 @@ Characters printed for a suite of 720 tests:
 - **The cost of a failure depends on the kind of failure.** A query that finds nothing
   prints the DOM in Storybook and Vitest; a wrong value prints a few lines. The mix
   here is hand-picked, and the per-failure cost varies by ±10% between failure rates
-  because of it. A different mix moves the crossover.
+  because of it. A different mix changes the ratios between tools.
 - **Shorter is not the same as more useful.** Vitest and Playwright print the source
   lines around the failing assertion; Storybook prints the error and a stack line
   only. Characters measure reading cost, not how fast a failure gets fixed.
 - **Characters, not tokens.** Token counts depend on the model and are not measured.
 - **Storybook's output contains terminal color codes** in assertion messages even
   without a terminal. They are removed before counting; an agent receives them.
+- **Storybook's result depends on who runs the command.** For a person, Storybook
+  also lists every passing story. That reporter is not measured here.
 - **Defaults only.** Reporter options that shorten the output, other than `dot`, are
   not measured.
