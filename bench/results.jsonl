@@ -383,3 +383,6 @@
 {"n":720,"tool":"vitest-happy-dom","rep":0,"ms":29543,"ok":true,"passed":720,"status":0}
 {"n":720,"tool":"vitest-browser","rep":0,"ms":14958,"ok":true,"passed":720,"status":0}
 {"n":720,"tool":"storybook-cold-no-a11y","rep":0,"ms":48851,"ok":true,"passed":720,"status":0}
+{"n":720,"tool":"storybook-cold","rep":1,"ms":82121,"ok":true,"passed":720,"status":0}
+{"n":720,"tool":"vitest","rep":1,"ms":43967,"ok":true,"passed":720,"status":0}
+{"n":720,"tool":"playwright","rep":1,"ms":78684,"ok":true,"passed":720,"status":0}
