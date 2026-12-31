@@ -235,6 +235,19 @@ export const TestPhotoBecomesBackground: Story = {
   },
 }
 
+export const TestPhotoUrlWithQuotes: Story = {
+  tags: ['tests'],
+  args: {
+    photoUrl:
+      'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240"><rect width="800" height="240" fill="%2322aca7"/></svg>',
+  },
+  play: async ({ canvas }) => {
+    const banner = canvas.getByRole('heading', { level: 1 }).parentElement as HTMLElement
+
+    await expect(getComputedStyle(banner).backgroundImage).toContain('url(')
+  },
+}
+
 export const TestTitleIsOptional: Story = {
   tags: ['tests'],
   args: { title: undefined },

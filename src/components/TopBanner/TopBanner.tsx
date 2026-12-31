@@ -16,11 +16,16 @@ export type TopBannerProps = {
   className?: string
 }
 
+const cssUrl = (url: string) =>
+  `url("${url.replace(/[\\"\n\r\f]/g, (ch) =>
+    ch === '\\' || ch === '"' ? `\\${ch}` : `\\${ch.charCodeAt(0).toString(16)} `
+  )}")`
+
 export const TopBanner = ({ title, level = 1, photoUrl, className }: TopBannerProps) => (
   <div
     data-part="root"
     className={cx('droppy-TopBanner', className)}
-    style={photoUrl ? { backgroundImage: `url("${photoUrl}")` } : undefined}
+    style={photoUrl ? { backgroundImage: cssUrl(photoUrl) } : undefined}
   >
     {title && (
       <Heading
